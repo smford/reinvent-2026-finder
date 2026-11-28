@@ -15336,7 +15336,7 @@
   {
     "id": "1780442279765001c3lN",
     "code": "AIM462",
-    "title": "Get hands-on with new Amazon SageMaker HyperPod Inference features",
+    "title": "What's next in SageMaker Inference: endpoints to self-healing clusters",
     "type": "Workshop",
     "level": "400 – Expert",
     "topics": [
@@ -15354,7 +15354,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Serving many models on GPUs gets harder under load. Round-robin routing cannot see which replica is busy or has a prompt cached, and one long prompt can pause every stream on a GPU. In this hands-on workshop, set up the Amazon SageMaker HyperPod Inference Gateway and serve multiple models and a LoRA adapter behind one OpenAI-compatible endpoint. Load-test routing on KV cache usage, queue depth and prefix cache hits against a plain Kubernetes Service. Then split prefill and decode onto separate GPUs with managed NVIDIA Dynamo. Leave knowing how each feature works under load.",
+    "abstract": "SageMaker provides the full spectrum of dedicated inference infrastructure, from managed dedicated endpoints to self-healing EKS clusters managed by HyperPod for Kubernetes-native control. In this workshop you'll get hands-on GPU access to build and test performance across both modes, deploying and tuning four capabilities: cross-region, cross-account routing that pools capacity and pins regulated workloads to approved regions; the HyperPod Inference Gateway's KV-cache-aware routing that cuts time to first token; disaggregated inference on NVIDIA Dynamo for lower, more predictable latency on large and MoE models; and continuous drift detection with self-healing anomaly and straggler recovery.",
     "times": [
       {
         "id": "1793087022377001C1kz",
@@ -15389,7 +15389,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "From Infrastructure to Intelligence: Building the Full AI Stack in Saudi Arabia\n\nBuilding AI at scale means bringing together far more than compute. This conversation will bring together HUMAIN, AWS and technology partners to explore how infrastructure, cloud, data, models and enterprise applications are being connected in Saudi Arabia, and what it takes to make those layers work as one system. The panel will look at partnerships at play across the stack, including the HUMAIN–AWS AI Zone, HUMAIN Fabric on AWS Marketplace and ALLAM on Amazon Bedrock, and discuss what this emerging ecosystem could enable for customers in MENA and around the world. \n\nSuggested Panelists:\n- Tareq Amin, HUMAIN \n- ⁠Tanuja Randery, AWS\n- ⁠Enterprise AI Customer (TBC)\n- Model Provider (TBC: Adobe/Cohere) This presentation is brought to you by HUMAIN, an AWS Partner.",
+    "abstract": "From Infrastructure to Intelligence: Building the Full AI Stack in Saudi Arabia Building AI at scale means bringing together far more than compute. This conversation will bring together HUMAIN, AWS and technology partners to explore how infrastructure, cloud, data, models and enterprise applications are being connected in Saudi Arabia, and what it takes to make those layers work as one system. The panel will present three main products: HUMAIN One, HUMAIN Fabric and HUMAIN Voice. Speakers: Mohammed Zagzoog, Saejong Lee and Ahmed Ali. This presentation is brought to you by HUMAIN, an AWS Partner.",
     "times": [
       {
         "id": "1791998553038001IK7z",
@@ -22252,7 +22252,7 @@
   {
     "id": "1795047339611001H1bD",
     "code": "ARC328-SC2",
-    "title": "Stop fixing, start preventing with Well-Architected Agent",
+    "title": "Stop fixing, start preventing with Well-Architected optimization",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -22271,7 +22271,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Reactive incident response grows more expensive as environments scale. AWS Well-Architected Agent shifts resilience and security from periodic review to continuous, automated assessment. Its agentic reasoning identifies single points of failure, recovery gaps, and vulnerabilities across 100+ services, ranking findings by workload criticality and business goals. Crucially, each recommendation includes cross-pillar trade-off analysis - showing cost and performance implications so you improve resilience and security without unintended consequences elsewhere. Walk away able to catch risks before they become incidents.",
+    "abstract": "Reactive incident response grows more expensive as environments scale. AWS Well-Architected optimization shifts resilience and security from periodic review to continuous, automated assessment. Its agentic reasoning identifies single points of failure, recovery gaps, and vulnerabilities across 100+ services, ranking findings by workload criticality and business goals. Crucially, each recommendation includes cross-pillar trade-off analysis - showing cost and performance implications — so you improve resilience and security without unintended consequences elsewhere. Walk away able to catch risks before they become incidents.",
     "times": [
       {
         "id": "1795134734355001kp39",
@@ -24107,7 +24107,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "All week you'll hear what technology will do. This conversation argues that you're the ones deciding. One of tech's most compelling storytellers, joins an expert in tech societal impacts, and an acclaimed novelist who imagines how societies hold together after disruption. Together they separate hype from real capability and ask how today's build choices shape whose future gets built.",
+    "abstract": "This week you’ve heard what new capabilities in tech are driving us into the future. This panel asks a harder question: who actually gets to decide? A storyteller, a computer scientist, and a novelist—three people who look at the same technology and see wildly different futures—sit down to separate what’s real from what’s hype and to consider what we stand to gain and lose from it. One sees human agency, one sees promises that can often be overblown, and one sees what we might be giving up. The future isn’t something that happens to you. It’s something you’re building, one choice at a time. Come find out what you’re deciding.",
     "times": [
       {
         "id": "1794247128820001Fz4Z",
@@ -24143,7 +24143,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "All week you'll hear what technology will do. This conversation argues that you're the ones deciding. One of tech's most compelling storytellers, joins an expert in tech societal impacts, and an acclaimed novelist who imagines how societies hold together after disruption. Together they separate hype from real capability and ask how today's build choices shape whose future gets built.",
+    "abstract": "This week you’ve heard what new capabilities in tech are driving us into the future. This panel asks a harder question: who actually gets to decide? A storyteller, a computer scientist, and a novelist—three people who look at the same technology and see wildly different futures—sit down to separate what’s real from what’s hype and to consider what we stand to gain and lose from it. One sees human agency, one sees promises that can often be overblown, and one sees what we might be giving up. The future isn’t something that happens to you. It’s something you’re building, one choice at a time. Come find out what you’re deciding.",
     "times": [
       {
         "id": "1795485789824001UXh6",
@@ -26045,6 +26045,33 @@
         "duration": 60,
         "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Blue Theater",
         "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1795476569627001u8Ru",
+    "code": "BIZ223",
+    "title": "From business need to working code with AWS Quick",
+    "type": "Chalk talk",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Great software starts as a business need, then gets lost between the plan and the build. Requirements, constraints and decisions sit in documents, tickets and chat, and rarely reach the person doing the work. In this chalk talk, follow one real project, a browser game, through four roles: product manager, technical program manager, solutions architect and developer. See how AWS Quick keeps the shared brief and context in one place so every role works from the same plan and stays in control of what gets built. Bring your questions about approvals, access and adopting this pattern on your team.",
+    "times": [
+      {
+        "id": "1795896281429001TQly",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Forum 103",
+        "venue": "Caesars Forum"
       }
     ]
   },
@@ -38699,7 +38726,7 @@
   {
     "id": "1795047343251001H5DN",
     "code": "CON347-SC2",
-    "title": "Intelligent, right-sized compute on Amazon EKS",
+    "title": "What's new in EKS compute and optimization",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -38714,7 +38741,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Running Kubernetes at scale is a constant trade-off between performance, availability, and cost. This session covers the year's advances in Amazon EKS compute: faster node provisioning and consolidation, finer control over how and when your data plane changes, and new capabilities that match capacity to what workloads actually use rather than what they request. Whether you run Karpenter directly or fully managed EKS Auto Mode, you will see how to cut waste, raise utilization, and get more predictable efficiency for demanding CPU, GPU, and AI/ML workloads. Expect practical patterns and live demos you can apply to your own clusters.",
+    "abstract": "Amazon EKS had a major year for compute, and this session covers the latest innovations for teams running Kubernetes at scale. See how the newly launched EKS Auto Mode Resource Optimizer closes a persistent gap: consolidation raises utilization, but workloads keep requesting far more than they use, so you pay for headroom you never touch. Automatic, workload-level right-sizing fixes that. Explore the latest Karpenter and Auto Mode advances, from consolidation pacing and disruption controls to node overlays and interruptible capacity reservations. Discover what Dynamic Resource Allocation (DRA) brings to EKS, laying the foundation for how Karpenter and Auto Mode schedule GPUs and other accelerators. Expect practical patterns and live demos you can apply to your own clusters.",
     "times": [
       {
         "id": "1795134722869001k8tT",
@@ -47258,7 +47285,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "In this session, learn patterns for executing fast, safe, cost-aware bulk operations in Amazon DynamoDB using AWS Glue, Spark SQL, and open source tooling that hides the complexity. Discover how to find, filter, diff, load, and update billions of items in parallel. Explore how lightweight AI can make bulk work more powerful and user-friendly. Learn proven patterns, real-world workload insights, and tools that simplify DynamoDB bulk processing.",
+    "abstract": "In this session, learn patterns for executing fast, safe, cost-aware bulk operations in Amazon DynamoDB using AWS Glue, Spark SQL, and open source tooling that hides the complexity. Discover how to find, filter, diff, load, and update billions of items in parallel. Explore how lightweight AI can make bulk work more powerful and user-friendly. Learn proven patterns, real-world workload insights, and tools that simplify DynamoDB bulk processing. Also, get an overview of the newly released bulk put items feature, which writes data from Amazon S3 into existing DynamoDB tables.",
     "times": [
       {
         "id": "1790360398302001AjBG",
