@@ -353,7 +353,7 @@
   {
     "id": "1789513462758001Ltq7",
     "code": "ACT006",
-    "title": "Game Night",
+    "title": "Game Night: Table Top Social",
     "type": "Featured experience",
     "level": "No Level",
     "topics": [],
@@ -928,7 +928,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793082699975001Lqoz",
@@ -955,7 +955,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793082721061001habQ",
@@ -982,7 +982,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793082738901001LqeM",
@@ -1009,7 +1009,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793082755186001hL99",
@@ -1036,7 +1036,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793082796329001HOf7",
@@ -1063,7 +1063,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Stop by the Attendee Experience Desk to learn more about re:Invent events happening during the week! The AWS re:Invent 5K race sign-up and packet pickup is available Sunday, Monday, and Tuesday.",
+    "abstract": "Stop by the Attendee Experience Desk to learn about re:Invent events like Chicken Wing Eating Contest and 5K happening throughout the week!",
     "times": [
       {
         "id": "1793989287177001X0TM",
@@ -1495,7 +1495,7 @@
     "roles": [],
     "venue": "Allegiant Stadium",
     "campus": "Allegiant Stadium Campus",
-    "abstract": "Get ready for a 5K unlike any other. Skip the traditional point to point course. Instead, you will conquer 3.1 miles in six high energy laps around the perimeter of Allegiant Stadium alongside the global AWS community. Completely free and open to all paces. This fun run is in partnership with AWS Customer, Lululemon and supports  the Michael J. Fox Foundation for Parkinson's Research. Sign up now at the attendee experience desk located in the artist foyer at Venetian.",
+    "abstract": "Here is how the abstract will look.\nGet ready for a 5K unlike any other. Skip the traditional point to point course. Instead, you will conquer 3.1 miles in six high energy laps around the perimeter of Allegiant Stadium alongside the global AWS community. Completely free and open to all paces. This fun run is in partnership with AWS Customer, Lululemon and supports the Michael J. Fox Foundation for Parkinson’s Research. Race information is at the attendee experience desk located in the artist foyer at Venetian.\nOfficial bibs and sign up will be at Allegiant Stadium. Limited to the first 1100 participants.",
     "times": [
       {
         "id": "1792597300876001RpE4",
@@ -3415,7 +3415,7 @@
   {
     "id": "1795047334181001HQIK",
     "code": "AIM122-S-SC2",
-    "title": "AI Meets Production: The New Reliability Playbook for Financial Services (sponsored by Traversal)",
+    "title": "Mission-Critical Reliability: Financial Services in the Age of AI (sponsored by Traversal)",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -3435,7 +3435,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Financial services depend on software that needs to be available around the clock. When that software fails, the consequences can affect millions of customers and create regulatory, financial, and reputational risk. This panel brings together technology leaders from some of the world's largest financial institutions across banking, payments, and investment management for a conversation moderated by Anish Agrawal, CEO & Cofounder of Traversal, the AI SRE helping diagnose, fix, and prevent incidents across complex enterprise environments. Together, they'll discuss how AI is changing production reliability across financial services, where it's already being used, the emerging role of AI SREs, what teams look for when evaluating new approaches, and what it takes to deploy AI safely in highly regulated environments. This presentation is brought to you by Traversal, an AWS Partner.",
+    "abstract": "With major outages across banks and other critical infrastructure making headlines, software reliability has never been more top of mind. Meanwhile, AI is accelerating development, increasing production complexity, and changing how financial institutions think about keeping their systems running.\n\nJoin Cat Swetel, General Manager & Senior Director of Engineering at Nubank, and Monty Hall, Managing Director & CTO of Data, Cloud & Developer Experience at Blackstone, for a conversation moderated by Anish Agarwal, CEO & Cofounder of Traversal.\n\nTogether, they'll compare how two leading financial institutions are approaching reliability at scale, where AI SRE fits into their strategies, what they've learned from bringing AI into production operations, and how they see the future of reliability evolving.",
     "times": [
       {
         "id": "1795134728537001kAZb",
@@ -5907,7 +5907,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Why should engineers still be on call? Agents you trust should take the pages, close them autonomously, drive incidents to resolution, and even fix the underlying issues behind them. Trusting agents on this critical path for production reliability comes down to four primitives: does it know production better than any single tool or team, does it deliver frontier SRE quality, can it be trusted to act on your behalf, and do the costs stay in check. Steven Karis, Chief Architect at ResolveAI, shows how each primitive shapes an SRE agent that owns on-call and improves reliability autonomously. Engineering leaders from Figma and Autodesk join him to walk through how their teams are using agents to run on-call and drive reliability. This presentation is brought to you by ResolveAI, an AWS Partner.",
+    "abstract": "Why should engineers still be on call? Agents you trust should take the pages, close them autonomously, drive incidents to resolution, and even fix the underlying issues behind them. Trusting agents on this critical path for production reliability comes down to four primitives: does it know production better than any single tool or team, does it deliver frontier SRE quality, can it be trusted to act on your behalf, and do the costs stay in check. Steven Karis, Chief Architect at ResolveAI, shows how each primitive shapes an SRE agent that owns on-call and improves reliability autonomously. Engineering leaders from Figma and Autodesk join him to walk through how their teams are using agents to run on-call and drive reliability.",
     "times": [
       {
         "id": "1795134738858001kN9A",
@@ -5945,7 +5945,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Why should engineers still be on call? Agents you trust should take the pages, close them autonomously, drive incidents to resolution, and even fix the underlying issues behind them. Trusting agents on this critical path for production reliability comes down to four primitives: does it know production better than any single tool or team, does it deliver frontier SRE quality, can it be trusted to act on your behalf, and do the costs stay in check. Steven Karis, Chief Architect at ResolveAI, shows how each primitive shapes an SRE agent that owns on-call and improves reliability autonomously. Engineering leaders from Figma and Autodesk join him to walk through how their teams are using agents to run on-call and drive reliability. This presentation is brought to you by ResolveAI, an AWS Partner.",
+    "abstract": "Why should engineers still be on call? Agents you trust should take the pages, close them autonomously, drive incidents to resolution, and even fix the underlying issues behind them. Trusting agents on this critical path for production reliability comes down to four primitives: does it know production better than any single tool or team, does it deliver frontier SRE quality, can it be trusted to act on your behalf, and do the costs stay in check. Steven Karis, Chief Architect at ResolveAI, shows how each primitive shapes an SRE agent that owns on-call and improves reliability autonomously. Engineering leaders from Figma and Autodesk join him to walk through how their teams are using agents to run on-call and drive reliability.",
     "times": [
       {
         "id": "1795134738748001k9te",
@@ -6692,7 +6692,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "AI is a catalyst for growth and innovation, yet only 17% of AI initiatives reach full-scale production. Join IBM and AI trailblazers to explore the three-step blueprint for scaling AI on AWS: modernizing the enterprise core across applications, data and infrastructure; driving co-innovation with AI ecosystem; and putting digital labor to work in real workflows. Discover how IBM Consulting helps organizations move beyond isolated use cases, accelerate ideas into production and make AI work inside the enterprise, not around it.â This presentation is brought to you by IBM, an AWS Partner.",
+    "abstract": "AI is a catalyst for growth and innovation, yet only 17% of AI initiatives reach full-scale production. Join IBM and AI trailblazers to explore the three-step blueprint for scaling AI on AWS: modernizing the enterprise core across applications, data and infrastructure; driving co-innovation with AI ecosystem; and putting digital labor to work in real workflows. Discover how IBM Consulting helps organizations move beyond isolated use cases, accelerate ideas into production and make AI work inside the enterprise, not around it.​",
     "times": [
       {
         "id": "1795134729802001kiZN",
@@ -8259,7 +8259,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "AI isnât just another workloadâitâs introducing agents that act, connect, and make decisions at machine speed. This session reframes Zero Trust for an agent-driven world: how to govern agent-to-agent communication, constrain access to sensitive data, and reduce risk without slowing the business. This presentation is brought to you by Zscaler, an AWS Partner.",
+    "abstract": "AI isn’t just another workload—it’s introducing agents that act, connect, and make decisions at machine speed. This session reframes Zero Trust for an agent-driven world: how to govern agent-to-agent communication, constrain access to sensitive data, and reduce risk without slowing the business. This presentation is brought to you by Zscaler, an AWS Partner.",
     "times": [
       {
         "id": "1795134736976001k7HO",
@@ -9441,7 +9441,7 @@
     "roles": [],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "As AI workloads scale, the question shifts from \"what does this cost?\" to \"is this delivering real value?\" The answer depends on your workload, architecture, and adoption maturity. We present progressive architecture patterns using agentic software development from vibe-coding to cloud agents to self-hosted inference to custom models with a live demo across the AWS AI Stack, including Bedrock, AgentCore, SageMaker HyperPod, and Trainium, showing how the right metrics evolve with your architecture. You'll leave with cost-per-outcome comparisons, spend controls that work at scale, and an ROI measurement framework with architecture patterns to implement across any AI workload. ",
+    "abstract": "As AI workloads scale, the question shifts from \"what does this cost?\" to \"is this delivering real value?\" The answer depends on your workload, architecture, and adoption maturity. We present progressive architecture patterns using agentic software development — from vibe-coding to cloud agents to self-hosted inference to custom models — with a live demo across the AWS AI Stack, including Bedrock, AgentCore, SageMaker HyperPod, and Trainium, showing how the right metrics evolve with your architecture. You'll leave with cost-per-outcome comparisons, spend controls that work at scale, and an ROI measurement framework with architecture patterns to implement across any AI workload. ",
     "times": [
       {
         "id": "1795134726169001k8UP",
@@ -12942,7 +12942,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "How are builders at OpenAI turning big bets into systems and new products used across the company? Through demos and firsthand stories, go behind the scenes of ambitious projects with the people who built them. Discover the problems theyâre tackling, the frontier capabilities that made their ideas possible, and what theyâve learned putting them into practice. Leave with practical lessons for bringing your own ideas to life with OpenAI. This presentation is brought to you by OpenAI, an AWS Partner.",
+    "abstract": "How are builders at OpenAI turning big bets into systems and new products used across the company? Through demos and firsthand stories, go behind the scenes of ambitious projects with the people who built them. Discover the problems they’re tackling, the frontier capabilities that made their ideas possible, and what they’ve learned putting them into practice. Leave with practical lessons for bringing your own ideas to life with OpenAI.",
     "times": [
       {
         "id": "1795134729109001koKe",
@@ -13094,7 +13094,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Drawing on lessons from OpenAI's internal Defense Factory, see how you can put agents to work discovering vulnerabilities and driving fixes autonomously. Learn how to implement continuous defense with OpenAI tooling, Daybreak cyber models, and AWS infrastructure including Amazon Bedrock, drawing on lessons from OpenAI's internal Defense Factory. Explore routing findings to the right owners, reducing duplicate findings, and using development environments to validate vulnerabilities and test fixes. As broadly available cyber models help threat actors find decade-old vulnerabilities, this session focuses on how defenders can put continuous defense into practice. This presentation is brought to you by OpenAI, an AWS Partner.",
+    "abstract": "Drawing on lessons from OpenAI's internal Defense Factory, see how you can put agents to work discovering vulnerabilities and driving fixes autonomously. Learn how to implement continuous defense with OpenAI tooling, Daybreak cyber models, and AWS infrastructure including Amazon Bedrock, drawing on lessons from OpenAI's internal Defense Factory. Explore routing findings to the right owners, reducing duplicate findings, and using development environments to validate vulnerabilities and test fixes. As broadly available cyber models help threat actors find decade-old vulnerabilities, this session focuses on how defenders can put continuous defense into practice.",
     "times": [
       {
         "id": "1795134736751001kMdH",
@@ -13166,7 +13166,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Enterprises are waking up to a hard truth: the AI their business now depends on runs on infrastructure, models, and pricing they don't control. In this session, Boomi's engineering and AI leadership show a different path AI agents that run anywhere you choose (your Amazon VPC, your data center, behind your firewall) powered by small language models fine-tuned to each agent's job and served entirely on infrastructure you govern. You'll see the full architecture on AWS, Amazon EKS, EC2 GPU instances, Amazon S3, Aurora, MSK, and Amazon Bedrock as a governed escalation path plus the fine-tuning pipeline (LoRA SFT + DPO), the evaluation gate that decides when a small model is ready, and a live demo of an agent reasoning locally at a fraction of the latency and cost of a frontier LLM. This presentation is brought to you by Boomi, an AWS Partner.",
+    "abstract": "Enterprises are waking up to a hard truth: the AI their business now depends on runs on infrastructure, models, and pricing they don't control. In this session, Boomi's engineering and AI leadership show a different path — AI agents that run anywhere you choose (your Amazon VPC, your data center, behind your firewall) powered by small language models fine-tuned to each agent's job and served entirely on infrastructure you govern. You'll see the full architecture on AWS — Amazon EKS, EC2 GPU instances, Amazon S3, Aurora, MSK, and Amazon Bedrock as a governed escalation path — plus the fine-tuning pipeline (LoRA SFT + DPO), the evaluation gate that decides when a small model is ready, and a live demo of an agent reasoning locally at a fraction of the latency and cost of a frontier LLM. This presentation is brought to you by Boomi, an AWS Partner.",
     "times": [
       {
         "id": "1795134724639001kEwu",
@@ -15453,7 +15453,7 @@
     "roles": [],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AI agents on AWS are transforming how Amazon teams build, ship, and operate at velocity and scale. Discover how Amazon Finance Operations, supporting 6,000+ analysts across nine global service centers, deploys AI agents to resolve millions of contacts and hundreds of thousands of cases annually, automating low-value tasks and running autonomous workflows in a high-stakes finance environment. Then explore how Amazon Operationâs Workforce Intelligence & Scheduling Engine (WISE) enables them to orchestrate the operating, management, and adjustment of labor and flow across more than 1,200 facilities. When a gap in a tool, process, or service appears, it spins up autonomous coding agents on Bedrock AgentCore to build, test, and deploy solutions or mechanisms to close the gaps. Leaders will share the innovations that enabled them to stop managing systems and start orchestrating them.",
+    "abstract": "AI agents on AWS are transforming how Amazon teams build, ship, and operate at velocity and scale. Discover how Amazon Finance Operations, supporting 6,000+ analysts across nine global service centers, deploys AI agents to resolve millions of contacts and hundreds of thousands of cases annually, automating low-value tasks and running autonomous workflows in a high-stakes finance environment. Then explore how Amazon Operation’s Workforce Intelligence & Scheduling Engine (WISE) enables them to orchestrate the operating, management, and adjustment of labor and flow across more than 1,200 facilities. When a gap in a tool, process, or service appears, it spins up autonomous coding agents on Bedrock AgentCore to build, test, and deploy solutions or mechanisms to close the gaps. Leaders will share the innovations that enabled them to stop managing systems and start orchestrating them.",
     "times": [
       {
         "id": "1795134733445001k0w9",
@@ -15485,7 +15485,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "AI agents on AWS are transforming how Amazon teams build, ship, and operate at velocity and scale. Discover how Amazon Finance Operations, supporting 6,000+ analysts across nine global service centers, deploys AI agents to resolve millions of contacts and hundreds of thousands of cases annually, automating low-value tasks and running autonomous workflows in a high-stakes finance environment. Then explore how Amazon Operationâs Workforce Intelligence & Scheduling Engine (WISE) enables them to orchestrate the operating, management, and adjustment of labor and flow across more than 1,200 facilities. When a gap in a tool, process, or service appears, it spins up autonomous coding agents on Bedrock AgentCore to build, test, and deploy solutions or mechanisms to close the gaps. Leaders will share the innovations that enabled them to stop managing systems and start orchestrating them.",
+    "abstract": "AI agents on AWS are transforming how Amazon teams build, ship, and operate at velocity and scale. Discover how Amazon Finance Operations, supporting 6,000+ analysts across nine global service centers, deploys AI agents to resolve millions of contacts and hundreds of thousands of cases annually, automating low-value tasks and running autonomous workflows in a high-stakes finance environment. Then explore how Amazon Operation’s Workforce Intelligence & Scheduling Engine (WISE) enables them to orchestrate the operating, management, and adjustment of labor and flow across more than 1,200 facilities. When a gap in a tool, process, or service appears, it spins up autonomous coding agents on Bedrock AgentCore to build, test, and deploy solutions or mechanisms to close the gaps. Leaders will share the innovations that enabled them to stop managing systems and start orchestrating them.",
     "times": [
       {
         "id": "1795134733782001kbga",
@@ -17375,7 +17375,7 @@
     "roles": [],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "AI agents need to understand what your data means, how it connects, and which definitions and rules apply to each use case. AWS Context automatically builds a governed knowledge graph by unifying structured and unstructured data, managed knowledge bases, and technical and business metadata from AWS and third-party sources. This shared foundation grounds agents in your organizationâs data, business rules, relationships, and domain knowledge. In this session, dive into the reference architecture and learn best practices for integrating agents with AWS Context, including considerations for identity management, workload sizing, and production deployments.",
+    "abstract": "AI agents need to understand what your data means, how it connects, and which definitions and rules apply to each use case. AWS Context automatically builds a governed knowledge graph by unifying structured and unstructured data, managed knowledge bases, and technical and business metadata from AWS and third-party sources. This shared foundation grounds agents in your organization’s data, business rules, relationships, and domain knowledge. In this session, dive into the reference architecture and learn best practices for integrating agents with AWS Context, including considerations for identity management, workload sizing, and production deployments.",
     "times": [
       {
         "id": "1795134733114001k7eK",
@@ -17404,7 +17404,7 @@
     "roles": [],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "AI agents need to understand what your data means, how it connects, and which definitions and rules apply to each use case. AWS Context automatically builds a governed knowledge graph by unifying structured and unstructured data, managed knowledge bases, and technical and business metadata from AWS and third-party sources. This shared foundation grounds agents in your organizationâs data, business rules, relationships, and domain knowledge. In this session, dive into the reference architecture and learn best practices for integrating agents with AWS Context, including considerations for identity management, workload sizing, and production deployments.",
+    "abstract": "AI agents need to understand what your data means, how it connects, and which definitions and rules apply to each use case. AWS Context automatically builds a governed knowledge graph by unifying structured and unstructured data, managed knowledge bases, and technical and business metadata from AWS and third-party sources. This shared foundation grounds agents in your organization’s data, business rules, relationships, and domain knowledge. In this session, dive into the reference architecture and learn best practices for integrating agents with AWS Context, including considerations for identity management, workload sizing, and production deployments.",
     "times": [
       {
         "id": "1795134733226001krLi",
@@ -22677,7 +22677,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Five nines of availability leaves an annual downtime budget of just 5.2 minutes, meaning a single regional failover can consume your entire year. Traditional disaster recovery models simply don't scale to meet this standard. In this session, discover how Capital One evolved its multi-region architectures to sustain regional outages while supporting critical production workloads. We share lessons learned from building and operating active-active topologies, focusing on real-world data consistency models, fault isolation via cell-based architecture, and continuous fault-injection testing. Attendees will walk away with a field-tested matrix for architecting high-availability cloud workloads. This presentation is brought to you by Capital One, an AWS Partner.",
+    "abstract": "Five nines of availability leaves an annual downtime budget of just 5.2 minutes, meaning a single regional failover can consume your entire year. Traditional disaster recovery models have difficulty scaling to meet this standard. In this session, discover how Capital One evolved its multiregion architectures to sustain regional outages while supporting critical production workloads. We share lessons learned from building and operating active-active topologies, focusing on real-world data consistency models, fault isolation via cell-based architecture, and continuous fault-injection testing. Attendees will walk away with knowledge on a field-tested approach for architecting high-availability cloud workloads. This presentation is brought to you by Capital One, an AWS Partner.",
     "times": [
       {
         "id": "1795134729222001klNC",
@@ -23142,7 +23142,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Instant, vast scale and elasticity. Infrastructure as Code. Eventual consistency. Immutable infrastructure. Serverless. Event-driven computing. Internet of Things. Chaos engineering. Zero trust. Pervasive observability. Twenty years of cloud have produced an extraordinary density of patterns each arriving with conviction and shaping what came next. Some became invisible foundations we build on without thinking. Others evolved in ways nobody predicted. And the evolution continues now with agentic architectures. What has stood the test of time? What's still evolving? And what can we learn to be ready for the next twenty years?",
+    "abstract": "Instant, vast scale and elasticity. Infrastructure as Code. Eventual consistency. Immutable infrastructure. Serverless. Event-driven computing. Internet of Things. Chaos engineering. Zero trust. Pervasive observability. Twenty years of cloud have produced an extraordinary density of patterns — each arriving with conviction and shaping what came next. Some became invisible foundations we build on without thinking. Others evolved in ways nobody predicted. And the evolution continues — now with agentic architectures. What has stood the test of time? What's still evolving? And what can we learn to be ready for the next twenty years?",
     "times": [
       {
         "id": "1795134731300001ky6F",
@@ -23179,7 +23179,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Instant, vast scale and elasticity. Infrastructure as Code. Eventual consistency. Immutable infrastructure. Serverless. Event-driven computing. Internet of Things. Chaos engineering. Zero trust. Pervasive observability. Twenty years of cloud have produced an extraordinary density of patterns each arriving with conviction and shaping what came next. Some became invisible foundations we build on without thinking. Others evolved in ways nobody predicted. And the evolution continues now with agentic architectures. What has stood the test of time? What's still evolving? And what can we learn to be ready for the next twenty years?",
+    "abstract": "Instant, vast scale and elasticity. Infrastructure as Code. Eventual consistency. Immutable infrastructure. Serverless. Event-driven computing. Internet of Things. Chaos engineering. Zero trust. Pervasive observability. Twenty years of cloud have produced an extraordinary density of patterns — each arriving with conviction and shaping what came next. Some became invisible foundations we build on without thinking. Others evolved in ways nobody predicted. And the evolution continues — now with agentic architectures. What has stood the test of time? What's still evolving? And what can we learn to be ready for the next twenty years?",
     "times": [
       {
         "id": "1795134731185001k8kO",
@@ -25203,7 +25203,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Your customers don't experience departments they experience one journey. But siloed systems, fragmented data, and manual processes between teams create gaps they absolutely feel. This session introduces new Amazon Connect Customer capabilities that close those gaps end to end. Come see how these capabilities work together to deliver the seamless experience your customers expect and the certainty your business demands.",
+    "abstract": "Your customers don't experience departments — they experience one journey. But siloed systems, fragmented data, and manual processes between teams create gaps they absolutely feel. This session introduces new Amazon Connect Customer capabilities that close those gaps end to end. Come see how these capabilities work together to deliver the seamless experience your customers expect and the certainty your business demands.",
     "times": [
       {
         "id": "1795134728420001k3nn",
@@ -27982,7 +27982,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Amazon EC2 continues to push the boundaries of cloud compute. Join this session to explore the latest innovations from new AWS Graviton processors to the newest Intel, AMD, and Mac instances built for demanding workloads. Hear how customers are using EC2 to accelerate application development, high-performance computing, and AI inference on the CPU. Learn how the AWS Nitro System delivers strong isolation and performance, and leave with practical guidance to match the right EC2 instance to your workload.",
+    "abstract": "Amazon EC2 continues to push the boundaries of cloud compute. Join this session to explore the latest innovations — from new AWS Graviton processors to the newest Intel, AMD, and Mac instances built for demanding workloads. Hear how customers are using EC2 to accelerate application development, high-performance computing, and AI inference on the CPU. Learn how the AWS Nitro System delivers strong isolation and performance, and leave with practical guidance to match the right EC2 instance to your workload.",
     "times": [
       {
         "id": "1795134722400001kbfC",
@@ -42325,7 +42325,7 @@
   {
     "id": "1795047343912001HcSW",
     "code": "COP344-S-SC2",
-    "title": "Agentic AI Needs Agentic Infrastructure: Autonomy on Amazon EKS (sponsored by ScaleOps)",
+    "title": "Autonomous Orchestration for AI Infrastructure: Autonomy on Amazon EKS (sponsored by ScaleOps)",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -43457,7 +43457,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "You canât validate resilience by manually reviewing every service, dependency, and failover plan, especially as systems grow. In this session, learn how the next generation of AWS Resilience Hub helps teams assess and prove the operational resilience of their end-to-end services. Through a real-world example, follow a finding from assessment to remediation, validation and re-assessment, using DevOps Agent to investigate. See how to automate quarterly DR tests with your own test templates and finally, learn how to turn those results into failover audit reports, leadership summaries, and a custom resilience score your organization can track over time.",
+    "abstract": "You can’t validate resilience by manually reviewing every service, dependency, and failover plan, especially as systems grow. In this session, learn how the next generation of AWS Resilience Hub helps teams assess and prove the operational resilience of their end-to-end services. Through a real-world example, follow a finding from assessment to remediation, validation and re-assessment, using DevOps Agent to investigate. See how to automate quarterly DR tests with your own test templates and finally, learn how to turn those results into failover audit reports, leadership summaries, and a custom resilience score your organization can track over time.",
     "times": [
       {
         "id": "1795134722147001kuKW",
@@ -46381,7 +46381,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "This session provides a deep dive into Amazon DynamoDB and shares insights into how DynamoDB is architected and how itâs able to deliver the scalability and response times that customers have come to expect. DynamoDB is used by over one million AWS customers, and powers hundreds of applications that exceed half a million requests per second. In this talk we explore the architecture of DynamoDB, and of several specific features. You will understand how we architected DynamoDB to deliver predictable low latency at any scale, and how best to develop your own applications to delight your customers.",
+    "abstract": "Nearly 15 years ago, Amazon DynamoDB promised predictable performance at any scale through a simple API. The API is unchanged, but almost everything under it is new. DynamoDB serves over one million customers and handles an average of over a billion requests every second. In this session, dive deep into the architecture behind that scale. See how the team replaced core storage node data structures while serving traffic, and explore native vector search. Learn how the new bulk put items feature loads data into live tables, and how open source ExtendDB brings the DynamoDB API to other datastores. Leave with design rules for your own applications.",
     "times": [
       {
         "id": "1795134734242001kc3t",
@@ -46416,7 +46416,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "This session provides a deep dive into Amazon DynamoDB and shares insights into how DynamoDB is architected and how itâs able to deliver the scalability and response times that customers have come to expect. DynamoDB is used by over one million AWS customers, and powers hundreds of applications that exceed half a million requests per second. In this talk we explore the architecture of DynamoDB, and of several specific features. You will understand how we architected DynamoDB to deliver predictable low latency at any scale, and how best to develop your own applications to delight your customers.",
+    "abstract": "Nearly 15 years ago, Amazon DynamoDB promised predictable performance at any scale through a simple API. The API is unchanged, but almost everything under it is new. DynamoDB serves over one million customers and handles an average of over a billion requests every second. In this session, dive deep into the architecture behind that scale. See how the team replaced core storage node data structures while serving traffic, and explore native vector search. Learn how the new bulk put items feature loads data into live tables, and how open source ExtendDB brings the DynamoDB API to other datastores. Leave with design rules for your own applications.",
     "times": [
       {
         "id": "1795134734129001k5KL",
@@ -48224,7 +48224,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg but combining operational and analytical data remains complex. This session explores emerging patterns for bridging Amazon Aurora with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include design patterns for analytical workloads, performance optimization and reverse ETL, and deep dives into maintaining transactional consistency when streaming database changes to Amazon S3 Tables, delivery guarantees, and type mapping.",
+    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg but combining operational and analytical data remains complex. This session explores emerging patterns for bridging Amazon Aurora with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include design patterns for analytical workloads, performance optimization and reverse ETL, and deep dives into maintaining transactional consistency when replicating database changes to Amazon S3 Tables, delivery guarantees, and type mapping.",
     "times": [
       {
         "id": "1795134738526001kUYQ",
@@ -48516,7 +48516,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Your infrastructure code deserves the same developer experience as your application code. This session recaps what's new for AWS CloudFormation and the AWS CDK: early change-set validation, the CloudFormation Language Server for your IDE, Stack Refactoring without downtime, drift-aware change sets, CDK Mixins for composable abstractions, cross-account output references, and the CDK Toolkit Library. See how these capabilities shorten your dev-test cycle and strengthen deployment safety.",
+    "abstract": "Your infrastructure code deserves the same developer experience as your application code. This session recaps what’s new for AWS CloudFormation and the AWS CDK, including capabilities for building entire applications with agents, iterating on infrastructure at agent speed, and strengthening safety practices. Join us to also hear from Macquarie Group as they talk about their two-speed cloud operating model, where native CloudFormation is validated automatically against policy guardrails and an AI risk agent accelerates security review, helping teams move from idea to production faster and deliver new capabilities to clients sooner.",
     "times": [
       {
         "id": "1795134722985001k3rg",
@@ -48629,7 +48629,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Amazon teams using Kiro and AI-native workflows are shipping features in hours that used to take weeks. But the gains didn't come from better prompts. They came from better practices, from rethinking how developers and teams work instead of just adding shiny tools on top of existing SDLC processes. This session dissects three real experiments: a pathfinder initiative, a structured sprint, and in-situ pilots across 50+ teams. You'll learn the five practices that compound into 4.5xâ10x gains, the mistakes that kill momentum, and how to run your own pilot starting Monday.",
+    "abstract": "Amazon teams using Kiro and AI-native workflows are shipping features in hours that used to take weeks. But the gains didn't come from better prompts. They came from better practices, from rethinking how developers and teams work instead of just adding shiny tools on top of existing SDLC processes. This session dissects three real experiments: a pathfinder initiative, a structured sprint, and in-situ pilots across 50+ teams. You'll learn the five practices that compound into 4.5x–10x gains, the mistakes that kill momentum, and how to run your own pilot starting Monday.",
     "times": [
       {
         "id": "1795134720382001kVPb",
@@ -48667,7 +48667,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Amazon teams using Kiro and AI-native workflows are shipping features in hours that used to take weeks. But the gains didn't come from better prompts. They came from better practices, from rethinking how developers and teams work instead of just adding shiny tools on top of existing SDLC processes. This session dissects three real experiments: a pathfinder initiative, a structured sprint, and in-situ pilots across 50+ teams. You'll learn the five practices that compound into 4.5xâ10x gains, the mistakes that kill momentum, and how to run your own pilot starting Monday.",
+    "abstract": "Amazon teams using Kiro and AI-native workflows are shipping features in hours that used to take weeks. But the gains didn't come from better prompts. They came from better practices, from rethinking how developers and teams work instead of just adding shiny tools on top of existing SDLC processes. This session dissects three real experiments: a pathfinder initiative, a structured sprint, and in-situ pilots across 50+ teams. You'll learn the five practices that compound into 4.5x–10x gains, the mistakes that kill momentum, and how to run your own pilot starting Monday.",
     "times": [
       {
         "id": "1795134720118001kw2S",
@@ -50008,7 +50008,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Teams pour AI into code generation and wonder why they're not shipping faster. In reality, accelerating one stage just moves the bottleneck downstream. This session follows a single task across its entire lifecycle and shows where AI compounds. We'll design and build with Kiro, pay down tech debt with AWS Transform, catch vulnerabilities early with AWS Continuum (formerly known as AWS Security Agent), ship through safe CI/CD pipelines, and resolve production issues with AWS DevOps Agentâthen feed what we learn back into the next task. Come see our vision for an SDLC where every stage moves at the same speed.",
+    "abstract": "Teams pour AI into code generation and wonder why they're not shipping faster. In reality, accelerating one stage just moves the bottleneck downstream. This session follows a single task across its entire lifecycle and shows where AI compounds. We'll design and build with Kiro, pay down tech debt with AWS Transform, catch vulnerabilities early with AWS Continuum (formerly known as AWS Security Agent), ship through safe CI/CD pipelines, and resolve production issues with AWS DevOps Agent—then feed what we learn back into the next task. Come see our vision for an SDLC where every stage moves at the same speed.",
     "times": [
       {
         "id": "1795134737537001kf5F",
@@ -51625,7 +51625,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Whether you're shipping a monolith or hundreds of microservices, every change needs to reach production safely and quickly. In this session, learn how to build a CI/CD pipeline with AWS CodePipeline and AWS CodeBuild using infrastructure as code. The pipeline will utilize AI agents running on Amazon Bedrock to review every changeâpull requests and direct commits alikeâfor security flaws, code quality, architecture, and accessibility. The agents report what they find, while you write rules to determine whether ship...or stop. AWS CodeDeploy will orchestrate canary deployments that roll back automatically when an issue is detected by an Amazon CloudWatch alarm.",
+    "abstract": "Whether you're shipping a monolith or hundreds of microservices, every change needs to reach production safely and quickly. In this session, learn how to build a CI/CD pipeline with AWS CodePipeline and AWS CodeBuild using infrastructure as code. The pipeline will utilize AI agents running on Amazon Bedrock to review every change—pull requests and direct commits alike—for security flaws, code quality, architecture, and accessibility. The agents report what they find, while you write rules to determine whether ship...or stop. AWS CodeDeploy will orchestrate canary deployments that roll back automatically when an issue is detected by an Amazon CloudWatch alarm.",
     "times": [
       {
         "id": "1795134721299001k9iZ",
@@ -55803,7 +55803,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "As organisations move from a small number of AI assistants to a distributed ecosystem of agents that can discover tools, make decisions, and act, operational excellence must evolve. Drawing on HMRCâs work to develop a governed platform model for agentic systems, this session explores a practical maturity model spanning inventory, ownership, identity, delegated authority, observability, blast-radius controls, evaluation, and human accountability. Learn how existing platform engineering, SRE, security and service-management practices can be extended across cloud and SaaS ecosystems without creating a separate governance regime for every agent or vendor. Designed for platform leaders, SREs and architects preparing to scale agents safely in complex, regulated environments.",
+    "abstract": "As organisations move from a small number of AI assistants to a distributed ecosystem of agents that can discover tools, make decisions, and act, operational excellence must evolve. Drawing on HMRC’s work to develop a governed platform model for agentic systems, this session explores a practical maturity model spanning inventory, ownership, identity, delegated authority, observability, blast-radius controls, evaluation, and human accountability. Learn how existing platform engineering, SRE, security and service-management practices can be extended across cloud and SaaS ecosystems without creating a separate governance regime for every agent or vendor. Designed for platform leaders, SREs and architects preparing to scale agents safely in complex, regulated environments.",
     "times": [
       {
         "id": "1795134721173001kJcw",
@@ -57095,7 +57095,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Building enterprise AI applications shouldn't require every team to reinvent the wheel standing up data pipelines, managing security, and keeping knowledge bases current. Blue Origin faced this at scale: dozens of teams, hundreds of data sources, and growing demand for AI apps that could reason across all of it. The answer was RAGNet, a centralized enterprise knowledge graph platform built on Amazon Neptune and Amazon Bedrock that aggregates structured and unstructured data into a secure, always-current graph any developer or AI agent can query in plain natural language.",
+    "abstract": "Building enterprise AI applications shouldn't require every team to reinvent the wheel — standing up data pipelines, managing security, and keeping knowledge bases current. Blue Origin faced this at scale: dozens of teams, hundreds of data sources, and growing demand for AI apps that could reason across all of it. The answer was RAGNet — a centralized enterprise knowledge graph platform built on Amazon Neptune and Amazon Bedrock that aggregates structured and unstructured data into a secure, always-current graph any developer or AI agent can query in plain natural language.",
     "times": [
       {
         "id": "1795134729459001kgFe",
@@ -57872,7 +57872,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Deploying AI agents in production is just the beginning. Optimizing them at scale is the real challenge. In this session, Vanguard shares how they transformed their investor-facing AI agent from functional to fast, safe, and personal. Learn the techniquesâfrom prompt caching to adaptive thinking to guardrail tuningâthat delivered 70%+ latency reduction without sacrificing safety, and how long-term memory now powers personalized conversations across sessions. Walk away with battle-tested patterns for balancing response quality, cost, and speed in agentic AI at enterprise scale.",
+    "abstract": "Deploying AI agents in production is just the beginning. Optimizing them at scale is the real challenge. In this session, Vanguard shares how they transformed their investor-facing AI agent from functional to fast, safe, and personal. Learn the techniques—from prompt caching to adaptive thinking to guardrail tuning—that delivered 70%+ latency reduction without sacrificing safety, and how long-term memory now powers personalized conversations across sessions. Walk away with battle-tested patterns for balancing response quality, cost, and speed in agentic AI at enterprise scale.",
     "times": [
       {
         "id": "1795134731985001kNAJ",
@@ -57948,7 +57948,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Financial institutions need a consistent way for independent teams to build, deploy, and govern AI agents without creating silos or losing visibility. In this session, learn how Banco Santander built Santander Cortexâa self-service platform where business teams configure, deploy, and monitor their own AI agents with tools, knowledge bases, memory, guardrails, and authorization using Amazon Bedrock AgentCore. We'll cover identity integration, agent-to-agent (A2A) interoperability across independently owned teams, and the governance model that made self-service possible without losing control. The platform runs hundreds of agents, including customer-facing chatbots serving millions of users across more than 10 countries.",
+    "abstract": "Financial institutions need a consistent way for independent teams to build, deploy, and govern AI agents without creating silos or losing visibility. In this session, learn how Banco Santander built Santander Cortex—a self-service platform where business teams configure, deploy, and monitor their own AI agents with tools, knowledge bases, memory, guardrails, and authorization using Amazon Bedrock AgentCore. We'll cover identity integration, agent-to-agent (A2A) interoperability across independently owned teams, and the governance model that made self-service possible without losing control. The platform runs hundreds of agents, including customer-facing chatbots serving millions of users across more than 10 countries.",
     "times": [
       {
         "id": "1795134735034001klv1",
@@ -58622,7 +58622,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Learn how Bridgewater Associates, a leading macroeconomic investment manager, built an agentic SDLC platform that transformed the way technology and investment teams work by leveraging AI agents to automate the software development lifecycle. Built as an AI teammate in Slack and powered by an orchestration service running these agents in secure sandboxes, the platform automates every stage of the SDLCâfrom idea inception through merge requests in GitLab to deploying code that generates investment signals. Amazon Bedrock powers their coding agents, orchestration stages, and custom agents built using agent SDKs. This session will also discuss integration with AWS frontier agents like AWS DevOps Agent.",
+    "abstract": "Learn how Bridgewater Associates, a leading macroeconomic investment manager, built an agentic SDLC platform that transformed the way technology and investment teams work by leveraging AI agents to automate the software development lifecycle. Built as an AI teammate in Slack and powered by an orchestration service running these agents in secure sandboxes, the platform automates every stage of the SDLC—from idea inception through merge requests in GitLab to deploying code that generates investment signals. Amazon Bedrock powers their coding agents, orchestration stages, and custom agents built using agent SDKs. This session will also discuss integration with AWS frontier agents like AWS DevOps Agent.",
     "times": [
       {
         "id": "1795134738093001keEb",
@@ -59460,7 +59460,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "AI is moving beyond code completion to reshape how software is built. In this session, learn how NatWest, one of the UK's largest banks, uses Kiro and agentic AI to accelerate design, development, and delivery across its engineering organization. NatWest will share how it embeds AI into everyday engineering while meeting the demands of a highly regulated environment, from security and compliance guardrails to identity and access integration and governance. Explore how the team measures developer productivity and reinvents its delivery workflows. Youâll learn how to bring agentic development to your own engineering teams.",
+    "abstract": "AI is moving beyond code completion to reshape how software is built. In this session, learn how NatWest, one of the UK's largest banks, uses Kiro and agentic AI to accelerate design, development, and delivery across its engineering organization. NatWest will share how it embeds AI into everyday engineering while meeting the demands of a highly regulated environment, from security and compliance guardrails to identity and access integration and governance. Explore how the team measures developer productivity and reinvents its delivery workflows. You’ll learn how to bring agentic development to your own engineering teams.",
     "times": [
       {
         "id": "1795134740847001kcQW",
@@ -66407,7 +66407,7 @@
   {
     "id": "1795047350027001HC9l",
     "code": "MAM207-SC2",
-    "title": "Using AI to scale legacy app modernization with Experian & ItaÃº",
+    "title": "Using AI to scale legacy app modernization with Experian & Itaú",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -66425,7 +66425,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "A successful modernization approach only matters if it scales beyond the first pilot. Experian and ItaÃº share how they grew their approach with AWS Transform and Kiro from a single engagement into an enterprise-wide operating model. Experian compresses mainframe analysis from months to days, then standardizes modernization across 550+ workloads and multiple regions with a fully agentic reverse-engineering pipeline. ItaÃº expanded to 43 business domains, processing nearly 140 million lines of code in a single month. Leave with the operating models that scale modernization from one application to the entire portfolio, unlocking AI-driven capabilities along the way. ",
+    "abstract": "A successful modernization approach only matters if it scales beyond the first pilot. Experian and Itaú share how they grew their approach with AWS Transform and Kiro from a single engagement into an enterprise-wide operating model. Experian compresses mainframe analysis from months to days, then standardizes modernization across 550+ workloads and multiple regions with a fully agentic reverse-engineering pipeline. Itaú expanded to 43 business domains, processing nearly 140 million lines of code in a single month. Leave with the operating models that scale modernization from one application to the entire portfolio, unlocking AI-driven capabilities along the way. ",
     "times": [
       {
         "id": "1795134733896001k5oW",
@@ -74110,7 +74110,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Deploying workloads across AWS accounts - whether across an organization, between business units, or alongside acquired entities - creates connectivity complexity that traditional networking options donât cleanly solve. You face IP coordination headaches, overly broad network surface exposure, and heavy per-resource infrastructure just to share a service privately. In this session, build a private interconnectivity fabric: a federated architecture where multiple organizations share services privately and bidirectionally with independent governance. Combine Amazon VPC Lattice, resource gateways, AWS PrivateLink, and AWS Resource Access Manager into a cross-organization platform covering bidirectional topologies and federated governance.",
+    "abstract": "Deploying workloads across AWS accounts - whether across an organization, between business units, or alongside acquired entities - creates connectivity complexity that traditional networking options don’t cleanly solve. You face IP coordination headaches, overly broad network surface exposure, and heavy per-resource infrastructure just to share a service privately. In this session, build a private interconnectivity fabric: a federated architecture where multiple organizations share services privately and bidirectionally with independent governance. Combine Amazon VPC Lattice, resource gateways, AWS PrivateLink, and AWS Resource Access Manager into a cross-organization platform covering bidirectional topologies and federated governance.",
     "times": [
       {
         "id": "1795134727823001kiV8",
@@ -79717,7 +79717,7 @@
   {
     "id": "1792716379689001MrpS",
     "code": "SEC002",
-    "title": "Your new playbook: Operationalizing security in a world of AI",
+    "title": "The Old Security Playbook Is Dead",
     "type": "Mainstage",
     "level": "No Level",
     "topics": [
@@ -79727,7 +79727,7 @@
     "roles": [],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "The timeline for responding to a security issue has compressed. Change is now constant and can be bewildering, and as security professionals we still need to deliver on our promises to customers. In this session, Eric Brandwine, AWS VP and Distinguished Engineer, will show you what you can do, today, to help your security team move faster and more effectively, and to adapt to the new world of change. Eric will draw on decades of experience building security at AWS to share the architectural patterns, operational best practices, and mental models that help teams move from announcement to adoption. Whether you're a security leader setting strategy or a practitioner building the systems, you'll leave with a clear understanding of how to take advantage of the new opportunities in front of you and to raise your security bar.",
+    "abstract": "The window between a vulnerability existing and being exploited has collapsed from years to minutes. As a result, standard security practices, such as patching SLAs, shift-left reviews, and traditional AppSec, are dead. Join AWS Chief Information Security Officer Amy Herzog as she shares how AWS reimagined security to stop AI-enabled threat actors. You will see the fundamentals AWS has enforced for decades, now running at machine speed, and learn what AWS does on both sides of the shared responsibility model. You will leave knowing what to change in your own operations to raise your security bar.",
     "times": [
       {
         "id": "1794001544474001mXl7",
@@ -79746,7 +79746,7 @@
   {
     "id": "1795047352280001HmdJ",
     "code": "SEC002-SC2",
-    "title": "Your new playbook: Operationalizing security in a world of AI",
+    "title": "The Old Security Playbook Is Dead",
     "type": "Mainstage",
     "level": "",
     "topics": [
@@ -83413,7 +83413,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Vulnerability management is evolving beyond detection. As AI agents generate and deploy code at machine speed, security teams need a fundamentally different approach to identifying, prioritizing, and resolving software vulnerabilities. In this session, explore how AWS thinks about the future of vulnerability management from contributing to open source vulnerability databases and detecting malicious packages before they reach your pipeline, to enforcing remediation at scale without slowing development velocity. Learn how to shift from reactive CVE chasing to a proactive posture that accounts for AI-generated code, autonomous deployments, and the expanding software supply chain.",
+    "abstract": "Vulnerability management is evolving beyond detection. As AI agents generate and deploy code at machine speed, security teams need a fundamentally different approach to identifying, prioritizing, and resolving software vulnerabilities. In this session, explore how AWS thinks about the future of vulnerability management — from contributing to open source vulnerability databases and detecting malicious packages before they reach your pipeline, to enforcing remediation at scale without slowing development velocity. Learn how to shift from reactive CVE chasing to a proactive posture that accounts for AI-generated code, autonomous deployments, and the expanding software supply chain.",
     "times": [
       {
         "id": "1795134738964001kfYb",
@@ -85734,6 +85734,35 @@
     ]
   },
   {
+    "id": "1780441480863001GR6H",
+    "code": "SEC390",
+    "title": "From finding to fix: inside AI-driven code vulnerability remediation",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [
+      "Security & Identity"
+    ],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Frontier AI finds code vulnerabilities faster than teams can act on them, so the hard problem is now deciding what matters and fixing it safely. In this deep dive, go under the hood of AWS Continuum for code vulnerabilities. See how it builds a security context graph from your code, infrastructure, and identity to determine what is reachable. It confirms exploitability with a sandboxed proof-of-concept and validates fixes before they reach your pipeline. We cover the guardrails you define and how graduated trust moves remediation from human approval to autonomous action. You leave ready to run AI-driven remediation at scale.",
+    "times": [
+      {
+        "id": "1791227263429001mOi8",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "16:00",
+        "endTime": "17:00",
+        "startTimeFormatted": "04:00 PM",
+        "endTimeFormatted": "05:00 PM",
+        "duration": 60,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Light Blue Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
     "id": "1788294137064001mZqq",
     "code": "SEC391",
     "title": "Securing your AI-accelerated software supply chain with AWS Well-Architected",
@@ -86636,7 +86665,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Most AWS workforce access hinges on a single Region and a single identity provider. When either one goes down, everyone who signs in is affectedâdevelopers can't ship, DevOps engineers can't deploy, and administrators may be locked out just when they need access most. This session applies defense in depth across four layers: IAM Identity Center multi-Region replication, direct IAM federation through AD FS, Regional AWS STS endpoints, and break-glass IAM users. You learn how to decide which layers your environment needs, the order to fail over in, and how to test the full path without disrupting production.",
+    "abstract": "Most AWS workforce access hinges on a single Region and a single identity provider. When either one goes down, everyone who signs in is affected—developers can't ship, DevOps engineers can't deploy, and administrators may be locked out just when they need access most. This session applies defense in depth across four layers: IAM Identity Center multi-Region replication, direct IAM federation through AD FS, Regional AWS STS endpoints, and break-glass IAM users. You learn how to decide which layers your environment needs, the order to fail over in, and how to test the full path without disrupting production.",
     "times": [
       {
         "id": "1795134740622001kEs6",
@@ -88785,7 +88814,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Amazon S3 Tables are setting a new standard for Apache Iceberg data lakes: fully managed, open, and AI-ready. In this session, learn everything you need to know about S3 Tables, from how we continuously optimize Iceberg tables as your data scales, to support for ingestion, migration, data protection, cost-efficiency, and performance. Weâll explore how S3 Tables make it easy for AI agents to build on Iceberg tables and dive into the latest re:Invent announcements. Hear real-world customer stories and walk away equipped to bring S3 Tables to your organization. ",
+    "abstract": "Amazon S3 Tables are setting a new standard for Apache Iceberg data lakes: fully managed, open, and AI-ready. In this session, learn everything you need to know about S3 Tables, from how we continuously optimize Iceberg tables as your data scales, to support for ingestion, migration, data protection, cost-efficiency, and performance. We’ll explore how S3 Tables make it easy for AI agents to build on Iceberg tables and dive into the latest re:Invent announcements. Hear real-world customer stories and walk away equipped to bring S3 Tables to your organization. ",
     "times": [
       {
         "id": "1795134736284001k1hv",
@@ -90307,7 +90336,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Twenty years of redefining storage, and Amazon S3 continues to evolve beyond objects to serve you wherever you are and however you work with data. This session highlights that evolution, led by the convergence of object and file storage with the launch of S3 Files, delivering full file system access to your S3 data without sacrificing scalability or economics you expect from S3. We also explore S3 Vectors for AI workloads, S3 Metadata for richer data discovery, and S3 Tables for managed Apache Iceberg data lakes. Come see whatâs launched, whatâs next, and how to put it all to work. ",
+    "abstract": "Twenty years of redefining storage, and Amazon S3 continues to evolve beyond objects to serve you wherever you are and however you work with data. This session highlights that evolution, led by the convergence of object and file storage with the launch of S3 Files, delivering full file system access to your S3 data without sacrificing scalability or economics you expect from S3. We also explore S3 Vectors for AI workloads, S3 Metadata for richer data discovery, and S3 Tables for managed Apache Iceberg data lakes. Come see what’s launched, what’s next, and how to put it all to work. ",
     "times": [
       {
         "id": "1795134728050001kQR5",
@@ -90345,7 +90374,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Twenty years of redefining storage, and Amazon S3 continues to evolve beyond objects to serve you wherever you are and however you work with data. This session highlights that evolution, led by the convergence of object and file storage with the launch of S3 Files, delivering full file system access to your S3 data without sacrificing scalability or economics you expect from S3. We also explore S3 Vectors for AI workloads, S3 Metadata for richer data discovery, and S3 Tables for managed Apache Iceberg data lakes. Come see whatâs launched, whatâs next, and how to put it all to work. ",
+    "abstract": "Twenty years of redefining storage, and Amazon S3 continues to evolve beyond objects to serve you wherever you are and however you work with data. This session highlights that evolution, led by the convergence of object and file storage with the launch of S3 Files, delivering full file system access to your S3 data without sacrificing scalability or economics you expect from S3. We also explore S3 Vectors for AI workloads, S3 Metadata for richer data discovery, and S3 Tables for managed Apache Iceberg data lakes. Come see what’s launched, what’s next, and how to put it all to work. ",
     "times": [
       {
         "id": "1795134728167001k5L9",
@@ -93650,7 +93679,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "You vibe-coded an app over the weekend. Now you want to move it to production on AWS with auth, a database, and an architecture that scales. In this hands-on session, walk your prototype from code to live app on AWS. You'll generate a migration plan, provision infrastructure with the Agent Toolkit, and deploy with AWS Blocks. Bring your own startup scenarios, and we'll work through them together with the people who built the tools.",
+    "abstract": "You vibe-coded an app over the weekend. Now you want to move it to production on AWS with auth, a database, and an architecture that scales. In this hands-on session, walk your prototype from code to live app on AWS with AWS Startup Advisor. You’ll generate a migration plan, provision infrastructure, and deploy. Bring your own startup scenarios, and we’ll work through them together with the people who built the tools.",
     "times": [
       {
         "id": "1793656377404001MHxU",
@@ -97417,7 +97446,7 @@
   {
     "id": "1780442243401001cWq2",
     "code": "SVS349-R1",
-    "title": "Managing Lambda Runtimes at Scale for Platform Teams",
+    "title": "Patch once, update everywhere: Lambda Runtimes you control",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -97563,7 +97592,7 @@
   {
     "id": "1795047356984001Hxm2",
     "code": "SVS351-SC2",
-    "title": "Lambda Managed Instances: EC2 Power with Serverless Simplicity",
+    "title": "GPU-accelerated serverless compute with AWS Lambda",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -97581,7 +97610,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "AWS Lambda Managed Instances enables you to run Lambda functions on your choice of EC2 compute. With Lambda Managed Instances, you can optimize the performance and cost efficiency of your functions by utilizing specialized EC2 instance types and EC2 pricing benefits, while maintaining the familiar Serverless programming model and benefits like automatic patching, scaling, and 200+ AWS services integration for event-driven workloads. This session will provide an in-depth overview of how to get started with Lambda Managed Instances, recent launches like 90-minute function timeout, enhanced observability, and a behind-the-scenes look at how Lambda manages and scales your instances to ensure a seamless serverless experience.",
+    "abstract": "Running GPU workloads today means managing instance lifecycle, patching, scaling decisions, and integrating with event sources yourself. Lambda Managed Instances now support GPU-accelerated functions, bringing Lambda's programming model to accelerated compute. In this session, see how to run ML inference with custom models and fine-tuned open-source LLMs, power agentic workflows that combine GPU inference with isolated code execution on Lambda MicroVMs, and accelerate media processing and rendering. We cover multi-concurrency for cost-efficient GPU sharing, auto-scaling across GPU utilization, CPU utilization, and concurrency saturation, fast container loading with SOCI.",
     "times": [
       {
         "id": "1795134727694001kxk7",
