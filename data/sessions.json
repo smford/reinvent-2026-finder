@@ -2108,93 +2108,6 @@
     ]
   },
   {
-    "id": "1792713993338001of3Y",
-    "code": "ACT067-R1",
-    "title": "[PLACEHOLDER] Startup Plaza",
-    "type": "Featured experience",
-    "level": "No Level",
-    "topics": [
-      "Cloud Operations"
-    ],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "Caesars Forum",
-    "campus": "Caesars Campus",
-    "abstract": "[PLACEHOLDER]",
-    "times": [
-      {
-        "id": "1794870156894001wtPL",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "startTime": "08:00",
-        "endTime": "18:00",
-        "startTimeFormatted": "08:00 AM",
-        "endTimeFormatted": "06:00 PM",
-        "duration": 600,
-        "room": "Caesars Forum | Level 1 | Forum Event Plaza",
-        "venue": "Caesars Forum"
-      }
-    ]
-  },
-  {
-    "id": "1792713993169001o1Zo",
-    "code": "ACT067-R2",
-    "title": "[PLACEHOLDER] Startup Plaza",
-    "type": "Featured experience",
-    "level": "No Level",
-    "topics": [
-      "Cloud Operations"
-    ],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "Caesars Forum",
-    "campus": "Caesars Campus",
-    "abstract": "[PLACEHOLDER]",
-    "times": [
-      {
-        "id": "1794870334479001Do14",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "startTime": "08:00",
-        "endTime": "17:00",
-        "startTimeFormatted": "08:00 AM",
-        "endTimeFormatted": "05:00 PM",
-        "duration": 540,
-        "room": "Caesars Forum | Level 1 | Forum Event Plaza",
-        "venue": "Caesars Forum"
-      }
-    ]
-  },
-  {
-    "id": "1792713993253001oGTk",
-    "code": "ACT067-R3",
-    "title": "[PLACEHOLDER] Startup Plaza",
-    "type": "Featured experience",
-    "level": "No Level",
-    "topics": [
-      "Cloud Operations"
-    ],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "Caesars Forum",
-    "campus": "Caesars Campus",
-    "abstract": "[PLACEHOLDER]",
-    "times": [
-      {
-        "id": "1794870405309001OlLw",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "08:00",
-        "endTime": "17:00",
-        "startTimeFormatted": "08:00 AM",
-        "endTimeFormatted": "05:00 PM",
-        "duration": 540,
-        "room": "Caesars Forum | Level 1 | Forum Event Plaza",
-        "venue": "Caesars Forum"
-      }
-    ]
-  },
-  {
     "id": "1793256814383001LCtY",
     "code": "ACT068-R",
     "title": "re:Invent SWAG",
@@ -2817,14 +2730,14 @@
     "type": "Lightning talk",
     "level": "100 – Foundational",
     "topics": [
-      "Analytics",
+      "Architecture",
       "Artificial Intelligence",
-      "Industry Solutions"
+      "Databases"
     ],
     "areasOfInterest": [
       "Agentic AI",
-      "Application Security",
-      "Automation"
+      "Event-Driven Architecture",
+      "Machine Learning"
     ],
     "roles": [
       "Business Executive",
@@ -11875,7 +11788,7 @@
   {
     "id": "1780441464414001GeGm",
     "code": "AIM350",
-    "title": "Web Search on Amazon Bedrock and AgentCore: Give your agents web intelligence",
+    "title": "Web Search on Amazon Bedrock and AgentCore Sub-title: Give your agents web intelligence",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -32284,7 +32197,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Can AI agents help us make better database capacity and cost decisions, or do they just create more alerts? Weâ€™ll start with two concrete AWS examples: an RDS for PostgreSQL workload where spending more may protect reliability, and a Redshift workload where daily contention raises the question of shared versus isolated capacity. Then weâ€™ll compare how teams use telemetry, runbooks, agent recommendations, and human approval to make these decisions. Bring a database challenge or an agent experiment of your own. This is a peer discussion about what works in practice, not a product demo.",
+    "abstract": "Can AI agents help us make better database capacity and cost decisions, or do they just create more alerts? We’ll start with two concrete AWS examples: an RDS for PostgreSQL workload where spending more may protect reliability, and a Redshift workload where daily contention raises the question of shared versus isolated capacity. Then we’ll compare how teams use telemetry, runbooks, agent recommendations, and human approval to make these decisions. Bring a database challenge or an agent experiment of your own. This is a peer discussion about what works in practice, not a product demo.",
     "times": [
       {
         "id": "1794854372962001M0jb",
@@ -35180,7 +35093,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Organizations are moving quickly to adopt data mesh and data and AI product architectures across large, federated enterprises. Yet many are running into familiar challenges with governance, organizational silos, and broader data dysfunction. In this meetup, weâ€™ll share real-world stories and discuss whatâ€™s working, whatâ€™s not, and how organizations are combining technology and process to establish effective governance and drive meaningful business outcomes.\n",
+    "abstract": "Organizations are moving quickly to adopt data mesh and data and AI product architectures across large, federated enterprises. Yet many are running into familiar challenges with governance, organizational silos, and broader data dysfunction. In this meetup, we’ll share real-world stories and discuss what’s working, what’s not, and how organizations are combining technology and process to establish effective governance and drive meaningful business outcomes.",
     "times": [
       {
         "id": "1794854373637001Mphp",
@@ -35258,7 +35171,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Your next AWS bill might not be driven by servers. It might be driven by tokens.\n\nAI is changing the economics of the cloud. Every model call, token, inference request, and autonomous agent introduces a new cost decision, and traditional cloud optimization alone isnâ€™t enough. The FinOps Control Room brings practitioners together to investigate the economics behind modern AWS workloads, from infrastructure and architecture choices to AI inference, tokenomics, agent costs, and runaway usage.\n\nExpect real-world stories, practical strategies, and candid conversations on making AI and cloud spend visible, measurable, and accountable. Bring your toughest cost mystery. Letâ€™s open the dashboard, follow the money, and figure out whatâ€™s really driving the bill.",
+    "abstract": "Your next AWS bill might not be driven by servers. It might be driven by tokens.\n\nAI is changing the economics of the cloud. Every model call, token, inference request, and autonomous agent introduces a new cost decision, and traditional cloud optimization alone isn’t enough. The FinOps Control Room brings practitioners together to investigate the economics behind modern AWS workloads, from infrastructure and architecture choices to AI inference, tokenomics, agent costs, and runaway usage.\n\nExpect real-world stories, practical strategies, and candid conversations on making AI and cloud spend visible, measurable, and accountable. Bring your toughest cost mystery. Let’s open the dashboard, follow the money, and figure out what’s really driving the bill.",
     "times": [
       {
         "id": "1794854373744001M9NT",
@@ -47321,7 +47234,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "In this session, learn patterns for executing fast, safe, cost-aware bulk operations in Amazon DynamoDB using AWS Glue, Spark SQL, and open source tooling that hides the complexity. Discover how to find, filter, diff, load, and update billions of items in parallel. Explore how lightweight AI can make bulk work more powerful and user-friendly. Learn proven patterns, real-world workload insights, and tools that simplify DynamoDB bulk processing.",
+    "abstract": "In this session, learn patterns for executing fast, safe, cost-aware bulk operations in Amazon DynamoDB using AWS Glue, Spark SQL, and open source tooling that hides the complexity. Discover how to find, filter, diff, load, and update billions of items in parallel. Explore how lightweight AI can make bulk work more powerful and user-friendly. Learn proven patterns, real-world workload insights, and tools that simplify DynamoDB bulk processing. Also, get an overview of the newly released bulk put items feature, which writes data from Amazon S3 into existing DynamoDB tables.",
     "times": [
       {
         "id": "1790025521750001CHA9",
@@ -48985,11 +48898,15 @@
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
-      "Cloud Operations",
+      "Architecture",
+      "Artificial Intelligence",
+      "Databases",
       "Developer Tools"
     ],
     "areasOfInterest": [
-      "Innovation & Transformation"
+      "Agentic AI",
+      "Governance, Risk & Compliance",
+      "Machine Learning"
     ],
     "roles": [
       "Developer / Engineer"
@@ -52159,7 +52076,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Experience a dynamic simulation of leading a digital transformation initiative. Navigate cloud migration, security automation, and operational excellence challenges. Architect secure cloud environments while balancing stakeholder needs and compliance. Compete to optimize speed, security, and innovation amid real-world obstacles. Gain actionable insights into cloud security governance and risk-aligned architecture.",
+    "abstract": "Experience a dynamic simulation of leading a digital transformation initiative. Navigate cloud migration, security automation, and operational excellence challenges. Architect secure cloud environments while balancing stakeholder needs and compliance. Compete to optimize speed, security, and innovation amid real-world obstacles. Gain actionable insights into cloud security governance and risk-aligned architecture. Walk-ins welcome.",
     "times": [
       {
         "id": "1791311199111001NuKV",
@@ -52233,7 +52150,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Quantum computing is advancingâ€”is your cryptographic infrastructure ready? In this immersive tabletop, executives will confront the urgent reality that current public-key cryptographic standards face obsolescence. Make high-stakes decisions on migration timelines, technology selection, and stakeholder coordination as quantum threats loom over customer data, transaction systems, and competitive intelligence. Balance budget constraints against discovery, risk prioritization, and implementation speed while navigating regulatory requirements and operational continuity. Compete to build quantum-resistant infrastructure before adversaries exploit today's vulnerabilities. Leave with actionable strategies for leading a post-quantum cryptography migration that protects trust and secures competitive advantage.",
+    "abstract": "Quantum computing is advancing—is your cryptographic infrastructure ready? In this immersive tabletop, executives will confront the urgent reality that current public-key cryptographic standards face obsolescence. Make high-stakes decisions on migration timelines, technology selection, and stakeholder coordination as quantum threats loom over customer data, transaction systems, and competitive intelligence. Balance budget constraints against discovery, risk prioritization, and implementation speed while navigating regulatory requirements and operational continuity. Compete to build quantum-resistant infrastructure before adversaries exploit today's vulnerabilities. Leave with actionable strategies for leading a post-quantum cryptography migration that protects trust and secures competitive advantage. Walk-ins welcome.",
     "times": [
       {
         "id": "1791311405748001b0rx",
@@ -59386,7 +59303,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Operating global payments infrastructure requires AI that is secure, reliable, and scalable across internal and customer-facing experiences. Learn how Stripe built a shared agent platform for Kai, its company-wide AI coworker, and hundreds of other AI workflows. Stripe will share how it integrated Amazon Bedrock AgentCore Runtime and Amazon Bedrock AgentCore Code Interpreter with its existing infrastructure, data-access controls, and security model. Discover the architectural decisions that helped Stripe move rapidly from prototype to company-wide adoption, supporting more than 10,000 employees and nearly 500,000 Kai sessions each week.",
+    "abstract": "Operating global payments infrastructure requires AI that is secure, reliable, and scalable across internal and customer-facing experiences. Learn how Stripe built a shared agent platform for Kai, its company-wide AI coworker, and hundreds of other AI workflows. Stripe will share how it integrated Amazon Bedrock AgentCore Runtime and Amazon Bedrock AgentCore Code Interpreter with its existing infrastructure, data-access controls, and security model. Discover the architectural decisions that helped Stripe move rapidly from prototype to company-wide adoption, supporting more than 10,000 employees and nearly 500,000 Kai turns each week.",
     "times": [
       {
         "id": "1790025527073001Cqkp",
@@ -64696,7 +64613,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "What formal properties must a software representation satisfy for agents to manage entire application lifecycles autonomously - reasoning at the specification level, not the code level? This session examines the open scientific questions behind agentic code understanding: encoding both structural topology and business semantics into a unified knowledge graph, extracting and grounding business rules when institutional context has been lost, enabling agent reasoning over large heterogeneous graphs without coherence degradation, and establishing deterministic validation signals that replace human judgment with formal guarantees. Drawing from graph theory, knowledge representation, specification mining, and formal verification research, we explore what makes these problems hard, where current approaches break at scale, and what architectural principles make full-lifecycle autonomy tractable. Attendees will leave with a rigorous understanding of the representation and reasoning foundations required for agents that don’t just generate code but understand, validate, evolve, and replace software as knowledge.",
+    "abstract": "What formal properties must a software representation satisfy for agents to manage entire application lifecycles autonomously — reasoning at the specification level, not the code level? This session examines the open scientific questions behind agentic code understanding: encoding both structural topology and business semantics into a unified knowledge graph, extracting and grounding business rules when institutional context has been lost, enabling agent reasoning over large heterogeneous graphs without coherence degradation, and establishing deterministic validation signals that replace human judgment with formal guarantees. Drawing from graph theory, knowledge representation, specification mining, and formal verification research, we explore what makes these problems hard, where current approaches break at scale, and what architectural principles make full-lifecycle autonomy tractable. Attendees will leave with a rigorous understanding of the representation and reasoning foundations required for agents that don’t just generate code but understand, validate, evolve, and replace software as knowledge.",
     "times": [
       {
         "id": "1792635515625001vTQX",
@@ -64831,7 +64748,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Every time we rank an LLM, we're building a model of human preference - yet for most queries there's no ground truth, only a person's sense of which answer is better, shifting with expertise, culture, and expectations. This session examines how we model preference across two regimes: pairwise battles, arena-style voting ranked through Bradley-Terry, and agentic systems, where preference spans long-horizon, multi-step, tool-using tasks. Reward models and LLM-as-judge are themselves learned preference models; from our experience at Amazon, we examine when to trust them and how to separate progress from preference-overfitting. Attendees will learn what modeling preference at scale demands.",
+    "abstract": "Every time we rank an LLM, we're building a model of human preference — yet for most queries there's no ground truth, only a person's sense of which answer is better, shifting with expertise, culture, and expectations. This session examines how we model preference across two regimes: pairwise battles, arena-style voting ranked through Bradley-Terry, and agentic systems, where preference spans long-horizon, multi-step, tool-using tasks. Reward models and LLM-as-judge are themselves learned preference models; from our experience at Amazon, we examine when to trust them and how to separate progress from preference-overfitting. Attendees will learn what modeling preference at scale demands.",
     "times": [
       {
         "id": "1792635592879001CH0x",
@@ -65395,7 +65312,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Amazon EC2 launched in 2006 as four services backed by a single MySQL database. Twenty years later, it is one of the largest distributed systems ever built - and most of that original architecture had to be replaced while serving production traffic, with no maintenance window and no change to the API contract customers depend on. In this session, EC2 engineers dive deep on two of the hardest migrations: making the control plane Availability Zone independent so a single-AZ event cannot escalate into a regional one, and moving EC2 metadata off MySQL. We walk through the failure modes that forced each decision, how correctness was verified before every cutover, how we proved a single-AZ failure stays in a single AZ, and the things we got wrong along the way. You will leave with migration and isolation patterns you can apply to your own systems at any scale.",
+    "abstract": "Amazon EC2 launched in 2006 as four services backed by a single MySQL database. Twenty years later, it is one of the largest distributed systems ever built — and most of that original architecture had to be replaced while serving production traffic, with no maintenance window and no change to the API contract customers depend on. In this session, EC2 engineers dive deep on two of the hardest migrations: making the control plane Availability Zone independent so a single-AZ event cannot escalate into a regional one, and moving EC2 metadata off MySQL. We walk through the failure modes that forced each decision, how correctness was verified before every cutover, how we proved a single-AZ failure stays in a single AZ, and the things we got wrong along the way. You will leave with migration and isolation patterns you can apply to your own systems at any scale.",
     "times": [
       {
         "id": "1792635625547001Ebhk",
@@ -65700,7 +65617,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AWS Emulator was built entirely by autonomous agents without a human ever touching the code base. Our initial hypothesis was simple: with the AWS SDK as a spec and AWS itself as a reference implementation, agents should be able to easily build an emulator on their own. They built a first version over a weekend. But turning that into a robust application was a much longer journey than we expected. In this talk, we pull back the curtain and talk about the machine that builds AWS Emulator. We’ll answer questions like, does this actually work? Why are you rebuilding the emulator daily from scratch, just to throw it away? Did the agents really build their own Python interpreter?",
+    "abstract": "At AWS, we're constantly looking for ways to automate parts of the building process with agents. An upcoming launch takes this to the extreme, releasing an application that was built entirely by autonomous agents without a human ever touching the code base. The agents built a first version over a weekend. But turning that into a robust application was a much longer journey than we expected. In this talk, we pull back the curtain on this upcoming launch and talk about the machine that builds the machine.",
     "times": [
       {
         "id": "1791396619270001Xhj1",
@@ -67852,7 +67769,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Batch processing has powered critical enterprise workloads for decades, from mainframes running COBOL and PL/I to distributed systems on legacy Java. The trade-off? Overnight batch cycles that business processes can no longer afford. In this session, reimagine batch as event-driven microservices using Domain-Driven Design. AWS Transform reverse-engineers business rules from legacy code across platforms with full traceability, and Kiro translates that understanding into microservices specifications, generates production code, and creates Infrastructure as Code for AWS deployment. Leave with a repeatable pattern for reimagining batch workloads as real-time, event-driven microservices built on business rules that took decades to refine. Laptop required.",
+    "abstract": "Batch processing has powered critical enterprise workloads on mainframes running COBOL and PL/I for decades. The trade-off is overnight batch cycles that business processes can no longer afford. In this session, reimagine a batch routine as event-driven microservices. AWS Transform reverse-engineers business rules from existing code with full traceability, and Kiro translates that understanding into specifications and generates production code. Leave with a repeatable pattern for reimagining batch workloads as event-driven microservices built on business rules that took decades to refine. Laptop required.",
     "times": [
       {
         "id": "1790360381396001An4z",
@@ -69707,7 +69624,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Whether you run WorkSpaces today or are evaluating cloud desktops for the first time, operational overhead follows every virtual desktop deployment: ongoing monitoring, systemic issues that surface as tickets, and end-user requests that consume administrator time. Most teams operate reactively, triaging problems after they surface and manually guiding users through resolution. This session explores how Amazon WorkSpaces Advisor is using AI to reduce resolution time for both IT administrators and end users. We'll walk through the operational challenges we're hearing from customers, share our approach to solving them, and demonstrate early results from production environments. Bring your deployment architecture questions.",
+    "abstract": "Operational overhead follows every cloud desktop deployment: monitoring, systemic issues that surface as tickets, and end-user requests that consume administrator time. This session introduces WorkSpaces Advisor an AI-powered operations agent with two new capabilities. Proactive troubleshooting watches deployment telemetry at scale, flagging issues before users notice and delivering a diagnosis with recommended remediation. End-user troubleshooting lets users self-diagnose common pre-session and in-session issues; when they can't act, it provides a clear root cause to share with their administrator. Advisor recommends; you stay in control. We demonstrate both capabilities. Bring your architecture questions.",
     "times": [
       {
         "id": "1794513622193001GPvM",
@@ -75735,7 +75652,7 @@
   {
     "id": "1780442243461001c7Po",
     "code": "NET342-R1",
-    "title": "Innovations in DNS and Amazon Route 53",
+    "title": "Amazon Route 53 Global Resolver: Anycast DNS over private connections",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -75753,7 +75670,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Join us to learn about the latest innovations in Domain Name Systems (DNS) and Amazon Route 53. This session covers new capabilities in DNS resolution and new approaches to private and public domain resolution. Join us for architecture patterns and best practices that simplify DNS at scale.",
+    "abstract": "Amazon Route 53 Global Resolver gives clients on premises, in branch offices, and on the road secure, resilient anycast DNS resolution. Now you can bring the same capabilities to clients that connect over your private connections (e.g. AWS Direct Connect, AWS Site-to-Site VPN), with no internet path required. In this chalk talk, we whiteboard architecture patterns for enabling Global Resolver over private connections. You’ll see how to keep multi-Region failover, DNS filtering, and public and private domain resolution consistent across every network path. Bring your hybrid DNS questions and leave with best practices you can apply today.",
     "times": [
       {
         "id": "1794513620615001G4hF",
@@ -75772,7 +75689,7 @@
   {
     "id": "1794504129955001XnLc",
     "code": "NET342-R2",
-    "title": "Innovations in DNS and Amazon Route 53",
+    "title": "Amazon Route 53 Global Resolver: Anycast DNS over private connections",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -75790,7 +75707,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Join us to learn about the latest innovations in Domain Name Systems (DNS) and Amazon Route 53. This session covers new capabilities in DNS resolution and new approaches to private and public domain resolution. Join us for architecture patterns and best practices that simplify DNS at scale.",
+    "abstract": "Amazon Route 53 Global Resolver gives clients on premises, in branch offices, and on the road secure, resilient anycast DNS resolution. Now you can bring the same capabilities to clients that connect over your private connections (e.g. AWS Direct Connect, AWS Site-to-Site VPN), with no internet path required. In this chalk talk, we whiteboard architecture patterns for enabling Global Resolver over private connections. You’ll see how to keep multi-Region failover, DNS filtering, and public and private domain resolution consistent across every network path. Bring your hybrid DNS questions and leave with best practices you can apply today.",
     "times": [
       {
         "id": "1794513621902001GA1X",
@@ -79814,7 +79731,7 @@
     "roles": [],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "The timeline for responding to a security issue has compressed. Change is now constant and can be bewildering, and as security professionals we still need to deliver on our promises to customers. In this session, Eric Brandwine, AWS VP and Distinguished Engineer, will show you what you can do, today, to help your security team move faster and more effectively, and to adapt to the new world of change. Eric will draw on decades of experience building security at AWS to share the architectural patterns, operational best practices, and mental models that help teams move from announcement to adoption. Whether you're a security leader setting strategy or a practitioner building the systems, you'll leave with a clear understanding of how to take advantage of the new opportunities in front of you and to raise your security bar.",
+    "abstract": "The window between a vulnerability existing and being exploited has collapsed from years to minutes. As a result, standard security practices, such as patching SLAs, shift-left reviews, and traditional AppSec, are dead. Join AWS Chief Information Security Officer Amy Herzog as she shares how AWS reimagined security to stop AI-enabled threat actors. You will see the fundamentals AWS has enforced for decades, now running at machine speed, and learn what AWS does on both sides of the shared responsibility model. You will leave knowing what to change in your own operations to raise your security bar.",
     "times": [
       {
         "id": "1795465826813001zqxE",
@@ -93052,7 +92969,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Frontier labs are racing to build AI systems that improve themselves, and they're tackling it from different angles. This panel brings together Jerry Tworek, co-founder and CEO of Core Automation, and Richard Socher, co-founder and CEO of Recursive, to discuss their work on open-ended learning algorithms, reward alignment, and hardware co-design. Led by Deap Ubhi, Director of Technology at AWS Startups, they'll explore how they're thinking about speed, safety, and scale, and where reward hacking and hardware limits get in the way. You'll leave understanding the different technical strategies emerging in frontier AI and what each one prioritizes.",
+    "abstract": "Frontier labs are racing to build AI systems that improve themselves, and they’re tackling it from different angles. This panel brings together Jerry Tworek, co-founder and CEO of Core Automation, and Tim Shi, Co-Founder of Recursive, to discuss their work on open-ended learning algorithms, reward alignment, and hardware co-design. Led by Deap Ubhi, Director of Technology at AWS Startups, they’ll explore how they’re thinking about speed, safety, and scale, and where reward hacking and hardware limits get in the way.",
     "times": [
       {
         "id": "1793658494423001olHt",
@@ -93344,7 +93261,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Enterprise AI agents are reshaping customer experience, and success requires infrastructure and architecture built for enterprise scale. Join Pol Sanchez, founder of Sierra, in this fireside chat to explore the infrastructure demands that separate agents that work at scale from those that only work in demos: reliability, low latency, burst capacity, and the security and compliance posture that regulated industries demand. Discover why the winning architecture isn't locked to a single model. Instead, choose and swap models based on the task, with Amazon Bedrock enabling that diversity at scale. Learn how the future of agents extends beyond smarter individual agents to specialized agents collaborating directly in real conversations, sharing context, and resolving more customer issues in fewer interactions while keeping customers in control.",
+    "abstract": "Enterprise AI agents are reshaping customer experience, and success requires infrastructure and architecture built for enterprise scale. Join Pol Peiffer, Head of Product for Sierra, in this fireside chat to explore the infrastructure demands that separate agents that work at scale from those that only work in demos: reliability, low latency, burst capacity, and the security and compliance posture. Discover why the winning architecture isn’t locked to a single model. Instead, choose and swap models based on the task, with Amazon Bedrock. Learn how the future of agents extends beyond smarter individual agents.",
     "times": [
       {
         "id": "1793648846835001Np9M",
@@ -93396,7 +93313,7 @@
   {
     "id": "1793655183609001nUpp",
     "code": "SUP231",
-    "title": "Personal AI agents that learn: building with Hermes Agent on AWS",
+    "title": "Personal AI agents that learn: Building with Hermes Agent on AWS",
     "type": "Featured experience",
     "level": "200 – Intermediate",
     "topics": [
@@ -96400,7 +96317,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Java on Lambda used to mean cold start anxiety and compromised JIT performance. Not anymore. SnapStart and GraalVM native AOT deliver sub-second startup, and Lambda Managed Instances give steady-state JVM workloads full JIT optimization at EC2 economics. In this chalk talk, we go beyond cold starts: discuss refactoring patterns for moving Java monoliths to serverless, framework choices that work well on Lambda (and ones that don't), and how AI-assisted tools identify decomposition boundaries and generate Lambda handlers from existing service classes. Bring your Java architecture.",
+    "abstract": "Java on Lambda used to mean cold start anxiety and compromised JIT performance. Not anymore. SnapStart and GraalVM Native AOT deliver sub-second startup, while Lambda Managed Instances bring steady-state JVM workloads full JIT optimization at EC2 economics.  Lambda MicroVMs support long-running workloads and AI agents, while Lambda Durable Functions enable complex, stateful application orchestration. This chalk talk explores how Lambda supports a broader range of Java workloads, discusses refactoring patterns for moving Java monoliths to Serverless, framework choices on Lambda, and how AI-assisted tools identify decomposition boundaries and generate Lambda handlers from existing service classes. Bring your Java architecture!",
     "times": [
       {
         "id": "1790360398812001AF0w",
@@ -97463,7 +97380,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Lambda's managed runtimes work until your platform team needs a pinned language version, a pre-loaded monitoring agent, or an SDK that every function must use. Today that means managing custom layers, coordinating updates across teams, and hoping nobody is running a version you deprecated last quarter. In this chalk talk, we whiteboard strategies for taking control of your Lambda runtime layer. Bring your runtime requirements and the constraints you're working around today.",
+    "abstract": "Lambda's managed runtimes work until your platform team needs a pinned language version, a pre-loaded monitoring agent, or an SDK that every function must use. Customer Managed Runtimes let you define exactly what goes into your Lambda runtime, control access and patching, set deprecation schedules, and push updates to every function without redeployment. In this chalk talk, we whiteboard patterns for platform teams enforcing security mandates at scale, ISVs managing shared SDKs across millions of customer functions, and communities shipping runtimes for languages Lambda doesn't natively support. Bring your runtime requirements.",
     "times": [
       {
         "id": "1794513620817001Gf9D",
@@ -98882,7 +98799,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "A successful demo doesn’t mean production readiness. Answers vary, prompt changes alter behavior, and model updates shift results. In this spotlight lab, you evaluate an analytics agent built with Strands Agents that queries Amazon Redshift Serverless through a read-only MCP server. You build an answer key, record a baseline, and prove it can’t change data. You then score it with Amazon Bedrock AgentCore Evaluations graders for Helpfulness, Correctness, and Tool Selection Accuracy. Also, diagnose root causes from their explanations, compare two prompt fixes, confirm gains exceed grader variation, and approve or reject the fix through a predefined release gate.",
+    "abstract": "A successful agent demo does not guarantee production readiness because agents can behave inconsistently across question types and multi-turn sessions. In this spotlight lab, you build two custom evaluators for an agent: THELMA, which scores single-turn RAG quality across seven dimensions including hallucination detection via groundedness scoring, and Mind the Goal, which computes Goal Success Rate across entire conversations and attributes failures to root causes. You register both as native AgentCore evaluators, run batch evaluations, and use diagnostic outputs to pinpoint exactly what to optimize first. ",
     "times": [
       {
         "id": "1790018975367001cAQK",
