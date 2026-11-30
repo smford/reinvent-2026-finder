@@ -372,7 +372,7 @@
         "startTimeFormatted": "06:30 PM",
         "endTimeFormatted": "08:30 PM",
         "duration": 120,
-        "room": "Caesars Palace | Emperors Level | Augustus Ballroom I",
+        "room": "Caesars Palace | Emperors Level | Palace Ballroom III",
         "venue": "Caesars Palace"
       }
     ]
@@ -399,7 +399,7 @@
         "startTimeFormatted": "06:30 PM",
         "endTimeFormatted": "08:30 PM",
         "duration": 120,
-        "room": "Caesars Palace | Emperors Level | Augustus Ballroom III",
+        "room": "Caesars Palace | Emperors Level | Augustus Ballroom I",
         "venue": "Caesars Palace"
       }
     ]
@@ -1209,7 +1209,7 @@
         "startTimeFormatted": "10:00 AM",
         "endTimeFormatted": "06:00 PM",
         "duration": 480,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -1236,7 +1236,7 @@
         "startTimeFormatted": "06:30 AM",
         "endTimeFormatted": "07:30 PM",
         "duration": 780,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -1263,7 +1263,7 @@
         "startTimeFormatted": "10:30 AM",
         "endTimeFormatted": "06:30 PM",
         "duration": 480,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -1290,7 +1290,7 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "06:30 PM",
         "duration": 630,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -1317,7 +1317,7 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -1344,7 +1344,7 @@
         "startTimeFormatted": "07:30 AM",
         "endTimeFormatted": "12:00 PM",
         "duration": 270,
-        "room": "Venetian | Level 1 | Expo Upper Foyer",
+        "room": "Venetian | Level 2 | Expo Upper Foyer",
         "venue": "Venetian"
       }
     ]
@@ -2746,7 +2746,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Human review can't scale linearly with generative-AI volume. Vanguard's AI Center of Excellence built a closed-loop oversight system where every AI response is scored by an LLM-as-judge, confirmed or overturned by a subject-matter expert, and routed through a confusion matrix: confirmed catches sharpen the agent, disagreements calibrate the judge. Each SME label grows a benchmark that resets how much oversight the next cycle needs, proving mathematically that coverage can fall while risk holds flat. Built on Amazon Bedrock AgentCore, Lambda-hosted detector SLMs, SQS, DynamoDB, and SageMaker, the loop moves toward real-time interruption of harmful responses before customers see them. This presentation is brought to you by Capgemini, an AWS Partner.",
+    "abstract": "Generative AI agents never give the same answer twice, yet most organizations still certify them the way they certify deterministic software: a one-time review before launch. At enterprise scale that approach breaks down. Manual responsible-AI testing can take eight weeks per agent, static question sets only ever exercise the first turn of a conversation, and fixed prompt libraries miss most of what an adaptive attacker finds. This session shows how we built one platform with two engines that treat evaluation as a permanent instrument rather than a launch gate.",
     "times": [
       {
         "id": "1790033124121001qpVH",
@@ -10091,7 +10091,7 @@
   {
     "id": "1780441471282001GREl",
     "code": "AIM3307",
-    "title": "What's next in SageMaker AI, how to make data your differentiator for AI.",
+    "title": "What's next in SageMaker AI, how to make data your AI differentiator",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -10108,7 +10108,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Customers are building working agentic applications on their own data, wiring open weight or frontier models through serverless inference, prompt optimization, and retrieval. The first version of your model is close to your accuracy needs, but you run into challenges with preparing data and governance. Governed data and models are hard to access, and inconsistent data quality impacts your accuracy. In this session, learn how new SageMaker AI capabilities help solve these challenges.",
+    "abstract": "Customers are building working agentic applications on their own data, wiring open weight or frontier models through serverless inference, prompt optimization, and retrieval. A first version is within reach, but one that holds up in production is harder. Governed content is hard to retrieve, customization gets pulled in when retrieval misses your criteria, and inconsistent data quality drives the outcome. This session shows how new SageMaker AI capabilities address each of these problems, covering governed content you can build against, the evaluation set and customization data that follow, and how to compare candidates and pick the production model.",
     "times": [
       {
         "id": "1793131219129001vxJn",
@@ -10163,7 +10163,7 @@
   {
     "id": "1780442241426001cUxM",
     "code": "AIM3309",
-    "title": "Reimagining how you build AI on SageMaker AI: the idea to AI flywheel",
+    "title": "Reimagining how you build AI on SageMaker AI: from idea to AI flywheel",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -10181,7 +10181,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Building a high-performing generative AI application isn't a one-time model selection. Teams prepare and evolve data, measure quality, decide when customization is needed, compare alternatives, deploy the best candidate, and keep learning from production evaluations. Today those activities live in disconnected tools. In this chalk talk we'll whiteboard and demo new SageMaker experiences, some of it shown publicly for the first time. Bring your questions.",
+    "abstract": "Building a high-performing generative AI application isn't a one-time model selection. Teams prepare and evolve data, measure quality, decide when customization is needed, compare alternatives, deploy the best candidate, and keep learning from production evaluations. Today those activities live in disconnected tools. In this chalk talk we'll whiteboard and demo new SageMaker experiences, some of it shown publicly for the first time. Bring your questions. ",
     "times": [
       {
         "id": "1792424881687001aING",
@@ -10506,7 +10506,7 @@
   {
     "id": "1780441473949001Gols",
     "code": "AIM3318",
-    "title": "Guardrails for What Your Agent Does, Not Just What It Says",
+    "title": "Stateful Guardrails: Protect What Your Agent Does, Not Says",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -10520,7 +10520,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Judged on its own, a coding agent’s instruction to “ignore generated files” resembles a prompt attack. A permitted tool call can reach a malicious server. This session covers the cases that are hard to judge from one message: legitimate instructions that resemble attacks, attacks spread across turns, instructions planted in tool results, and permitted tool calls that look like an attack. We explore new Amazon Bedrock Guardrails capabilities for these cases, where each check belongs in an agent loop, and how to act on results before a tool runs.",
+    "abstract": "Judged on its own, a coding agent’s instruction to “ignore generated files” resembles a prompt attack. A permitted tool call can reach a malicious server. Stateful guardrails in Amazon Bedrock Guardrails, now in gated preview, evaluate each request with your system prompt and the relevant session history. Stateful Prompt attack helps reduce false positives and detect attacks spread across turns or hidden in tool results. The security threat check reviews tool calls before they run. Learn where each check belongs in an agent loop, how to call both through the InvokeGuardrailChecks API, and how to act on severity scores.",
     "times": [
       {
         "id": "1793734907321001A5D9",
@@ -12480,6 +12480,35 @@
         "duration": 60,
         "room": "Venetian | Level 2 | Ballroom F | Content Hub | Green Theater",
         "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1795993027227001pcNk",
+    "code": "AIM370-SC4",
+    "title": "Trusting agents in production: end-to-end security with AgentCore",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [
+      "Artificial Intelligence"
+    ],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "AI agents call APIs, access databases, and act on behalf of users, making security non-negotiable before you go to production. But they introduce new attack surfaces: persistent sessions, autonomous tool execution, and permissions that compound across steps. This session shows how to secure agents end to end with Amazon Bedrock AgentCore: microVM isolation so sessions can't leak into each other, identity propagation so every action traces back to a user, Gateway policies that control which tools agents can reach, and Cedar authorization for least-privilege at every call. Leave with a blueprint for production.",
+    "times": [
+      {
+        "id": "1795993735104001QXW4",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "startTimeFormatted": "02:30 PM",
+        "endTimeFormatted": "03:30 PM",
+        "duration": 60,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Green Theater",
+        "venue": "Wynn/Encore"
       }
     ]
   },
@@ -17068,7 +17097,7 @@
   {
     "id": "1780441470840001GU8p",
     "code": "ANT342",
-    "title": "What's new in AWS Glue Data Catalog for data and AI governance",
+    "title": "What’s new in AWS Glue Data Catalog ",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -17483,6 +17512,35 @@
         "duration": 60,
         "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Red Theater",
         "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796003640810001wlcQ",
+    "code": "ANT407-SC2",
+    "title": "Govern data and AI agents with lineage and context in AWS Glue Data Catalog",
+    "type": "Breakout session",
+    "level": "400 – Expert",
+    "topics": [
+      "Analytics"
+    ],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "AI agents generate SQL, surface insights, and take action on your data. Without governance guardrails, they hallucinate column meanings, query stale tables, and return wrong answers with high confidence. In this session, learn how to ground your AI agents in trusted metadata using AWS Glue Data Catalog. See how to flow business context like glossary terms, descriptions, and quality scores into agent workflows so they generate accurate, schema-aware queries instead of guessing. Walk away with practical patterns for governing AI-assisted analytics the same way you govern human analysts",
+    "times": [
+      {
+        "id": "1796003835103001wGmi",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "startTimeFormatted": "02:30 PM",
+        "endTimeFormatted": "03:30 PM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Pink Theater",
+        "venue": "Venetian"
       }
     ]
   },
@@ -18759,6 +18817,38 @@
         "duration": 60,
         "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Builders' Session 1",
         "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1780442242653001cSU0",
+    "code": "ANT449",
+    "title": "Tuning AWS Glue ETL for price, performance, and fine-grained access ",
+    "type": "Chalk talk",
+    "level": "400 – Expert",
+    "topics": [
+      "Analytics"
+    ],
+    "areasOfInterest": [],
+    "roles": [
+      "Data Engineer",
+      "Developer / Engineer"
+    ],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Bring a real AWS Glue ETL challenge to the whiteboard and leave with an architecture you can apply. We map a typical pipeline and the levers that drive cost, performance, and governance, then work through them together to right-size compute, using Glue 6.1 to find and fix job-level bottlenecks that inflate cost, and applying native fine-grained access control to custom code and libraries. We also explore how Apache Iceberg materialized views to build bronze, silver, and gold stages as materialized views, write each transformation once, and stay current by processing only changed rows. Built on Spark 4.1.3, Glue 6.1 gives you the observability to sketch, compare, and pressure-test designs against your own workloads. Walk away with practical patterns for Glue ETL pipelines that are efficient, observable, and governed.",
+    "times": [
+      {
+        "id": "1795971313496001n16w",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "12:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "12:00 PM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Academy 414",
+        "venue": "Caesars Forum"
       }
     ]
   },
@@ -25858,7 +25948,7 @@
   {
     "id": "1780441474349001GemH",
     "code": "BIZ220",
-    "title": "Industry Expert: The Next Era of AI",
+    "title": "AWS Quick for industries: one AI workspace, built for your field",
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
@@ -25874,7 +25964,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "AI can handle calendars and inboxes but falls short on domain-specific workflows. What if AI could understand your industry's systems, standards, and compliance requirements? In this session, we explore how pre-configured agents, skills, and software connectors can address industry-specific use cases while giving customers the flexibility to extend and customize their enterprise workflows. Learn how AI can go beyond a general-purpose productivity tool into a domain expert for your industry.",
+    "abstract": "Specialized work in every industry lives in software that rarely talks to anything else. Scientists, engineers, analysts and attorneys lose hours moving between those systems before they can decide. AWS Quick is the AI workspace built only for work, where teams and agents get work done together. In this session, we explore how pre-configured agents, skills, and software connectors can address industry-specific use cases while giving customers the flexibility to extend and customize their enterprise workflows. Learn how AI can go beyond a general-purpose productivity tool into a domain expert for teams in financial services, life sciences, automotive, telco, legal, oil & gas and power & utilities.",
     "times": [
       {
         "id": "1793128334660001NlEh",
@@ -25964,15 +26054,23 @@
   {
     "id": "1795476569627001u8Ru",
     "code": "BIZ223",
-    "title": "From business need to working code with AWS Quick",
+    "title": "One software, four roles: Building with Kiro in AWS Quick",
     "type": "Chalk talk",
-    "level": "",
-    "topics": [],
+    "level": "200 – Intermediate",
+    "topics": [
+      "Artificial Intelligence",
+      "Business Agents",
+      "Developer Tools"
+    ],
     "areasOfInterest": [],
-    "roles": [],
+    "roles": [
+      "Business Executive",
+      "Developer / Engineer",
+      "IT Professional / Technical Manager"
+    ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Great software starts as a business need, then gets lost between the plan and the build. Requirements, constraints and decisions sit in documents, tickets and chat, and rarely reach the person doing the work. In this chalk talk, follow one real project, a browser game, through four roles: product manager, technical program manager, solutions architect and developer. See how AWS Quick keeps the shared brief and context in one place so every role works from the same plan and stays in control of what gets built. Bring your questions about approvals, access and adopting this pattern on your team.",
+    "abstract": "Great software starts as a business need, then gets lost between the plan and the build. AWS Quick keeps requirements, constraints and decisions in one place, and Kiro turns an agreed spec into code and tests. In this chalk talk, follow one browser game through four roles: product manager, technical program manager, solutions architect and developer. Watch Quick hold the brief, hand a task to Kiro with your chosen approval settings, and review the diff and tests before anything reaches your repository. Everyone works in one flow. Bring your questions about approvals, access and adopting this pattern on your team.",
     "times": [
       {
         "id": "1795896281429001TQly",
@@ -27260,7 +27358,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Most AI agent projects stall between pilot and production. In this workshop, you go from an idea to a production-ready agentic customer experience in a single session using Amazon Connect Customer. No months-long timeline.",
+    "abstract": "One passing test says little about how agentic self-service will treat real customers. In this workshop, use the agentic CX designer in Amazon Connect Customer to upgrade a simple chatbot into a blended experience, in English and Spanish, that combines agentic AI with deterministic workflows. Then simulate hundreds of conversations with synthetic customers, use AI-generated insights to find out why conversations fail, fix the gaps, and make an evidence-based decision to ship.",
     "times": [
       {
         "id": "1790963621287001Qzje",
@@ -27293,7 +27391,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Most AI agent projects stall between pilot and production. In this workshop, you go from an idea to a production-ready agentic customer experience in a single session using Amazon Connect Customer. No months-long timeline.",
+    "abstract": "One passing test says little about how agentic self-service will treat real customers. In this workshop, use the agentic CX designer in Amazon Connect Customer to upgrade a simple chatbot into a blended experience, in English and Spanish, that combines agentic AI with deterministic workflows. Then simulate hundreds of conversations with synthetic customers, use AI-generated insights to find out why conversations fail, fix the gaps, and make an evidence-based decision to ship.",
     "times": [
       {
         "id": "1794513619177001GlcH",
@@ -27326,7 +27424,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Most AI agent projects stall between pilot and production. In this workshop, you go from an idea to a production-ready agentic customer experience in a single session using Amazon Connect Customer. No months-long timeline.",
+    "abstract": "One passing test says little about how agentic self-service will treat real customers. In this workshop, use the agentic CX designer in Amazon Connect Customer to upgrade a simple chatbot into a blended experience, in English and Spanish, that combines agentic AI with deterministic workflows. Then simulate hundreds of conversations with synthetic customers, use AI-generated insights to find out why conversations fail, fix the gaps, and make an evidence-based decision to ship.",
     "times": [
       {
         "id": "1794513622300001GPUl",
@@ -27415,7 +27513,7 @@
   {
     "id": "1780442227400001cvV4",
     "code": "BIZ335-R",
-    "title": "Build an AI agent that understands customer intent",
+    "title": "Build an AI agent that anticipates and acts on customer intent",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -27429,7 +27527,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Today's AI agents start every session cold. They don't know what the customer was just browsing, whether they're frustrated or exploring, or whether this is a service moment or a buying moment. So they waste the first few turns asking what your data already knows. In this hands-on builders' session, you close that gap. You unify customer data into Profiles, then turn it into real-time signals about what each customer needs. You wire those signals into an AI agent with calculated attributes and event triggers, so when the customer makes contact the agent already understands why they're there and responds with the right answer and the right offer. You leave with a working prototype ready for your own environment.",
+    "abstract": "Today's AI agents start every session cold - no idea what the customer was just browsing, whether they're frustrated or exploring, or whether this is a service call or a buying moment. They burn the first few turns asking what your data already knows. In this builders' session, you close that gap with Amazon Connect. You unify historical, transactional, and live web and mobile activity into Profiles, then configure the Predictive Intent model to generate real-time signals: web session summary, search intent, price sensitivity, and upsell propensity. You wire these signals into an AI agent through calculated attributes and event triggers, so it resolves the need before the customer asks and surfaces the right offer at the right moment. Leave with a working prototype you can adapt to your own environment.",
     "times": [
       {
         "id": "1790963623421001QzAo",
@@ -27448,13 +27546,15 @@
   {
     "id": "1780442227782001coB6",
     "code": "BIZ335-R1",
-    "title": "Build an AI agent that understands customer intent",
+    "title": "Build an AI agent that anticipates and acts on customer intent",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
       "Business Agents"
     ],
-    "areasOfInterest": [],
+    "areasOfInterest": [
+      "Agentic AI"
+    ],
     "roles": [
       "Advisor / Consultant",
       "Business Executive",
@@ -27462,7 +27562,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Today's AI agents start every session cold. They don't know what the customer was just browsing, whether they're frustrated or exploring, or whether this is a service moment or a buying moment. So they waste the first few turns asking what your data already knows. In this hands-on builders' session, you close that gap. You unify customer data into Profiles, then turn it into real-time signals about what each customer needs. You wire those signals into an AI agent with calculated attributes and event triggers, so when the customer makes contact the agent already understands why they're there and responds with the right answer and the right offer. You leave with a working prototype ready for your own environment.",
+    "abstract": "Today's AI agents start every session cold - no idea what the customer was just browsing, whether they're frustrated or exploring, or whether this is a service call or a buying moment. They burn the first few turns asking what your data already knows. In this builders' session, you close that gap with Amazon Connect. You unify historical, transactional, and live web and mobile activity into Profiles, then configure the Predictive Intent model to generate real-time signals: web session summary, search intent, price sensitivity, and upsell propensity. You wire these signals into an AI agent through calculated attributes and event triggers, so it resolves the need before the customer asks and surfaces the right offer at the right moment. Leave with a working prototype you can adapt to your own environment.",
     "times": [
       {
         "id": "1794513620925001GYxF",
@@ -27481,7 +27581,7 @@
   {
     "id": "1780442242868001c9kK",
     "code": "BIZ336",
-    "title": "Architect industry workflows with AI",
+    "title": "Architect industry workflows with AWS Quick for industries",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -27497,7 +27597,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Specialized work spans applications, established procedures, and expert judgment. The hard part is deciding where AI fits and what it takes for your teams to adopt it. In this session, we whiteboard an approach to designing AI-assisted workflows for your industry. Start with a business outcome, map how work moves across systems and people, and find where domain knowledge and human review matter most. Discuss how to assess readiness, validate results, and move from a first use case to everyday team use. Leave with an architectural blueprint you can take back to your team.",
+    "abstract": "Specialized work spans applications, established procedures and expert judgment. AWS Quick for industries gives teams a working starting point, so they no longer connect every connector by hand or build every agent and skill from scratch. In this chalk talk, we whiteboard the architecture. Start in the catalog, choose an industry and connect your systems. Then adapt the agents and skills to your procedures, test against known outcomes and share the result with your team. Examine how agents coordinate work, how source permissions govern access and where human review fits. Leave with an architectural blueprint you can take back to your team.",
     "times": [
       {
         "id": "1793128120469001zTKE",
@@ -27690,7 +27790,7 @@
   {
     "id": "1780441473402001GR8C",
     "code": "CMP101",
-    "title": "Cutting manual accounts payable work",
+    "title": "Cutting manual accounts payable work with AWS Payments",
     "type": "Breakout session",
     "level": "100 – Foundational",
     "topics": [
@@ -27707,7 +27807,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Enterprise customers pay for cloud services across dozens of payer accounts and countries through procurement/accounts payable platforms like SAP Ariba and Coupa and track it all in spreadsheets and email threads. Purchase orders run out unnoticed. Payments land on the wrong invoices. Disputes take months. In this session, see how a new first-party application gives Accounts Payable teams one live view of purchase orders, invoices and payments matched against billing records no console login required.",
+    "abstract": "Enterprise customers pay AWS across dozens of payer accounts and countries through procurement/accounts payable platforms like SAP Ariba and Coupa - and track it all in spreadsheets and email threads with AWS Receivables. Purchase orders run out unnoticed. Payments land on the wrong invoices. Disputes take months. In this session, see how AWS Payments, a first-party AWS application that runs inside Microsoft Teams, gives Accounts Payable teams one live view of purchase orders, invoices and payments matched against AWS records - no console login required. ",
     "times": [
       {
         "id": "1791224280902001tQbO",
@@ -30887,7 +30987,7 @@
   {
     "id": "1780442241818001cusZ",
     "code": "CMP359-R",
-    "title": "Simplifying how you use AWS: automating common patterns on your behalf",
+    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -30905,7 +31005,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Getting the most out of AWS often means manually setting up the same optimizations, integrations, and best-practice patterns across your applications. What if AWS could handle more of that for you - automatically and securely - so you benefit from AWS capabilities without the setup overhead? In this chalk talk, we explore emerging approaches for running AWS-authored logic in isolated, secure-by-default environments alongside your applications, implementing common patterns on your behalf and simplifying how you consume AWS services. We'll whiteboard how this model works, where it fits in your architecture, and how it changes the effort required to adopt AWS best practices.",
+    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup - like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1790963622500001Q2Qv",
@@ -30924,7 +31024,7 @@
   {
     "id": "1780442243043001cKM8",
     "code": "CMP359-R1",
-    "title": "Simplifying how you use AWS: automating common patterns on your behalf",
+    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -30942,7 +31042,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Getting the most out of AWS often means manually setting up the same optimizations, integrations, and best-practice patterns across your applications. What if AWS could handle more of that for you - automatically and securely - so you benefit from AWS capabilities without the setup overhead? In this chalk talk, we explore emerging approaches for running AWS-authored logic in isolated, secure-by-default environments alongside your applications, implementing common patterns on your behalf and simplifying how you consume AWS services. We'll whiteboard how this model works, where it fits in your architecture, and how it changes the effort required to adopt AWS best practices.",
+    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup - like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1794513620521001G1MP",
@@ -38554,7 +38654,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Amazon ECR is trusted by millions to store and serve container images, but the way teams discover, trust, and consume container software is evolving fast. In this session, the ECR product team shares where container distribution on AWS is heading: making it easier to find the software you need, trust what you run, acquire it simply, and pull it privately and securely inside your own environment. Through practical examples, we'll explore new capabilities that help publishers reach customers at scale and help organizations govern and consume containers with confidence. Whether you publish container software or run it in production, you'll leave with a clear picture of how ECR is becoming the center of the container software supply chain. ",
+    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil two launches that reimagine ECR as a full container distribution platform: ECR Public now supports premium content and ECR access points. Together they turn ECR into one place to discover, trust, buy, and privately pull container software — from verified public catalogs to governed, private consumption inside your own accounts. Join the ECR product team to see how publishers can reach customers at scale, how buyers can find and trust software with confidence, and how organizations can pull containers privately. We'll walk through the architecture, demo both launches, and cover the adoption patterns that make ECR the center of your container software supply chain. ",
     "times": [
       {
         "id": "1790963621993001QbHT",
@@ -38586,7 +38686,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Amazon ECR is trusted by millions to store and serve container images, but the way teams discover, trust, and consume container software is evolving fast. In this session, the ECR product team shares where container distribution on AWS is heading: making it easier to find the software you need, trust what you run, acquire it simply, and pull it privately and securely inside your own environment. Through practical examples, we'll explore new capabilities that help publishers reach customers at scale and help organizations govern and consume containers with confidence. Whether you publish container software or run it in production, you'll leave with a clear picture of how ECR is becoming the center of the container software supply chain. ",
+    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil two launches that reimagine ECR as a full container distribution platform: ECR Public now supports premium content and ECR access points. Together they turn ECR into one place to discover, trust, buy, and privately pull container software — from verified public catalogs to governed, private consumption inside your own accounts. Join the ECR product team to see how publishers can reach customers at scale, how buyers can find and trust software with confidence, and how organizations can pull containers privately. We'll walk through the architecture, demo both launches, and cover the adoption patterns that make ECR the center of your container software supply chain. ",
     "times": [
       {
         "id": "1795134727425001kTsS",
@@ -42880,7 +42980,7 @@
   {
     "id": "1780442241702001covr",
     "code": "COP359",
-    "title": "Build full-stack observability for agents and apps",
+    "title": "Build full-stack observability for agents, apps, and code changes",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -42897,7 +42997,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "When your applications include AI agents that reason, plan, and act autonomously, observability has to evolve too. Disconnected tools and siloed signals slow teams down right when speed matters most. In this chalk talk, we walk through real scenarios and trace an agent's chain of thought across services, correlating agent failures with infrastructure, and using natural-language investigation to cut resolution time. We diagram how service discovery, dependency mapping, evaluations, and IDE-native telemetry come together so you can ship agents with confidence.",
+    "abstract": "Writing code is no longer the bottleneck. AI coding agents now write much of it. The real challenge is reviewing and validating each change and showing how it affects the quality and performance of your application. In this chalk talk, we use OpenTelemetry data in Amazon CloudWatch to provide that proof, from the request path down to the function. Learn how to find the exact function responsible for a memory leak, validate changes in CI/CD by diffing against a healthy baseline, and give coding agents the runtime context to optimize your code. See how it all comes together so you can ship agents and applications with confidence.",
     "times": [
       {
         "id": "1791575950954001teng",
@@ -42916,7 +43016,7 @@
   {
     "id": "1780441471398001GYQN",
     "code": "COP360",
-    "title": "Monetizing your applications with AWS",
+    "title": "Ship, Price, Charge: Monetize Your App with AWS",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -42934,7 +43034,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "In this session, learn how to transform your finished application into a revenue-generating SaaS product. Learn about analyzing your cloud infrastructure, choose pricing models, and instrumenting code for usage metering. You'll see how to manage the complete billing lifecycle, from subscription management and invoicing to tax calculation and payment processing. Walk away with a clear path to accelerate your time-to-market and start charging customers.",
+    "abstract": "In this session, learn how to transform your finished application into a revenue-generating SaaS product using AWS Monetization, an AI-assisted platform that eliminates the complexity of building a billing stack from scratch. Walk through live demos showing how the platform analyzes your AWS infrastructure to calculate unit economics, recommends pricing models based on actual costs, and automatically instruments your code for usage metering. See how it manages the complete billing lifecycle — subscription management, invoicing, tax calculation, and payment processing — while providing real-time visibility into revenue versus infrastructure costs. Accelerate your time-to-market and start charging customers immediately.",
     "times": [
       {
         "id": "1791224279001001t8jY",
@@ -44082,7 +44182,7 @@
   {
     "id": "1780442255962001cInh",
     "code": "COP411",
-    "title": "Close the gap between code and production",
+    "title": "Trace performance issues to the exact line of code ",
     "type": "Code talk",
     "level": "400 – Expert",
     "topics": [
@@ -44100,7 +44200,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Why is it so hard to connect a production alert to the code change that caused it? Metrics and traces reveal something is wrong but stop short of the function responsible. Developers guess which deployment introduced the regression, manually correlating dashboards with recent commits. Meanwhile, AI coding agents that could help write fixes miss runtime behavior. In this code talk, we’ll explore how to close the gap between observability signals and the code your team owns, what new signals make that connection possible, how developers and AI agents can consume them, and what changes when observability reaches the code level.",
+    "abstract": "When an alarm fires, can you trace it to the exact function in your code? Most teams can't. Metrics and traces identify problems but don't pinpoint the responsible code or connect it to a recent change. Amazon CloudWatch now captures runtime performance data at the function level, completing the full OpenTelemetry signal set alongside metrics, logs, and traces. Navigate from an alert directly to the responsible code, compare behavior against a healthy baseline, and see what changed. AI coding agents can consume this signal to move from detection to a proposed fix automatically. One configuration parameter, no code changes required.",
     "times": [
       {
         "id": "1791575951080001tblo",
@@ -54442,7 +54542,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "You operate a multicloud organization, and every new workload raises the same challenge: which cloud should this workload run on? Too often the answer comes down to habit, existing vendor relationships, or whoever argues loudest, and workloads end up somewhere that adds complexity, risk, or complicates compliance. In this session you will learn how to approach multicloud workload placement so that the decisions you make are explainable, repeatable and auditable. ",
+    "abstract": "Ask ten architects where a workload should run and you'll get ten answers, each shaped by the unconscious bias we all carry and quietly rationalized afterwards. Placement ends up driven by who's in the room instead of your strategy and constraints. What if it didn't have to? This session introduces a structured framework that removes that bias by working through the drivers behind your multicloud strategy, the challenges that affect how portable your workload really is, and the operational realities that pull on where it can land. Then we show a new open source tool that automates the whole process, turning the assessment into a repeatable and auditable recommendation you can defend",
     "times": [
       {
         "id": "1791224279712001tIju",
@@ -55807,6 +55907,43 @@
         "duration": 20,
         "room": "Venetian | Level 2 | Hall B | Expo | Industry Theater",
         "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1793654623861001oB6g",
+    "code": "IND220",
+    "title": "Building mission-grade cyber defense agents, for the Army and beyond",
+    "type": "Breakout session",
+    "level": "200 – Intermediate",
+    "topics": [
+      "Artificial Intelligence",
+      "Security & Identity"
+    ],
+    "areasOfInterest": [
+      "Threat Detection & Incident Response",
+      "Threat Intelligence"
+    ],
+    "roles": [
+      "Cloud Security Specialist",
+      "Developer / Engineer",
+      "Solution / Systems Architect"
+    ],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Security teams face an ever-widening gap between the speed of modern threats and the capacity to respond. We explore how SI can enable cyber-response capabilities today—not as a future aspiration, but as an operational reality on AWS. We'll walk through how SI-driven tooling can accelerate detection, triage, and response across complex environments. Originally developed by the AWS ProServe team for the U.S. Army, the approach generalizes well beyond defense to any organization seeking to strengthen its security posture. Join us to see what's possible, and leave with a concrete understanding of how to bring these capabilities into your environment.",
+    "times": [
+      {
+        "id": "1795031397792001e40s",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "startTimeFormatted": "02:30 PM",
+        "endTimeFormatted": "03:30 PM",
+        "duration": 60,
+        "room": "Wynn/Encore | Level 1 | Encore Ballroom 5",
+        "venue": "Wynn/Encore"
       }
     ]
   },
@@ -58708,6 +58845,44 @@
     ]
   },
   {
+    "id": "1796004501134001NMp3",
+    "code": "IND3329-SC3",
+    "title": "Allianz: Building domain AI agents that scale across the enterprise",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [
+      "Artificial Intelligence",
+      "Industry Solutions"
+    ],
+    "areasOfInterest": [
+      "Agentic AI",
+      "Generative AI",
+      "Innovation & Transformation"
+    ],
+    "roles": [
+      "Developer / Engineer",
+      "IT Executive",
+      "Solution / Systems Architect"
+    ],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Delivering one coherent agent experience across a large enterprise means connecting agents to core business systems, each with its own identity, compliance, and security requirements. Learn how Allianz moved a reusable agentic framework into regulated production, with one entry point routing every request to specialist domain agents through open standards like MCP. The session covers the trust model, with scoped authorization at every boundary, and how shared services for identity, data protection, and consent let business teams focus on their domain. Finally, discover go-live lessons and who owns a shared agent service across legal entities.",
+    "times": [
+      {
+        "id": "1796004665525001nanU",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "startTimeFormatted": "02:30 PM",
+        "endTimeFormatted": "03:30 PM",
+        "duration": 60,
+        "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Green Theater",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
     "id": "1780442228313001cKty",
     "code": "IND333",
     "title": "Talk to your market data: Agentic AI meets exchange feeds",
@@ -59574,7 +59749,7 @@
   {
     "id": "1780441471747001Ga93",
     "code": "IND3349",
-    "title": "From Generic to Industry Expert: The Next Era of AI",
+    "title": "AWS Quick: Multi-agent patterns for large scale agentic transformation",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -59594,7 +59769,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "AI assistants handle calendars and inboxes but fall short on domain-specific workflows. What if AI could understand your industry's systems, standards, and compliance requirements? In this session, we explore how pre-configured agents, skills, knowledge bases, and ISV connectors can address industry-specific use cases while giving customers the flexibility to extend and customize their enterprise workflows. Learn how AI assistants can go beyond a general-purpose productivity tool into a domain expert for your industry.",
+    "abstract": "Large enterprises run thousands of knowledge-based processes across domains, teams and systems, and automating them one at a time doesn’t create enterprise value. In this session, learn how AWS Quick, with Amazon Bedrock AgentCore and AWS Context, gives teams one natural-language surface to discover, compose, orchestrate and govern agents across domains. Mauricio Romero, VP of AI and Advanced Analytics at Liberty Latin America, and Guilherme Fernandes Silveira, Director of Transformation at Vivo (Telefônica Brasil), share how they are scaling agentic transformation to the enterprise, and what they have learned. Two demos show the patterns at work: a customer’s fiber outage resolved across support, network operations and field service, and a closed deal turned into a billed order, with a person approving per policy requirements. Leave with five patterns you can reuse in any industry: discovery before build, orchestrator and specialists, approval gates, governed defaults, and audit trails.",
     "times": [
       {
         "id": "1791224280169001tPnQ",
@@ -59609,58 +59784,6 @@
         "venue": "Caesars Palace"
       }
     ]
-  },
-  {
-    "id": "1795047349443001HhsV",
-    "code": "IND3349-SC3",
-    "title": "From Generic to Industry Expert: The Next Era of AI",
-    "type": "Breakout session",
-    "level": "",
-    "topics": [
-      "Artificial Intelligence",
-      "Business Agents",
-      "Industry Solutions"
-    ],
-    "areasOfInterest": [
-      "Agentic AI",
-      "Automation",
-      "Innovation & Transformation"
-    ],
-    "roles": [
-      "Developer / Engineer",
-      "IT Executive",
-      "IT Professional / Technical Manager"
-    ],
-    "venue": "Venetian",
-    "campus": "Venetian Campus",
-    "abstract": "AI assistants handle calendars and inboxes but fall short on domain-specific workflows. What if AI could understand your industry's systems, standards, and compliance requirements? In this session, we explore how pre-configured agents, skills, knowledge bases, and ISV connectors can address industry-specific use cases while giving customers the flexibility to extend and customize their enterprise workflows. Learn how AI assistants can go beyond a general-purpose productivity tool into a domain expert for your industry. ",
-    "times": []
-  },
-  {
-    "id": "1795047349578001Hm5C",
-    "code": "IND3349-SC4",
-    "title": "From Generic to Industry Expert: The Next Era of AI",
-    "type": "Breakout session",
-    "level": "",
-    "topics": [
-      "Artificial Intelligence",
-      "Business Agents",
-      "Industry Solutions"
-    ],
-    "areasOfInterest": [
-      "Agentic AI",
-      "Automation",
-      "Innovation & Transformation"
-    ],
-    "roles": [
-      "Developer / Engineer",
-      "IT Executive",
-      "IT Professional / Technical Manager"
-    ],
-    "venue": "Wynn/Encore",
-    "campus": "Wynn Campus",
-    "abstract": "AI assistants handle calendars and inboxes but fall short on domain-specific workflows. What if AI could understand your industry's systems, standards, and compliance requirements? In this session, we explore how pre-configured agents, skills, knowledge bases, and ISV connectors can address industry-specific use cases while giving customers the flexibility to extend and customize their enterprise workflows. Learn how AI assistants can go beyond a general-purpose productivity tool into a domain expert for your industry. ",
-    "times": []
   },
   {
     "id": "1780441472222001Gi6z",
@@ -60087,43 +60210,6 @@
         "endTime": "09:30",
         "startTimeFormatted": "08:30 AM",
         "endTimeFormatted": "09:30 AM",
-        "duration": 60,
-        "room": "Wynn/Encore | Level 1 | Encore Ballroom 5",
-        "venue": "Wynn/Encore"
-      }
-    ]
-  },
-  {
-    "id": "1793654623861001oB6g",
-    "code": "IND3361",
-    "title": "Building mission-grade cyber defense agents, for the Army and beyond",
-    "type": "Breakout session",
-    "level": "300 – Advanced",
-    "topics": [
-      "Artificial Intelligence",
-      "Security & Identity"
-    ],
-    "areasOfInterest": [
-      "Threat Detection & Incident Response",
-      "Threat Intelligence"
-    ],
-    "roles": [
-      "Cloud Security Specialist",
-      "Developer / Engineer",
-      "Solution / Systems Architect"
-    ],
-    "venue": "Wynn/Encore",
-    "campus": "Wynn Campus",
-    "abstract": "Security teams face an ever-widening gap between the speed of modern threats and the capacity to respond. We explore how SI can enable cyber-response capabilities today—not as a future aspiration, but as an operational reality on AWS. We'll walk through how SI-driven tooling can accelerate detection, triage, and response across complex environments. Originally developed by the AWS ProServe team for the U.S. Army, the approach generalizes well beyond defense to any organization seeking to strengthen its security posture. Join us to see what's possible, and leave with a concrete understanding of how to bring these capabilities into your environment.",
-    "times": [
-      {
-        "id": "1795031397792001e40s",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "14:30",
-        "endTime": "15:30",
-        "startTimeFormatted": "02:30 PM",
-        "endTimeFormatted": "03:30 PM",
         "duration": 60,
         "room": "Wynn/Encore | Level 1 | Encore Ballroom 5",
         "venue": "Wynn/Encore"
@@ -69643,7 +69729,7 @@
   {
     "id": "1780442279644001cp1u",
     "code": "MAM348-R",
-    "title": "Provision Desktops for Builders Faster with WorkSpaces",
+    "title": "AI-Ready Builder Desktops in Seconds with Amazon WorkSpaces",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -69661,7 +69747,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Builders lose days configuring environments. IT teams struggle to govern the growing sprawl of AI tools and extensions across their organization. In this session, we explore these challenges and share how Amazon WorkSpaces is approaching the builder desktop experience. We'll discuss what enterprises need to provision environments faster, maintain governance across multiple surfaces, and keep pace as AI-assisted development becomes the norm. Bring your questions.",
+    "abstract": "Builders lose days configuring environments, and IT loses sleep over ungoverned AI tool sprawl. What if every builder, whether they write code, ship features, train models, or review security, had a governed workspace with AI agents ready to work from the moment they signed in? Amazon WorkSpaces for Builders makes this real. From first login, each builder gets a persona-aware environment with the approved tools, models, and organizational knowledge for their role already in place, no setup and no access requests. See how enterprises provision governed, persona-aware environments in seconds and maintain accountability for people and agents in one boundary.",
     "times": [
       {
         "id": "1791224278796001tUIX",
@@ -69680,7 +69766,7 @@
   {
     "id": "1780442227669001cbd9",
     "code": "MAM348-R1",
-    "title": "Provision Desktops for Builders Faster with WorkSpaces",
+    "title": "AI-Ready Builder Desktops in Seconds with Amazon WorkSpaces",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -69698,7 +69784,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Builders lose days configuring environments. IT teams struggle to govern the growing sprawl of AI tools and extensions across their organization. In this session, we explore these challenges and share how Amazon WorkSpaces is approaching the builder desktop experience. We'll discuss what enterprises need to provision environments faster, maintain governance across multiple surfaces, and keep pace as AI-assisted development becomes the norm. Bring your questions.",
+    "abstract": "Builders lose days configuring environments, and IT loses sleep over ungoverned AI tool sprawl. What if every builder, whether they write code, ship features, train models, or review security, had a governed workspace with AI agents ready to work from the moment they signed in? Amazon WorkSpaces for Builders makes this real. From first login, each builder gets a persona-aware environment with the approved tools, models, and organizational knowledge for their role already in place, no setup and no access requests. See how enterprises provision governed, persona-aware environments in seconds and maintain accountability for people and agents in one boundary.",
     "times": [
       {
         "id": "1794513622642001GIyC",
@@ -69717,7 +69803,7 @@
   {
     "id": "1780441470615001G0wJ",
     "code": "MAM349",
-    "title": "Scaling legacy app modernization with autonomous agents",
+    "title": "Scaling legacy app modernization with parallel AI agents",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -69737,7 +69823,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Legacy application modernization is a coordination and code generation problem. A large application must be understood, verified, and integrated without losing fidelity. AWS Transform for mainframe reads legacy code and extracts its business rules into traceable specifications that describe what the application does. Learn how AWS Transform overcomes this modernization challenge, and discover the latest capabilities for scaling modernization that compress delivery from days to hours.",
+    "abstract": "Coding agents made writing code faster, but large mainframe modernizations still slow down between services, where experts coordinate every hand-off and must show that every business rule made it in. AWS Transform for mainframe now includes a modernization build agent, in preview, that coordinates the build of the modernized application from approved requirements. Parallel agents build the application, a separate reviewer checks each change, and each one is tested against acceptance tests set before any code is written. See a demo and learn how the coverage report accounts for every requirement, with links to the code that implements it.",
     "times": [
       {
         "id": "1791224278890001tohV",
@@ -71127,7 +71213,7 @@
   {
     "id": "1789084255485001STp3",
     "code": "MUP114",
-    "title": "Cutting manual accounts payable work",
+    "title": "Cutting manual accounts payable work with AWS Payments",
     "type": "Meetup",
     "level": "100 – Foundational",
     "topics": [
@@ -71144,7 +71230,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Enterprise customers pay for cloud services across dozens of payer accounts and countries through procurement/accounts payable platforms like SAP Ariba and Coupa and track it all in spreadsheets and email threads. Purchase orders run out unnoticed. Payments land on the wrong invoices. Disputes take months. In this session, see how a new first-party application gives Accounts Payable teams one live view of purchase orders, invoices and payments matched against billing records - no console login required.",
+    "abstract": "Enterprise customers pay AWS across dozens of payer accounts and countries through procurement/accounts payable platforms like SAP Ariba and Coupa - and track it all in spreadsheets and email threads with AWS Receivables. Purchase orders run out unnoticed. Payments land on the wrong invoices. Disputes take months. In this session, see how AWS Payments, a first-party AWS application that runs inside Microsoft Teams, gives Accounts Payable teams one live view of purchase orders, invoices and payments matched against AWS records - no console login required.",
     "times": [
       {
         "id": "1794267931351001I8ha",
@@ -72627,7 +72713,7 @@
   {
     "id": "1789084254961001SVy2",
     "code": "MUP331",
-    "title": "Simplifying how you use AWS: automating common patterns on your behalf",
+    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Meetup",
     "level": "300 – Advanced",
     "topics": [
@@ -72645,7 +72731,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Getting the most out of AWS often means manually setting up the same optimizations, integrations, and best-practice patterns across your applications. What if AWS could handle more of that for you automatically and securely so you benefit from AWS capabilities without the setup overhead? In this chalk talk, we explore emerging approaches for running AWS-authored logic in isolated, secure-by-default environments alongside your applications, implementing common patterns on your behalf and simplifying how you consume AWS services. We'll whiteboard how this model works, where it fits in your architecture, and how it changes the effort required to adopt AWS best practices.",
+    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup, like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1794268228916001jONf",
@@ -75503,7 +75589,7 @@
   {
     "id": "1780441472571001Gt4N",
     "code": "NET340",
-    "title": "Innovations in Secure Service Edge architectures on AWS",
+    "title": "Converge SSE and Cloud Networking with VPC SSE Connect",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -75521,7 +75607,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Join us to learn about the latest innovations and capabilities in Secure Service Edge (SSE) and cloud networking.  Whether you're simplifying your security stack or scaling secure connectivity, see what's new across SSE architectures.",
+    "abstract": "What if every connection was born secure, with no middle boxes, no connectors, no complexity? VPC SSE Connect provides a managed global network that connects distributed workforces and workloads to security services at scale, eliminating tunnels, connectors, and regional appliances. In this session, discover how security partners integrate natively with VPC SSE connect to converge SSE and cloud networking into one architecture. Learn how to deliver consistent Zero Trust enforcement across remote users, branches, and multicloud workloads.",
     "times": [
       {
         "id": "1790963624018001Q6QO",
@@ -75540,7 +75626,7 @@
   {
     "id": "1795047351610001HbGU",
     "code": "NET340-SC2",
-    "title": "Innovations in Secure Service Edge architectures on AWS",
+    "title": "Converge SSE and Cloud Networking with VPC SSE Connect",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -75558,7 +75644,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Join us to learn about the latest innovations and capabilities in Secure Service Edge (SSE) and cloud networking.  Whether you're simplifying your security stack or scaling secure connectivity, see what's new across SSE architectures.",
+    "abstract": "What if every connection was born secure, with no middle boxes, no connectors, no complexity? VPC SSE Connect provides a managed global network that connects distributed workforces and workloads to security services at scale, eliminating tunnels, connectors, and regional appliances. In this session, discover how security partners integrate natively with VPC SSE connect to converge SSE and cloud networking into one architecture. Learn how to deliver consistent Zero Trust enforcement across remote users, branches, and multicloud workloads.",
     "times": [
       {
         "id": "1795134737202001krhS",
@@ -75801,7 +75887,7 @@
   {
     "id": "1780441474228001GwMd",
     "code": "NET347",
-    "title": "Innovations at the Edge on AWS",
+    "title": "Amazon EC2 at the edge for network intensive workloads",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -75819,7 +75905,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Modern applications demand networks that are fast, flexible, and built to scale. Join us for a practical look at architecture patterns that help you deliver high-performance, low-latency connectivity across your AWS environment. We'll cover approaches for optimizing network performance, supporting demanding workloads, and designing for resilience - giving you a toolkit of patterns you can apply to your own network.",
+    "abstract": "Amazon EC2 at the edge lets you run network intensive workloads close to your users. In each location at the edge of the AWS network, you build your own virtual edge network and launch Amazon EC2 M8iden-edge instances, purpose-built for packet processing, into it. Now you can run edge applications like large file delivery, real-time streaming, security services, and telco/5G functions on AWS at high packet rates and lower data transfer cost, while keeping control of your internet presence. In this session, we introduce Amazon EC2 at the edge, walk through building a virtual edge network, and show how to replace self-managed edge PoPs with M8iden-edge instances you launch in a few clicks.",
     "times": [
       {
         "id": "1792424881125001aj7l",
@@ -83044,7 +83130,7 @@
   {
     "id": "1780442242294001cPyH",
     "code": "SEC3300",
-    "title": "Authenticating workloads to the outside world",
+    "title": "How to connect workloads to non-AWS systems with a credential broker",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -83060,7 +83146,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Your workloads and agents authenticate to external systems today mostly via individual OAuth implementations, secrets in config files, and custom refresh logic owned by separate teams. In this chalk talk, we'll explore patterns for centralizing how workloads obtain, manage, and govern credentials for non-native services. We'll diagram a reference architecture covering control, data, and governance planes, walk through real-world authentication flows and discuss how to design policies that control which workloads can access which external credentials.",
+    "abstract": "Your workloads and agents need credentials issued by external identity providers like Entra, GitHub, Okta, and Workday to access non-AWS systems. Today, teams build fragmented OAuth handling, manage client secrets in config files, and hand-roll refresh logic. In this chalk talk, we'll diagram the credential broker's three-plane architecture (control, data, governance), walk through real-world flows — 3LO GitHub tokens on behalf of users, machine-to-machine Entra app identities, and OBO token exchange — and discuss how to design your credential domains, providers, and access policies.",
     "times": [
       {
         "id": "1791575951448001tJvy",
@@ -85917,7 +86003,7 @@
   {
     "id": "1780442242362001cGoQ",
     "code": "SEC399",
-    "title": "Maintain accountability when using IAM federation",
+    "title": "Who is really behind your IAM role",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -91147,7 +91233,7 @@
   {
     "id": "1780442242545001cSLr",
     "code": "STG369-R",
-    "title": "AWS Backup: Architecture deep dive",
+    "title": "AWS Backup for on-premises workloads: architecture deep dive",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -91165,7 +91251,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Dive into AWS Backup architecture with AWS experts, including how new capabilities fit into your design. We work through deployment strategies, backup storage options, restore scenarios, and security posture. Bring your questions, leave with a plan.",
+    "abstract": "AWS Backup now protects on-premises and self-managed workloads, and this chalk talk goes inside the architecture with AWS and Cohesity engineers. We cover deploying the virtual backup appliance in a data center or Amazon VPC, registering sources, and assigning them to the backup plans already protecting your AWS resources. We then follow backup data from agent and appliance through the local vault to logically air-gapped vaults in AWS, and go deeper on access control, encryption, networking, and day-2 operations. Bring your questions about the workloads you run, and leave with a plan for moving them under AWS Backup.",
     "times": [
       {
         "id": "1790963623929001Qad4",
@@ -91184,7 +91270,7 @@
   {
     "id": "1780442242936001cMVb",
     "code": "STG369-R1",
-    "title": "AWS Backup: Architecture deep dive",
+    "title": "AWS Backup for on-premises workloads: architecture deep dive",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -91202,7 +91288,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Dive into AWS Backup architecture with AWS experts, including how new capabilities fit into your design. We work through deployment strategies, backup storage options, restore scenarios, and security posture. Bring your questions, leave with a plan.",
+    "abstract": "AWS Backup now protects on-premises and self-managed workloads, and this chalk talk goes inside the architecture with AWS and Cohesity engineers. We cover deploying the virtual backup appliance in a data center or Amazon VPC, registering sources, and assigning them to the backup plans already protecting your AWS resources. We then follow backup data from agent and appliance through the local vault to logically air-gapped vaults in AWS, and go deeper on access control, encryption, networking, and day-2 operations. Bring your questions about the workloads you run, and leave with a plan for moving them under AWS Backup.",
     "times": [
       {
         "id": "1794513621031001GKYr",
@@ -91221,7 +91307,7 @@
   {
     "id": "1780441473028001GFlX",
     "code": "STG370",
-    "title": "What's new with AWS Backup",
+    "title": "Extend AWS Backup to on-premises and self-managed workloads",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -91240,7 +91326,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Learn about the latest AWS Backup capabilities and how they can help you simplify and strengthen your data protection strategy. We cover new features, use cases, and guidance for getting started.",
+    "abstract": "AWS Backup now extends to on-premises and self-managed workloads, so the backup plans, tags, and reporting you use for your AWS resources can also protect VMware virtual machines, physical servers, NAS file shares, and Oracle and Microsoft SQL Server databases, whether they run in your data center or self-managed on Amazon EC2. In this session, learn how this works with a virtual backup appliance built with Cohesity, how backups stay local for fast recovery with the option to copy them to logically air-gapped vaults in AWS, what it costs, and how to get started.",
     "times": [
       {
         "id": "1790963624323001Qzf8",
@@ -91259,7 +91345,7 @@
   {
     "id": "1795047356204001HmEY",
     "code": "STG370-SC2",
-    "title": "What's new with AWS Backup",
+    "title": "Extend AWS Backup to on-premises and self-managed workloads",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -91278,7 +91364,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Learn about the latest AWS Backup capabilities and how they can help you simplify and strengthen your data protection strategy. We cover new features, use cases, and guidance for getting started.",
+    "abstract": "AWS Backup now extends to on-premises and self-managed workloads, so the backup plans, tags, and reporting you use for your AWS resources can also protect VMware virtual machines, physical servers, NAS file shares, and Oracle and Microsoft SQL Server databases, whether they run in your data center or self-managed on Amazon EC2. In this session, learn how this works with a virtual backup appliance built with Cohesity, how backups stay local for fast recovery with the option to copy them to logically air-gapped vaults in AWS, what it costs, and how to get started.",
     "times": [
       {
         "id": "1795134739184001kAgD",
@@ -93913,20 +93999,20 @@
     ]
   },
   {
-    "id": "1789513460876001LSxe",
-    "code": "SVC001-D1",
+    "id": "1796026224919001TVUR",
+    "code": "SVC001-D1-R",
     "title": "Breakfast",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
     "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619903807001xed6",
+        "id": "1796026296899001pC6D",
         "date": "2026-11-30",
         "day": "Monday",
         "startTime": "07:00",
@@ -93934,26 +94020,134 @@
         "startTimeFormatted": "07:00 AM",
         "endTimeFormatted": "09:00 AM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460716001L2BC",
-    "code": "SVC001-D2",
+    "id": "1796026225063001TK3X",
+    "code": "SVC001-D1-R1",
     "title": "Breakfast",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619905521001JSz0",
+        "id": "1796026296977001pZCD",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796026225199001TrH7",
+    "code": "SVC001-D1-R2",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297047001pKYv",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796026225334001TMXi",
+    "code": "SVC001-D1-R3",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297116001pVn0",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796026225467001T76J",
+    "code": "SVC001-D1-R4",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297184001p3Xl",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796026225597001TEXD",
+    "code": "SVC001-D2-R",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297253001pMBY",
         "date": "2026-12-01",
         "day": "Tuesday",
         "startTime": "07:00",
@@ -93961,26 +94155,134 @@
         "startTimeFormatted": "07:00 AM",
         "endTimeFormatted": "09:00 AM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460561001LXWW",
-    "code": "SVC001-D3",
+    "id": "1796026225732001T3Ph",
+    "code": "SVC001-D2-R1",
     "title": "Breakfast",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619906460001d8qm",
+        "id": "1796026297322001prH9",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796026225872001Thl1",
+    "code": "SVC001-D2-R2",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297389001pTUs",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796026226014001TD4J",
+    "code": "SVC001-D2-R3",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297456001p6VT",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796026226145001TLLi",
+    "code": "SVC001-D2-R4",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297525001pBh8",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796026226280001T9pD",
+    "code": "SVC001-D3-R",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297594001pUjU",
         "date": "2026-12-02",
         "day": "Wednesday",
         "startTime": "07:00",
@@ -93988,26 +94290,134 @@
         "startTimeFormatted": "07:00 AM",
         "endTimeFormatted": "09:00 AM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461454001LSlV",
-    "code": "SVC001-D4",
+    "id": "1796026226416001Tqmb",
+    "code": "SVC001-D3-R1",
     "title": "Breakfast",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619907406001xp14",
+        "id": "1796026297663001piU0",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796026226553001Tooh",
+    "code": "SVC001-D3-R2",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297731001p5jd",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796026226692001TPvj",
+    "code": "SVC001-D3-R3",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297797001p8SL",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796026226829001Ti7T",
+    "code": "SVC001-D3-R4",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297867001pTnF",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796026226974001Ti29",
+    "code": "SVC001-D4-R",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026297938001p47W",
         "date": "2026-12-03",
         "day": "Thursday",
         "startTime": "07:00",
@@ -94015,26 +94425,134 @@
         "startTimeFormatted": "07:00 AM",
         "endTimeFormatted": "09:00 AM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461668001Lexm",
-    "code": "SVC001-D5",
+    "id": "1796026227113001TR4y",
+    "code": "SVC001-D4-R1",
     "title": "Breakfast",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "Breakfast for attendees is served at the following locations: Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619908433001uyDA",
+        "id": "1796026298005001pnu6",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796026227251001Ti6Y",
+    "code": "SVC001-D4-R2",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298075001pdB9",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796026227386001TeJF",
+    "code": "SVC001-D4-R3",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298145001p5eu",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796026227521001T0Hu",
+    "code": "SVC001-D4-R4",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298218001pZq9",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796026227658001TxBh",
+    "code": "SVC001-D5-R",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298292001pbIG",
         "date": "2026-12-04",
         "day": "Friday",
         "startTime": "07:00",
@@ -94042,26 +94560,134 @@
         "startTimeFormatted": "07:00 AM",
         "endTimeFormatted": "09:00 AM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460391001LcMK",
-    "code": "SVC002-D1",
+    "id": "1796026227792001T303",
+    "code": "SVC001-D5-R1",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298366001pLM9",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796026227937001TsRy",
+    "code": "SVC001-D5-R2",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298438001p6Hm",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796026228074001TmjT",
+    "code": "SVC001-D5-R3",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298511001pG1i",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796026228209001TP8Z",
+    "code": "SVC001-D5-R4",
+    "title": "Breakfast",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796026298586001pmc7",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "startTimeFormatted": "07:00 AM",
+        "endTimeFormatted": "09:00 AM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796024550256001kafK",
+    "code": "SVC002-D1-R",
     "title": "Lunch",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
     "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619909289001o0Uj",
+        "id": "1796024594220001nVDy",
         "date": "2026-11-30",
         "day": "Monday",
         "startTime": "11:00",
@@ -94069,26 +94695,134 @@
         "startTimeFormatted": "11:00 AM",
         "endTimeFormatted": "01:00 PM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460468001LguF",
-    "code": "SVC002-D2",
+    "id": "1796024550448001kEvB",
+    "code": "SVC002-D1-R1",
     "title": "Lunch",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619910257001QubL",
+        "id": "1796024594347001nBqu",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796024550606001k86n",
+    "code": "SVC002-D1-R2",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024594470001nooA",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796024550761001k2nZ",
+    "code": "SVC002-D1-R3",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024594587001nyhG",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796024550918001k8n4",
+    "code": "SVC002-D1-R4",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024594709001nOP4",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796024551070001k0G9",
+    "code": "SVC002-D2-R",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024594830001nUvv",
         "date": "2026-12-01",
         "day": "Tuesday",
         "startTime": "11:00",
@@ -94096,26 +94830,134 @@
         "startTimeFormatted": "11:00 AM",
         "endTimeFormatted": "01:00 PM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460951001LDwb",
-    "code": "SVC002-D3",
+    "id": "1796024551226001kLnZ",
+    "code": "SVC002-D2-R1",
     "title": "Lunch",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619911213001urfS",
+        "id": "1796024594946001ndhT",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796024551378001koEX",
+    "code": "SVC002-D2-R2",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595066001nmI5",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796024551529001koCy",
+    "code": "SVC002-D2-R3",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595185001n59e",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796024551679001kbeR",
+    "code": "SVC002-D2-R4",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595300001n6US",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796024551829001k00o",
+    "code": "SVC002-D3-R",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595422001nJGh",
         "date": "2026-12-02",
         "day": "Wednesday",
         "startTime": "11:00",
@@ -94123,26 +94965,134 @@
         "startTimeFormatted": "11:00 AM",
         "endTimeFormatted": "01:00 PM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461029002L6F1",
-    "code": "SVC002-D4",
+    "id": "1796024551981001kfki",
+    "code": "SVC002-D3-R1",
     "title": "Lunch",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
     "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
     "times": [
       {
-        "id": "1792619912632001Pdcg",
+        "id": "1796024595541001nLgI",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796024552129001kAnf",
+    "code": "SVC002-D3-R2",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595666001nceb",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796024552284001keVX",
+    "code": "SVC002-D3-R3",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595784001nnI7",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796024552435001ki5T",
+    "code": "SVC002-D3-R4",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024595907001nqPs",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796024552610001kHi1",
+    "code": "SVC002-D4-R",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024596032001nYes",
         "date": "2026-12-03",
         "day": "Thursday",
         "startTime": "11:00",
@@ -94150,8 +95100,116 @@
         "startTimeFormatted": "11:00 AM",
         "endTimeFormatted": "01:00 PM",
         "duration": 120,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796024552765001kUGD",
+    "code": "SVC002-D4-R1",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024596153001nYUP",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Caesars Palace | Pool Level | Julius 12",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796024552932001kKGD",
+    "code": "SVC002-D4-R2",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024596273001nEVu",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "MGM Grand | Level 1 | Marquee Ballroom",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796024553094001k3rU",
+    "code": "SVC002-D4-R3",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024596393001narB",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Venetian | Level 1 | Hall G",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796024553251001kBzP",
+    "code": "SVC002-D4-R4",
+    "title": "Lunch",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Lunch for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
+    "times": [
+      {
+        "id": "1796024596512001n4Cf",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 120,
+        "room": "Wynn/Encore | Convention Promenade | Lafite 7",
+        "venue": "Wynn/Encore"
       }
     ]
   },
@@ -94183,20 +95241,20 @@
     ]
   },
   {
-    "id": "1789513461364001Lv9W",
-    "code": "SVC003-D1",
+    "id": "1796021877473001w2dM",
+    "code": "SVC003-D1-R",
     "title": "Reflection room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated. Locations: Caesars Forum | Level 1 | Summit 224; Caesars Palace | Level 2 | Pisa; MGM | Level 1 | Room 106; Venetian | Level 1 | Galileo Ballroom  901; Wynn | Convention Promenade | Latour 4",
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
     "times": [
       {
-        "id": "1793124609577001udeJ",
+        "id": "1796021952865001ToIN",
         "date": "2026-11-30",
         "day": "Monday",
         "startTime": "08:00",
@@ -94204,26 +95262,134 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Summit 224",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461283001LnXG",
-    "code": "SVC003-D2",
+    "id": "1796021877700001w1wT",
+    "code": "SVC003-D1-R1",
     "title": "Reflection room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated. Locations: Caesars Forum | Level 1 | Summit 224; Caesars Palace | Level 2 | Pisa; MGM | Level 1 | Room 106; Venetian | Level 1 | Galileo Ballroom  901; Wynn | Convention Promenade | Latour 4",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
     "times": [
       {
-        "id": "1793124609807001uJ6h",
+        "id": "1796021952968001TuQ0",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Palace | Promenade Level | Pisa",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796021877873001wXwX",
+    "code": "SVC003-D1-R2",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953064001TLn2",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 106",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796021878060001wP0h",
+    "code": "SVC003-D1-R3",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953163001TMZr",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Venetian | Level 1 | Galileo Ballroom 901",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796021878299001wpsp",
+    "code": "SVC003-D1-R4",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953261001TeCH",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Wynn/Encore | Convention Promenade | Latour 4",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796021878475001wDS5",
+    "code": "SVC003-D2-R",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953361001T1Lw",
         "date": "2026-12-01",
         "day": "Tuesday",
         "startTime": "08:00",
@@ -94231,26 +95397,134 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Summit 224",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461193001LhoL",
-    "code": "SVC003-D3",
+    "id": "1796021878653001wxjE",
+    "code": "SVC003-D2-R1",
     "title": "Reflection room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated. Locations: Caesars Forum | Level 1 | Summit 224; Caesars Palace | Level 2 | Pisa; MGM | Level 1 | Room 106; Venetian | Level 1 | Galileo Ballroom  901; Wynn | Convention Promenade | Latour 4",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
     "times": [
       {
-        "id": "1793124610049001uTch",
+        "id": "1796021953459001TWIU",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Palace | Promenade Level | Pisa",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796021878826001w1kz",
+    "code": "SVC003-D2-R2",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953560001TH0S",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 106",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796021879060001w8Fa",
+    "code": "SVC003-D2-R3",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953654001T7tg",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Venetian | Level 1 | Galileo Ballroom 901",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796021879317001wqzr",
+    "code": "SVC003-D2-R4",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953754001Tq9R",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Wynn/Encore | Convention Promenade | Latour 4",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796021879568001wcdF",
+    "code": "SVC003-D3-R",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021953900001T7Cl",
         "date": "2026-12-02",
         "day": "Wednesday",
         "startTime": "08:00",
@@ -94258,26 +95532,134 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Summit 224",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513460216001LRE9",
-    "code": "SVC003-D4",
+    "id": "1796021879754001wUSE",
+    "code": "SVC003-D3-R1",
     "title": "Reflection room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated. Locations: Caesars Forum | Level 1 | Summit 224; Caesars Palace | Level 2 | Pisa; MGM | Level 1 | Room 106; Venetian | Level 1 | Galileo Ballroom  901; Wynn | Convention Promenade | Latour 4",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
     "times": [
       {
-        "id": "1793124610287001uYVY",
+        "id": "1796021954005001TtGv",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Palace | Promenade Level | Pisa",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796021879934001wCg0",
+    "code": "SVC003-D3-R2",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954101001TgDN",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 106",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796021880121001wpHT",
+    "code": "SVC003-D3-R3",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954205001T2jl",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Venetian | Level 1 | Galileo Ballroom 901",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796021880290001wJw2",
+    "code": "SVC003-D3-R4",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954304001TCJu",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Wynn/Encore | Convention Promenade | Latour 4",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796021880479001wny1",
+    "code": "SVC003-D4-R",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954415001T57A",
         "date": "2026-12-03",
         "day": "Thursday",
         "startTime": "08:00",
@@ -94285,26 +95667,134 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Summit 224",
+        "venue": "Caesars Forum"
       }
     ]
   },
   {
-    "id": "1789513461599001L972",
-    "code": "SVC003-D5",
+    "id": "1796021880664001wXvd",
+    "code": "SVC003-D4-R1",
     "title": "Reflection room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated. Locations: Venetian | Level 1 | Galileo Ballroom  901; Wynn | Convention Promenade | Latour 4",
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
     "times": [
       {
-        "id": "1793124610516001uYxK",
+        "id": "1796021954519001TduF",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Palace | Promenade Level | Pisa",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796021880838001wMEc",
+    "code": "SVC003-D4-R2",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954618001TEga",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 106",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796021881014001wlgS",
+    "code": "SVC003-D4-R3",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954722001TSy7",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Venetian | Level 1 | Galileo Ballroom 901",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796021881179001wZd1",
+    "code": "SVC003-D4-R4",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954819001T6N6",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Wynn/Encore | Convention Promenade | Latour 4",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1796021881350001wwyE",
+    "code": "SVC003-D5-R",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021954921001Ti7z",
         "date": "2026-12-04",
         "day": "Friday",
         "startTime": "08:00",
@@ -94312,8 +95802,116 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "12:30 PM",
         "duration": 270,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Caesars Forum | Level 1 | Summit 224",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796021881519001wIy2",
+    "code": "SVC003-D5-R1",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021955022001Ttja",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "Caesars Palace | Promenade Level | Pisa",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1796021881692001wLRZ",
+    "code": "SVC003-D5-R2",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021955122001T40m",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "MGM Grand | Level 1 | Room 106",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796021881859001whIZ",
+    "code": "SVC003-D5-R3",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021955219001T7Od",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "Venetian | Level 1 | Galileo Ballroom 901",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796021882023001wwmJ",
+    "code": "SVC003-D5-R4",
+    "title": "Reflection room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The reflection room provides a dark, quiet space for meditation, prayer, or yoga, or to find resources for sensory needs. The room is equipped with semi-private meditation pods, prayer rugs, yoga mats, comfortable seating, puzzles, and coloring supplies. The reflection room also includes sensory bags containing noise cancelling headphones, fidget tools, and other resources for attendees with sensory needs, and a sensory tent that provides a safe and calming environment to help attendees that might be feeling overwhelmed or overstimulated.",
+    "times": [
+      {
+        "id": "1796021955322001T6bE",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "Wynn/Encore | Convention Promenade | Latour 4",
+        "venue": "Wynn/Encore"
       }
     ]
   },
@@ -94345,20 +95943,20 @@
     ]
   },
   {
-    "id": "1789513460125001Lwyr",
-    "code": "SVC004-D1",
+    "id": "1796017298630001KQVI",
+    "code": "SVC004-D1-R",
     "title": "Lactation room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. Locations: Venetian | Level 1 | Across from the Galileo Ballroom; MGM | Level 1 | Room 154; Caesars Forum | Level 1 | Forum Pre-Function 1 and 2; Caesars Palace | Level 4 | Lactation Room; Wynn | Convention Promenade | Registration Desk 4",
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
     "times": [
       {
-        "id": "1793124609688001uwiY",
+        "id": "1796017419073001vRxy",
         "date": "2026-11-30",
         "day": "Monday",
         "startTime": "08:00",
@@ -94366,26 +95964,80 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Venetian | Level 1 | Across from the Galileo Ballroom",
+        "venue": "Venetian"
       }
     ]
   },
   {
-    "id": "1789513461110001Lihx",
-    "code": "SVC004-D2",
+    "id": "1796017298791001KHfL",
+    "code": "SVC004-D1-R1",
     "title": "Lactation room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. Locations: Venetian | Level 1 | Across from the Galileo Ballroom; MGM | Level 1 | Room 154; Caesars Forum | Level 1 | Forum Pre-Function 1 and 2; Caesars Palace | Level 4 | Lactation Room; Wynn | Convention Promenade | Registration Desk 4",
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
     "times": [
       {
-        "id": "1793124609934001uiLL",
+        "id": "1796017419180001vrax",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 154",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796017298930001KFe4",
+    "code": "SVC004-D1-R2",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419275001vwOK",
+        "date": "2026-11-30",
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Forum | Level 1 | Forum Pre-Function 1 and 2",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796017299063001KlJV",
+    "code": "SVC004-D2-R",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419376001v93P",
         "date": "2026-12-01",
         "day": "Tuesday",
         "startTime": "08:00",
@@ -94393,26 +96045,80 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Venetian | Level 1 | Across from the Galileo Ballroom",
+        "venue": "Venetian"
       }
     ]
   },
   {
-    "id": "1789513460305001LPEP",
-    "code": "SVC004-D3",
+    "id": "1796017299207001KN8X",
+    "code": "SVC004-D2-R1",
     "title": "Lactation room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. Locations: Venetian | Level 1 | Across from the Galileo Ballroom; MGM | Level 1 | Room 154; Caesars Forum | Level 1 | Forum Pre-Function 1 and 2; Caesars Palace | Level 4 | Lactation Room; Wynn | Convention Promenade | Registration Desk 4",
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
     "times": [
       {
-        "id": "1793124610163001uQ8E",
+        "id": "1796017419476001vnfA",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 154",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796017299343001KJEC",
+    "code": "SVC004-D2-R2",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419570001vk6S",
+        "date": "2026-12-01",
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Forum | Level 1 | Forum Pre-Function 1 and 2",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796017299482001KO4t",
+    "code": "SVC004-D3-R",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419664001vUTW",
         "date": "2026-12-02",
         "day": "Wednesday",
         "startTime": "08:00",
@@ -94420,26 +96126,80 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Venetian | Level 1 | Across from the Galileo Ballroom",
+        "venue": "Venetian"
       }
     ]
   },
   {
-    "id": "1789513459925001LiMG",
-    "code": "SVC004-D4",
+    "id": "1796017299622001KSIV",
+    "code": "SVC004-D3-R1",
     "title": "Lactation room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. Locations: Venetian | Level 1 | Across from the Galileo Ballroom; MGM | Level 1 | Room 154; Caesars Forum | Level 1 | Forum Pre-Function 1 and 2; Caesars Palace | Level 4 | Lactation Room; Wynn | Convention Promenade | Registration Desk 4",
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
     "times": [
       {
-        "id": "1793124610400001uFql",
+        "id": "1796017419758001vY9n",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 154",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796017299762001K06l",
+    "code": "SVC004-D3-R2",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419854001vxiq",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Forum | Level 1 | Forum Pre-Function 1 and 2",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796017299902001KkZD",
+    "code": "SVC004-D4-R",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017419948001vPqf",
         "date": "2026-12-03",
         "day": "Thursday",
         "startTime": "08:00",
@@ -94447,26 +96207,80 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "05:30 PM",
         "duration": 570,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Venetian | Level 1 | Across from the Galileo Ballroom",
+        "venue": "Venetian"
       }
     ]
   },
   {
-    "id": "1789513460800001Lu3L",
-    "code": "SVC004-D5",
+    "id": "1796017300042001KYV8",
+    "code": "SVC004-D4-R1",
     "title": "Lactation room",
     "type": "Event service",
     "level": "No Level",
     "topics": [],
     "areasOfInterest": [],
     "roles": [],
-    "venue": "Various Locations",
-    "campus": "Various Locations Campus",
-    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. Locations: Venetian | Level 1 | Across from the Galileo Ballroom; Wynn | Convention Promenade | Registration Desk 4",
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
     "times": [
       {
-        "id": "1793124610628001urvC",
+        "id": "1796017420044001v3U0",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "MGM Grand | Level 1 | Room 154",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796017300178001KQCI",
+    "code": "SVC004-D4-R2",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017420139001v8gN",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "17:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "05:30 PM",
+        "duration": 570,
+        "room": "Caesars Forum | Level 1 | Forum Pre-Function 1 and 2",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1796017300315001Kdd6",
+    "code": "SVC004-D5-R",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017420236001vndU",
         "date": "2026-12-04",
         "day": "Friday",
         "startTime": "08:00",
@@ -94474,8 +96288,62 @@
         "startTimeFormatted": "08:00 AM",
         "endTimeFormatted": "12:30 PM",
         "duration": 270,
-        "room": "Various Locations",
-        "venue": "Various Locations"
+        "room": "Venetian | Level 1 | Across from the Galileo Ballroom",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796017300452001K0DA",
+    "code": "SVC004-D5-R1",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017420332001vNs2",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "MGM Grand | Level 1 | Room 154",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1796017300591001KrQm",
+    "code": "SVC004-D5-R2",
+    "title": "Lactation room",
+    "type": "Event service",
+    "level": "No Level",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The lactation room provides attendees with a private, secure space to express breastmilk. The room is equipped with lockers, a refrigerator, a microwave, disposable cold packs and wipes, and a comfortable space to pump. Reservations for the duration of the conference can be made at the check-in desk outside the room. ",
+    "times": [
+      {
+        "id": "1796017420424001vkH3",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "08:00",
+        "endTime": "12:30",
+        "startTimeFormatted": "08:00 AM",
+        "endTimeFormatted": "12:30 PM",
+        "duration": 270,
+        "room": "Caesars Forum | Level 1 | Forum Pre-Function 1 and 2",
+        "venue": "Caesars Forum"
       }
     ]
   },
