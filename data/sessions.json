@@ -2687,7 +2687,7 @@
   {
     "id": "1780441489243001GIGb",
     "code": "AIM105-S",
-    "title": "From Gen AI to Agentic AI: Transforming Finance Operations on AWS with Barclays (sponsored by Capgemini)",
+    "title": "Reimagining the contact center for the next era of banking (sponsored by Capgemini)",
     "type": "Breakout session",
     "level": "100 – Foundational",
     "topics": [
@@ -2939,7 +2939,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "How can a health insurer scale agentic AI while preserving trust, quality and human oversight? BARMER’s A³ programme addresses workforce shortages and growing administrative complexity through a reusable agentic AI platform on AWS. Together with Capgemini and AWS, BARMER is combining a use-case factory with an AI Trust Layer that embeds quality assurance, traceability and governance. Discover the approach to moving from individual pilots towards approximately 30 enterprise use cases by 2029, enabling employees to focus on higher-value decisions while AI supports repetitive administrative workflows.",
+    "abstract": "Barclays is transforming finance operations through an AWS-powered AI platform that combines Generative AI, Retrieval-Augmented Generation (RAG), vector knowledge bases, and Agentic AI. The platform unifies structured and unstructured finance data to automate SOX controls, enhance management reporting, enable finance data enrichment, and support intelligent decision-making across strategic finance initiatives. Built with enterprise-grade governance, explainability, and auditability, the solution helps strengthen control effectiveness, improve regulatory compliance, and accelerate reporting outcomes. Learn how AI-powered agents, explainable workflows, and governed human-in-the-loop processes are driving operational efficiency, enhancing regulatory confidence, improving audit readiness, and laying the foundation for autonomous finance operations. This presentation is brought to you by Capgemini, an AWS Partner.",
     "times": [
       {
         "id": "1790034534057001pQBz",
@@ -2978,7 +2978,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "How can a health insurer scale agentic AI while preserving trust, quality and human oversight? BARMER’s A³ programme addresses workforce shortages and growing administrative complexity through a reusable agentic AI platform on AWS. Together with Capgemini and AWS, BARMER is combining a use-case factory with an AI Trust Layer that embeds quality assurance, traceability and governance. Discover the approach to moving from individual pilots towards approximately 30 enterprise use cases by 2029, enabling employees to focus on higher-value decisions while AI supports repetitive administrative workflows.",
+    "abstract": "Barclays is transforming finance operations through an AWS-powered AI platform that combines Generative AI, Retrieval-Augmented Generation (RAG), vector knowledge bases, and Agentic AI. The platform unifies structured and unstructured finance data to automate SOX controls, enhance management reporting, enable finance data enrichment, and support intelligent decision-making across strategic finance initiatives. Built with enterprise-grade governance, explainability, and auditability, the solution helps strengthen control effectiveness, improve regulatory compliance, and accelerate reporting outcomes. Learn how AI-powered agents, explainable workflows, and governed human-in-the-loop processes are driving operational efficiency, enhancing regulatory confidence, improving audit readiness, and laying the foundation for autonomous finance operations. This presentation is brought to you by Capgemini, an AWS Partner.",
     "times": [
       {
         "id": "1795134732777001k5qU",
@@ -6781,25 +6781,27 @@
   {
     "id": "1780441486339001GPC8",
     "code": "AIM255-S",
-    "title": "At Petabyte Scale: Building an AI Telemetry Lake with Coralogix (sponsored by Coralogix)",
+    "title": "Building in Public: The State of Agentic Coding (sponsored by Coralogix)",
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
-      "Architecture",
       "Artificial Intelligence",
-      "Cloud Operations"
+      "Cloud Operations",
+      "Developer Tools"
     ],
     "areasOfInterest": [
       "Agentic AI",
-      "Innovation & Transformation",
+      "Cost Optimization",
       "Monitoring & Observability"
     ],
     "roles": [
+      "DevOps Engineer",
+      "Developer / Engineer",
       "IT Executive"
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "The Access Group is turning petabytes of telemetry from hundreds of teams into an engine for business performance. Its telemetry lake gives teams a clearer view of product health, helping them spot risks sooner, solve problems faster, and understand how technology shapes the customer experience. Join The Access Group CTO Thad Széll and Coralogix CEO Ariel Assaraf to learn how unified telemetry is moving the business from reactive troubleshooting to continuous product improvement. Hear how it is sharpening decisions, focusing teams on what matters most, and creating the trusted data foundation needed to advance The Access Group’s AI ambitions. This presentation is brought to you by Coralogix, an AWS Partner.",
+    "abstract": "What does a coding agent cost per engineer? How often do engineers reject its edits? Until now, few teams could answer. This session shares what production telemetry reveals, starting with public benchmarks that publish query latency, DORA metrics, migrations, and support results live, and what changes when every metric faces outside scrutiny. It then presents anonymized coding agent data from 146 organizations and nearly 29,000 engineers. Attendees leave with reference points for their own teams: typical agent spend, how much work runs unattended, which workloads and models dominate, and where most of the token bill goes. This presentation is brought to you by Coralogix, an AWS Partner.",
     "times": [
       {
         "id": "1790025504196001Csk3",
@@ -10108,7 +10110,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Customers are building working agentic applications on their own data, wiring open weight or frontier models through serverless inference, prompt optimization, and retrieval. A first version is within reach, but one that holds up in production is harder. Governed content is hard to retrieve, customization gets pulled in when retrieval misses your criteria, and inconsistent data quality drives the outcome. This session shows how new SageMaker AI capabilities address each of these problems, covering governed content you can build against, the evaluation set and customization data that follow, and how to compare candidates and pick the production model.",
+    "abstract": "Customers are building working agentic applications on their own data, wiring open-weight or frontier models through serverless inference, prompt optimization, and retrieval. The first version of your model is close to your accuracy needs, but you run into challenges with preparing data and governance. Governed data and models are hard to access, and inconsistent data quality impacts your accuracy. This session introduces AI data preparation building blocks and a new agentic AI UI in SageMaker AI that optimizes model customization with science-based best practices built into every step. Learn how these new SageMaker AI capabilities help solve these challenges.",
     "times": [
       {
         "id": "1793131219129001vxJn",
@@ -15206,7 +15208,7 @@
   {
     "id": "1780442269351001cEdU",
     "code": "AIM460-S",
-    "title": "Unlock Secure Vibe Coding on AWS Today (sponsored by Superblocks)",
+    "title": "Unlock Secure Vibe Coding on AWS Today (sponsored by Prod AI)",
     "type": "Lightning talk",
     "level": "400 – Expert",
     "topics": [
@@ -15223,7 +15225,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Your business teams already build apps with AI, often on real company data. Most of those apps never make it to production. The rest run without guardrails, and IT can't see who built what or what data it touches. Blocking the tools doesn't stop the building. This session lays out a third option: a reference blueprint for governed vibe coding in your own AWS account. Learn how to set guardrails once for every AI-built app, catch vulnerable code before it ships, keep a full audit trail, and make sure every app still has an owner when its builder leaves. This presentation is brought to you by Superblocks, an AWS Partner.",
+    "abstract": "Your business teams already build apps with AI, often on real company data. Most of those apps never make it to production. The rest run without guardrails, and IT can't see who built what or what data it touches. Blocking the tools doesn't stop the building. This session lays out a third option: a reference blueprint for governed vibe coding in your own AWS account. Learn how to set guardrails once for every AI-built app, catch vulnerable code before it ships, keep a full audit trail, and make sure every app still has an owner when its builder leaves. This presentation is brought to you by Prod AI, an AWS Partner.",
     "times": [
       {
         "id": "1790033124393001qg1K",
@@ -17129,7 +17131,7 @@
   {
     "id": "1780442241372001c7Ky",
     "code": "ANT343",
-    "title": "What's new with the Amazon SageMaker Data Agent",
+    "title": "Use AWS system tables to track storage and usage, and troubleshoot analytics with your own agent",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -17142,7 +17144,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "The Amazon SageMaker Data Agent helps data teams move from a plain-language request to results faster. In this session, learn how it helps you discover and understand your data, generate and run analysis, build and operationalize data workflows, and connect analytics work through to model development. See how it can take on the repetitive, time-consuming steps of data work so your team can focus on the questions that matter and the decisions that follow. Whether you're exploring a new dataset or building an end-to-end workflow, learn how the Data Agent brings governed, agentic development to every step of your data work.",
+    "abstract": "AWS system tables now cover 20 AWS services: open Apache Iceberg tables in Amazon S3 Tables, in your account, that show what resources you have and what’s happening. In this chalk talk, we start with storage: tables for your buckets, storage usage, and requests to your buckets, and a query that finds AWS Glue tables no Amazon Athena query has read in 90 days. Then we work through one late report on the whiteboard. Pre-built interactive visualizations show which Amazon Redshift and Athena queries got slower and which Amazon EMR and AWS Glue jobs failed. Your own agent, such as Kiro, explains why using the system table skills in the AWS Agent Toolkit. We also cover Amazon SageMaker Unified Studio platform usage and how to check your agent’s work.",
     "times": [
       {
         "id": "1792424881238001aPe7",
@@ -18855,7 +18857,7 @@
   {
     "id": "1780442270348001cfsl",
     "code": "API102-S",
-    "title": "Cloud agent work needs infrastructure. We built it. (sponsored by Asana)",
+    "title": "Connected work for product and engineering teams in the agentic era (sponsored by Asana)",
     "type": "Lightning talk",
     "level": "100 – Foundational",
     "topics": [
@@ -18876,7 +18878,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Organizations need an operating layer where humans and agents can run critical workflows together. That’s Asana. As software development shifts toward work performed by agents in the cloud, engineering teams need the same connected approach at enterprise scale. Command brings Asana’s operating layer to engineering, giving developers one surface for project management and coding work—connecting planning, assignment, and execution across the organization. Command works with coding agents teams already use, including Codex, Cursor, and GitHub Copilot. See the challenges Command solves for product and engineering teams and how it works against real engineering workflows. This presentation is brought to you by Asana, an AWS Partner.",
+    "abstract": "AI agents are transforming the economics of software development, but faster individual execution doesn’t automatically translate into better organizational outcomes. As people and agents work together at unprecedented scale across an increasingly composable ecosystem of models, tools and homegrown capabilities, how do enterprises ensure that engineering work advances broader business goals? Explore the evolving relationship between the inner and outer loops of software development, the growing importance of shared organizational intelligence and human judgment, and how Asana is bringing this vision to life with Command. This presentation is brought to you by Asana, an AWS Partner.",
     "times": [
       {
         "id": "1790033118289001qvl1",
@@ -22217,7 +22219,7 @@
   {
     "id": "1786571048523001KZHe",
     "code": "ARC328",
-    "title": "Stop fixing, start preventing with Well-Architected optimization",
+    "title": "Stop fixing, start preventing leveraging Well-Architected best practices",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -22236,7 +22238,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Reactive incident response grows more expensive as environments scale. AWS Well-Architected optimization shifts resilience and security from periodic review to continuous, automated assessment. Its agentic reasoning identifies single points of failure, recovery gaps, and vulnerabilities across 100+ services, ranking findings by workload criticality and business goals. Crucially, each recommendation includes cross-pillar trade-off analysis - showing cost and performance implications — so you improve resilience and security without unintended consequences elsewhere. Walk away able to catch risks before they become incidents.",
+    "abstract": "Reactive incident response grows more expensive as environments scale. Agentic AI can apply Well-Architected best practices continuously, so resilience and security reviews become an automated, always-on process rather than a periodic one. This approach identifies single points of failure, recovery gaps, and vulnerabilities across 100+ AWS services. It then ranks findings by workload criticality and business goals. Each recommendation includes trade-off analysis across the Well-Architected pillars and shows the cost and performance implications. Teams can then strengthen resilience and security with confidence across the whole architecture. Walk away ready to catch risks before they become incidents.",
     "times": [
       {
         "id": "1790025523641001COVh",
@@ -22255,7 +22257,7 @@
   {
     "id": "1795047339611001H1bD",
     "code": "ARC328-SC2",
-    "title": "Stop fixing, start preventing with Well-Architected optimization",
+    "title": "Stop fixing, start preventing leveraging Well-Architected best practices",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -22274,7 +22276,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Reactive incident response grows more expensive as environments scale. AWS Well-Architected optimization shifts resilience and security from periodic review to continuous, automated assessment. Its agentic reasoning identifies single points of failure, recovery gaps, and vulnerabilities across 100+ services, ranking findings by workload criticality and business goals. Crucially, each recommendation includes cross-pillar trade-off analysis - showing cost and performance implications — so you improve resilience and security without unintended consequences elsewhere. Walk away able to catch risks before they become incidents.",
+    "abstract": "Reactive incident response grows more expensive as environments scale. Agentic AI can apply Well-Architected best practices continuously, so resilience and security reviews become an automated, always-on process rather than a periodic one. This approach identifies single points of failure, recovery gaps, and vulnerabilities across 100+ AWS services. It then ranks findings by workload criticality and business goals. Each recommendation includes trade-off analysis across the Well-Architected pillars and shows the cost and performance implications. Teams can then strengthen resilience and security with confidence across the whole architecture. Walk away ready to catch risks before they become incidents.",
     "times": [
       {
         "id": "1795134734355001kp39",
@@ -26035,7 +26037,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AI has made individual tasks faster, but most of a team's time goes into pulling work together: chasing updates, tracking down context, and moving between tools. See how teams and agents work together in AWS Quick, live. Start with your own work, then follow it as it moves to your team and across your organization, with people in control along the way. Leave with practical ways to get more done, together.",
+    "abstract": "AI has made first drafts faster, but most of a team’s time goes into pulling work together. See what’s new in AWS Quick, live. Start with Quick Docs, in preview, where your team drafts and edits documents with agents working alongside you, pulling from team context, acting on comments, and citing sources. Watch a specialist agent built by another team pick up a handed-off task with its own knowledge, inside its data boundaries. Then see Flows go further, running more of a repeat process end to end and showing where a run needs attention. Leave ready to take work from idea to finished, together.",
     "times": [
       {
         "id": "1795204305640001QMuU",
@@ -30987,7 +30989,7 @@
   {
     "id": "1780442241818001cusZ",
     "code": "CMP359-R",
-    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
+    "title": "Cloud Extensions: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -31005,7 +31007,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup - like having an optimized agent running on your behalf.",
+    "abstract": "Cloud Extensions extend AWS beyond cloud APIs with service extensions - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Extensions provide service-enhancing features, implement common patterns on customers’ behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Cloud Extensions work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup, like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1790963622500001Q2Qv",
@@ -31024,7 +31026,7 @@
   {
     "id": "1780442243043001cKM8",
     "code": "CMP359-R1",
-    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
+    "title": "Cloud Extensions: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -31042,7 +31044,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup - like having an optimized agent running on your behalf.",
+    "abstract": "Cloud Extensions extend AWS beyond cloud APIs with service extensions - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Extensions provide service-enhancing features, implement common patterns on customers’ behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Cloud Extensions work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup, like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1794513620521001G1MP",
@@ -49533,7 +49535,7 @@
   {
     "id": "1780441472163001Gf4O",
     "code": "DVT226",
-    "title": "Best practices for working with shared coding agents on your team",
+    "title": "Shared Kiro Crew: how to work with shared coding agents on your team",
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
@@ -49547,7 +49549,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Software development happens through teamwork, but agent work is often trapped in individual sessions. The developer who starts the work becomes the coordinator who needs to relay feedback, reconstruct decisions, or keep agents moving. Working with agents as a team has many paper cuts, but there are best practices you can implement. Follow an issue from investigation through implementation, testing, and review, with requests, decisions, and approvals attributed along the way as work progresses. Learn how team-scoped knowledge, reusable practices, and clear permission boundaries let agents take on ongoing responsibilities while people keep control of what ships.",
+    "abstract": "Software development happens through teamwork, but agent work is often trapped in individual sessions. The developer who starts the work becomes the coordinator who needs to relay feedback, reconstruct decisions, or keep agents moving. Working with agents as a team has many paper cuts, but there are best practices you can implement. We’ll use a shared Kiro Crew to follow an issue from investigation through implementation, testing, and review, with requests, decisions, and approvals attributed along the way as work progresses. Learn how team-scoped knowledge, reusable practices, and clear permission boundaries let agents take on ongoing responsibilities while people keep control of what ships.",
     "times": [
       {
         "id": "1791575951990001tYe0",
@@ -49615,7 +49617,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "How do you let agents carry development work across teammates without handing over control? In this code talk, build an issue-to-review workflow that you can share with your team. Follow the code and configuration for setting up guardrails, permissions, shared workflows, logging, and best practices, so teammates can steer the implementation or review who requested or approved each action alongside the evidence the agent produced. Bring questions and follow along as we explain why each boundary exists and how to adapt the pattern to your toolchain and approval process.",
+    "abstract": "How do you let agents carry development work across teammates without handing over control? In this code talk, we’ll use a shared crew to build an issue-to-review workflow that you can share with your team. Follow the code and configuration for setting up guardrails, permissions, shared workflows, logging, and best practices, so teammates can steer the implementation or review who requested or approved each action alongside the evidence the agent produced. Bring questions and follow along as we explain why each boundary exists and how to adapt the pattern to your toolchain and approval process.",
     "times": [
       {
         "id": "1791575951550001tZGF",
@@ -51485,7 +51487,7 @@
   {
     "id": "1780442241998001cWqa",
     "code": "DVT343-R",
-    "title": "From code to production in seconds — building web apps that last",
+    "title": "The new Amplify: zero-config, open source, agent-native",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -51500,7 +51502,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Getting a web application live is fast. Keeping it running, reliable, and affordable as you grow is the hard part. In this chalk talk, we dig into the developer journey from first deploy to production scale: zero-config deployment, full-stack provisioning with open-source building blocks, and how to scale without starting over. Bring your questions about framework support, backend integration, and pricing.",
+    "abstract": "AWS Amplify is a ground-up rebuild on open source — PostgreSQL, BetterAuth, PostgREST, and full SSR for Next.js, SvelteKit, and Astro. In this chalk talk, we walk through the architecture decisions behind the new Amplify: why open source, how the Agent Toolkit keeps your coding agent on track, and what \"everything in one place\" means when your app needs a database, auth, APIs, compliance, and scale. Bring your questions about the rebuild, migration from Amplify Classic, and how this compares to other options in the market.",
     "times": [
       {
         "id": "1791224280321001tUkm",
@@ -51519,7 +51521,7 @@
   {
     "id": "1780442243104001cEHV",
     "code": "DVT343-R1",
-    "title": "From code to production in seconds — building web apps that last",
+    "title": "The new Amplify: zero-config, open source, agent-native",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -51534,7 +51536,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Getting a web application live is fast. Keeping it running, reliable, and affordable as you grow is the hard part. In this chalk talk, we dig into the developer journey from first deploy to production scale: zero-config deployment, full-stack provisioning with open-source building blocks, and how to scale without starting over. Bring your questions about framework support, backend integration, and pricing.",
+    "abstract": "AWS Amplify is a ground-up rebuild on open source — PostgreSQL, BetterAuth, PostgREST, and full SSR for Next.js, SvelteKit, and Astro. In this chalk talk, we walk through the architecture decisions behind the new Amplify: why open source, how the Agent Toolkit keeps your coding agent on track, and what \"everything in one place\" means when your app needs a database, auth, APIs, compliance, and scale. Bring your questions about the rebuild, migration from Amplify Classic, and how this compares to other options in the market.",
     "times": [
       {
         "id": "1794513622089001GUhz",
@@ -51553,7 +51555,7 @@
   {
     "id": "1780441472053001Gkye",
     "code": "DVT344",
-    "title": "Ship web apps that just work",
+    "title": "Introducing the new AWS Amplify — a rebuild, on open source",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -51568,7 +51570,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Your agent can ship a web application in seconds. What happens after that is the hard part. In this session, learn how you and your  agents get everything you need in one place, integrated and ready in seconds. We walk through how to go from code to production without configuring infrastructure, how the Agent Toolkit keeps deployments reliable, and how to scale without starting over.",
+    "abstract": "AWS Amplify is getting its biggest update yet: a revamped deployment engine, a native data layer, built-in authentication, and a workflow designed for AI coding agents generating your application code. In this session, see what changed architecturally, how the new deployment workflow gets you from repository to production URL in minutes, and how access controls scale from solo developer to enterprise team as you grow. We cover migration paths from current Amplify projects, the built-in data layer, and how teams are running it in production today. ",
     "times": [
       {
         "id": "1791224279399001tp8W",
@@ -51661,7 +51663,7 @@
   {
     "id": "1780441472105001GaJn",
     "code": "DVT346",
-    "title": "What AI agents need from an application backend",
+    "title": "AWS Amplify backend: everything you need to build and run an app",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -51676,7 +51678,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AI agents build applications differently than people do. They work from code, call APIs, run in parallel, and keep working after you close your laptop. In this session, learn what a backend has to provide for an agent to carry an application from first prompt to production: schema and configuration as code the agent can read and change, serverless infrastructure with nothing to size or provision, data APIs and authentication that work on the first call, isolated environments for every experiment the agent runs, logs the agent can query when something breaks, and approval steps that keep destructive changes in your hands.",
+    "abstract": "The new AWS Amplify backend gives your AI coding agent a complete production backend it can operate on its own: a PostgreSQL database created in seconds, schema that lives as code in your repository, data REST APIs and authentication that work on the first call, and serverless infrastructure that scales without the agent touching capacity. When something breaks, the agent queries the logs, finds the failing request, and proposes the fix; when a change is destructive, it stops and asks you. We walk through each capability with a live agent building and repairing a real application on stage.",
     "times": [
       {
         "id": "1791575950467001t84d",
@@ -62362,7 +62364,7 @@
   {
     "id": "1780441477261001Gaty",
     "code": "IND387",
-    "title": "How Novartis is Reimaging an AI-Native Drug Development with AWS",
+    "title": "How Novartis is Reimagining an AI-Native Drug Development with AWS",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -67220,7 +67222,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AWS Transform for migrations is evolving to help enterprises tackle migration challenges head on. With agentic AI capabilities working across the migration lifecycle, AWS Transform automates what previously slowed teams down with manual work. In this session, get a first look at the latest capabilities accelerating your enterprise migration. Whether you're planning a first migration or scaling across hundreds of workloads, walk away knowing how agentic AI is changing how infrastructure migration is done and how you can put it in practice.",
+    "abstract": "Most migrations hit the same walls: limited visibility, disconnected planning, and too much manual effort to validate and track progress. AWS Transform is evolving to resolve these. New capabilities bring application-level visibility from assessment through execution, merge planning into a single application-aware workflow, address the network and database complexity that blocks most data center exits, automate post-migration validation, and tie execution to the original business case with live tracking, rightsizing across the migration. In this session, see how these capabilities work together across the migration lifecycle and walk away with a practical understanding how your next migration can be faster, easier, and more impactful than ever. ",
     "times": [
       {
         "id": "1791224280419001t0Un",
@@ -67428,7 +67430,7 @@
   {
     "id": "1780441474169001GpAo",
     "code": "MAM229",
-    "title": "Automating migration incentives using Agentic AI",
+    "title": "MAP at the speed of migration: Automating incentives end to end",
     "type": "Breakout session",
     "level": "",
     "topics": [
@@ -67447,7 +67449,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "The biggest bottleneck in large-scale migrations isn't technical. It's the time between customer commitment and first workload moving. Agreements, partner funding approvals, and credit disbursement today require manual coordination across multiple teams and systems. AWS Transform automates the entire incentive lifecycle: one-click agreement acceptance, auto-populated partner fund requests, and threshold-based credit triggers that disburse automatically when tagged resources hit spend targets. In this session, learn how AWS Transform is removing administrative friction so incentives accelerate migrations instead of delaying them.",
+    "abstract": "The biggest bottleneck in large-scale migrations isn't technical. It's the time between customer commitment and first workload moving. MAP (Migration Acceleration Program) agreements, partner funding approvals, and credit disbursement today require manual coordination across multiple teams and systems. AWS Transform now automates the entire MAP incentive lifecycle: one-click agreement acceptance, auto-populated partner fund requests, and threshold-based credit triggers that disburse automatically when tagged resources hit spend targets. In this session, learn how AWS Transform is removing administrative friction from MAP so incentives accelerate migrations instead of delaying them.",
     "times": [
       {
         "id": "1792440471423001tEaY",
@@ -67486,7 +67488,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "AI coding agents help developers ship more code than ever, but every new line adds dependencies, frameworks, and runtimes that will age into tech debt. Periodic \"modernization sprints\" can't keep up. In this session, learn how AWS Transform – continuous modernization makes code health a standing part of your software lifecycle, alongside build and deploy. See how it scans thousands of repositories in hours to find end-of-life dependencies, non-standard frameworks, and gaps that slow down AI agents. Then see how it remediates across your portfolio and monitors it as new issues appear. Learn how to define a transformation once and reuse it across your organization, and how customers cut tech debt assessment effort by over 60%. Leave with a practical path to keep your codebases modern, secure, and ready for AI.",
+    "abstract": "AI coding agents help developers ship more code than ever, but every new line adds dependencies, frameworks, and runtimes that will age into tech debt. Periodic modernization sprints can't keep up. Learn how AWS Transform – continuous modernization makes code health a standing part of your software lifecycle, alongside build and deploy. See what's new. Connect repositories with OAuth, and bring in findings from your AWS accounts through AWS Health. Analyze thousands of repositories, with related findings grouped so one fix resolves many. Create skills and share them through a capabilities registry, so every team applies the same approved fixes. Use agentic chat to troubleshoot and take action, and track progress from finding to merged pull request. Leave with a practical path to keep your codebases modern, secure, and ready for AI.",
     "times": [
       {
         "id": "1793828042126001H6KU",
@@ -72713,7 +72715,7 @@
   {
     "id": "1789084254961001SVy2",
     "code": "MUP331",
-    "title": "AWS Fog: Extend AWS with secure, AWS-authored logic beside your apps",
+    "title": "Cloud Extensions: Extend AWS with secure, AWS-authored logic beside your apps",
     "type": "Meetup",
     "level": "300 – Advanced",
     "topics": [
@@ -72731,7 +72733,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "AWS Fog extends AWS beyond its cloud APIs with Fog \"droplets\" - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Droplets provide service-enhancing features, implement common patterns on customers' behalf, and simplify how customers use AWS services. In this chalk talk, we demonstrate how Fog droplets work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup, like having an optimized agent running on your behalf.",
+    "abstract": "Cloud Extensions extend AWS beyond cloud APIs with service extensions - AWS-authored logic that runs in isolated, secure-by-default environments alongside customer applications. Extensions provide service-enhancing features, implement common patterns on customers’ behalf, and simplify how customers use AWS services. In this meetup, we demonstrate how Cloud Extensions work, the isolation and security model behind them, and how they let you take advantage of AWS behaviors and optimizations that previously required manual setup, like having an optimized agent running on your behalf.",
     "times": [
       {
         "id": "1794268228916001jONf",
@@ -73029,7 +73031,7 @@
   {
     "id": "1780441472395001Gj5P",
     "code": "NET101",
-    "title": "What's new in eero networking ",
+    "title": "eero + AWS: Resilient Cloud-Managed Networking, One Site to Thousands",
     "type": "Breakout session",
     "level": "100 – Foundational",
     "topics": [
@@ -73047,7 +73049,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "Join us to learn about the latest innovations in eero networking. This session covers new capabilities in AI-powered network analytics, simplified connectivity, centralized security, and multi-WAN resilience - all built cloud-native and designed to scale.",
+    "abstract": "eero Enterprise brings the simplicity eero is known for to commercial networking. Hear from the Boston Celtics and Amazon Operations on replacing complex legacy networks. Learn how the Celtics moved a full practice facility to eero Enterprise while cutting costs. See how Amazon Fulfillment Centers manage thousands of APs on eero Enterprise using Amazon Bedrock AgentCore and Amazon Kinesis to enable real-time observability, anomaly detection, and automated remediation. Built natively on AWS, eero Enterprise delivers AI-powered network analytics, correlated fleet-wide telemetry, and multi-WAN failover with security from AWS Network Firewall. Whether you manage 50 APs or 50,000, see how cloud-native networking eliminates complexity at scale.",
     "times": [
       {
         "id": "1790963624216001QFYP",
@@ -73657,7 +73659,7 @@
   {
     "id": "1780442272718001cg4Z",
     "code": "NET221-S",
-    "title": "The next chapter at eero. (sponsored by Amazon Eero)",
+    "title": "Introducing eero Enterprise: Networking made simple (sponsored by Amazon Eero)",
     "type": "Lightning talk",
     "level": "200 – Intermediate",
     "topics": [
@@ -73672,7 +73674,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "eero started in 2015 with the goal of bringing fast, reliable, mesh wifi into homes around the world. Since then, eero has continued to push the boundaries of what wifi can do. With the same effortless setup, cloud managed intelligence, and best in class reliability that they're known for, eero is now building networking solutions designed to perform at scale in the most demanding environments. In corporate headquarters, fulfillment centers, and multi-site locations, eero is proving that great networking can be quick to deploy, easy to manage, and much more cost effective than legacy solutions. It's the way networking should be.",
+    "abstract": "eero started in 2015, with the goal of bringing fast, reliable, mesh wifi into homes around the world. Now, eero is bringing everything it's known for—effortless setup, cloud-managed intelligence, and best-in-class reliability—to enterprise scale. Tested in some of the most demanding data environments on the planet, including Amazon corporate offices and fulfillment centers, eero Enterprise delivers a unique solution with a full lineup of wired hardware, up to 500 APs per network, multi-WAN cellular and Amazon Leo satellite resilience, AWS integration, and centralized management for advanced visibility and control. eero Enterprise is easy to set up, manage, and scale. ",
     "times": [
       {
         "id": "1790033122419001qKqC",
@@ -83130,7 +83132,7 @@
   {
     "id": "1780442242294001cPyH",
     "code": "SEC3300",
-    "title": "How to connect workloads to non-AWS systems with a credential broker",
+    "title": "Delivering short-lived credentials from developer laptops to agents on AWS",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -83146,7 +83148,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Your workloads and agents need credentials issued by external identity providers like Entra, GitHub, Okta, and Workday to access non-AWS systems. Today, teams build fragmented OAuth handling, manage client secrets in config files, and hand-roll refresh logic. In this chalk talk, we'll diagram the credential broker's three-plane architecture (control, data, governance), walk through real-world flows — 3LO GitHub tokens on behalf of users, machine-to-machine Entra app identities, and OBO token exchange — and discuss how to design your credential domains, providers, and access policies.",
+    "abstract": "AI agents and automated workloads need access to AWS and third-party APIs, yet traditional authentication leaves static keys, OAuth secrets, and session tokens exposed in environment variables or plaintext files. In this chalk talk, explore how to replace long-lived credentials across AWS compute and developer workstations. Learn how AWS Credential Daemon seals workstation credentials in hardware for the AWS CLI and local sandboxes, and vends scoped-down session credentials. While AWS IAM Credential Broker obtains, refreshes, and caches third-party OAuth tokens and API keys for deployed workloads. Across local workstations and managed compute, your code never stores secrets. Bring your architecture, and we’ll whiteboard how to give each agent the credentials it needs.",
     "times": [
       {
         "id": "1791575951448001tJvy",
@@ -86003,7 +86005,7 @@
   {
     "id": "1780442242362001cGoQ",
     "code": "SEC399",
-    "title": "Who is really behind your IAM role",
+    "title": "Who is really behind the IAM role?",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -86019,7 +86021,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Many enterprises access AWS through IAM federation with providers like Okta and Microsoft Entra ID. But if your analysts share an IAM role, downstream services do not distinguish who has assumed that role making per-user access controls and audit more challenging. In this chalk talk, we'll explore considerations when using federated environments, discuss why it matters for compliance and security, and examine what it takes to maintain individual accountability without overhauling your existing federation setup.",
+    "abstract": "Most enterprises access AWS through IAM federation with providers like Okta and Microsoft Entra ID. But when hundreds of analysts share the same IAM role, downstream services can't tell them apart. In this chalk talk, we'll dive into Trusted Identity Propagation (TIP) for IAM Federation, a new IAM capability that propagates workforce identity context, including the user's identity and session attributes like risk level, from authentication through to data access and audit. We'll walk through the setup, discuss the architecture, and explore how identity-aware grants work alongside your existing IAM roles and policies.",
     "times": [
       {
         "id": "1791575951337001t8KV",
@@ -87068,7 +87070,7 @@
   {
     "id": "1787185261598001J8Jt",
     "code": "SEC433",
-    "title": "Firewall policy management for mixed regulated and legacy workloads",
+    "title": "Deploy, customize, govern: AWS WAF with Network Security Manager and CDK",
     "type": "Code talk",
     "level": "400 – Expert",
     "topics": [
@@ -87082,7 +87084,7 @@
     "roles": [],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Your firewall policy now has to cover new workloads on modern tech stacks alongside legacy systems still running Windows. Some of them fall under financial regulations, and others under privacy controls. In this code talk, we show how new firewall management features help you write policy elements your team can understand and maintain, avoid policy sprawl, and spend less time preparing for audits.",
+    "abstract": "In this code talk, we use AWS Network Security Manager to centrally deploy and govern AWS WAF across an organization. Live, we use an AWS CDK L3 construct to deploy Network Security Manager, AWS WAF, and logging as one complete pattern. You get AWS best practices out of the box: managed rule groups, rate-based rules, and centralized logging. From there, we operate it the way you would in production: onboarding new applications, responding to requests from application teams, and evolving protections over time without losing central control. Network Security Manager lets a central security team publish one governed standard across the organization while application teams keep tuning their own workloads. Watch 100 lines of CDK become governed protection, then take home the code and deploy it the same day.",
     "times": [
       {
         "id": "1790033112953001qdg9",
@@ -88213,7 +88215,7 @@
   {
     "id": "1780442261604001cIIK",
     "code": "STG101",
-    "title": "Running SAN workloads on Amazon EBS",
+    "title": "Migrating on-premises block storage workloads to Amazon EBS",
     "type": "Lightning talk",
     "level": "100 – Foundational",
     "topics": [
@@ -88231,7 +88233,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Amazon EBS delivers the performance, durability, and enterprise features that mission-critical SAN workloads depend on. In this session, learn how the latest EBS capabilities map to what you run on premises today, which workloads are the best fit, and how customers are moving databases and enterprise applications off storage arrays and onto EBS. Leave with practical guidance to get started.",
+    "abstract": "Enterprises moving business-critical applications from on-premises to AWS need the same resilience and cost efficiency they had in their data center. In this lightning talk, see how Amazon EBS eases that migration with new capabilities. Amazon EBS Multi-AZ volumes synchronously replicate a volume across two Availability Zones for RPO 0 with storage failover in less than 10 seconds. Adaptive Volumes charge only for the storage you use, so you bring your existing configurations to the cloud without rearchitecting. Leave knowing how these features enable your migration and where to start.",
     "times": [
       {
         "id": "1790963624847001QuTE",
@@ -88421,7 +88423,7 @@
   {
     "id": "1780441473084001GD8s",
     "code": "STG205",
-    "title": "Cost optimization techniques for Amazon EBS ",
+    "title": "Amazon EBS Adaptive Volumes: Pay for used storage, not provisioned",
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
@@ -88439,7 +88441,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Learn about the latest Amazon EBS capabilities and how they help you optimize your storage volumes. We cover new features, use cases, and guidance for getting started.",
+    "abstract": "Amazon EBS Adaptive Volumes are a new volume category, available as General Purpose (gp3a) and Provisioned IOPS (io2a), that charge only for the storage you use, not the full size you provision. Application teams overprovision to absorb growth and seasonal spikes, then pay for capacity they never use, or build complex tiering architectures to reclaim it. Using real scenarios across databases, analytics with aging data, and on-premises migrations, you'll see how large, long-lived workloads cut storage spend by up to [X%] with no downtime and keep years of data on fast SSD storage without tiering to S3. Leave knowing when to adopt Adaptive Volumes and how to migrate an existing volume with a single Elastic Volumes operation.",
     "times": [
       {
         "id": "1790963624421001QH01",
@@ -88495,7 +88497,7 @@
   {
     "id": "1780441473149001GtIW",
     "code": "STG206",
-    "title": "Design for resiliency in Amazon EBS ",
+    "title": "Achieving high availability with Amazon EBS Multi-AZ Volumes",
     "type": "Breakout session",
     "level": "200 – Intermediate",
     "topics": [
@@ -88513,7 +88515,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Learn about new Amazon EBS capabilities and how they help you build resilient architectures. We cover new capabilities, relevant use cases, and guidance for getting started.",
+    "abstract": "Amazon EBS now supports multi-AZ configurations, synchronously replicating a single volume across two Availability Zones to protect business-critical applications from a zonal impairment. In this session, learn how a multi-AZ volume delivers RPO 0 and failover in less than 10 seconds, for unexpected disruptions and planned maintenance, without application changes or self-managed replication. See how EBS handles replication in the storage layer with new levels of durability, 6 nines for gp3 and 10 nines for io2. We cover key use cases, including migrations and self-managed databases, and how to get started.",
     "times": [
       {
         "id": "1790963624114001Q4DD",
@@ -92308,7 +92310,7 @@
   {
     "id": "1780442242598001cOr5",
     "code": "STG422-R",
-    "title": "Dive deep into resilience architectures for Amazon EBS",
+    "title": "Deep dive into Amazon EBS multi-AZ volume architecture ",
     "type": "Chalk talk",
     "level": "400 – Expert",
     "topics": [
@@ -92326,7 +92328,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Learn about new Amazon EBS capabilities for resilient architectures and how they work. We cover how to plan your approach and optimize your block storage. Bring your questions.",
+    "abstract": "Amazon EBS announces multi Availability Zone configuration which replicates volumes synchronously across two Availability Zones, entirely in the storage layer, at RPO 0. We trace the write path to show why cross-AZ round-trip time sets your write latency floor, and how to choose your active and standby AZs accordingly. We cover which signals trigger failover, the workflow that drives it, and how consistency groups fail over multiple volumes to a single crash-consistent recovery point. We weigh standby options, from a running instance for fastest recovery to a stopped one that saves on compute cost. Bring your runbook and leave ready to architect and operate multi-AZ volumes. ",
     "times": [
       {
         "id": "1790963624737001Q2sl",
