@@ -10856,7 +10856,7 @@
   {
     "id": "1780441473754001GQFE",
     "code": "AIM3319",
-    "title": "Anthropic's agent harness, now inside your AWS boundary ",
+    "title": "Building Agents with Claude Managed Agents for Amazon Bedrock",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -11060,7 +11060,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "As agents take on real work, such as editing files, running builds, and calling APIs, teams need to give them more responsibility without losing control. Isolation limits what an agent can reach, but not how it uses that access, and instructions alone do not enforce rules. In this chalk talk, we explore how to enforce boundaries outside the agent, apply policies that account for what the agent has already done, and keep credentials out of its reach. Learn about the latest innovation from Strands and AgentCore that bring these protections to production workloads on AWS.",
+    "abstract": "As agents take on real work, such as editing files, running builds, and calling APIs, teams need to give them more responsibility without losing control. Isolation limits what an agent can reach, but not how it uses that access, and instructions alone do not enforce rules. In this chalk talk, we explore how to enforce boundaries outside the agent, apply policies that account for what the agent has already done, and keep credentials out of its reach. Learn about the latest innovation from Strands and AgentCore that bring these protections to production workloads on AWS.\n",
     "times": [
       {
         "id": "1793734906967001AW18",
@@ -12492,7 +12492,9 @@
     "title": "Which customization compute? A decision approach for model fine-tuning",
     "type": "Chalk talk",
     "level": "300 – Advanced",
-    "topics": [],
+    "topics": [
+      "Artificial Intelligence"
+    ],
     "areasOfInterest": [],
     "roles": [],
     "venue": "Wynn/Encore",
@@ -17420,70 +17422,6 @@
     ]
   },
   {
-    "id": "1780441470731001G6jx",
-    "code": "ANT341",
-    "title": "Apache Flink deep dive: Use cases, engine internals, and multi-Region resilience patterns on AWS",
-    "type": "Breakout session",
-    "level": "300 – Advanced",
-    "topics": [
-      "Analytics"
-    ],
-    "areasOfInterest": [],
-    "roles": [
-      "Data Engineer",
-      "Developer / Engineer"
-    ],
-    "venue": "MGM Grand",
-    "campus": "MGM Grand Campus",
-    "abstract": "When is Apache Flink the right choice for your streaming workload? This session starts with the use cases where Flink works best. Then it covers the processing semantics and building blocks that make Flink a good fit for them. Next, we look under the hood of the Flink engine: its architecture, its APIs, and complex concepts like watermarks, event-time processing, and checkpointing. We then share patterns for resilient, highly available applications. These include backup and restore strategies, plus active-active and active-passive failover across AWS Regions. You’ll leave with concrete next steps to find Flink use cases, build better applications, and apply best practices.",
-    "times": [
-      {
-        "id": "1794854233977001iuOT",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "startTime": "13:30",
-        "endTime": "14:30",
-        "startTimeFormatted": "01:30 PM",
-        "endTimeFormatted": "02:30 PM",
-        "duration": 60,
-        "room": "MGM Grand | Level 1 | Grand 115",
-        "venue": "MGM Grand"
-      }
-    ]
-  },
-  {
-    "id": "1795047338632001Hy6q",
-    "code": "ANT341-SC2",
-    "title": "Apache Flink deep dive: Use cases, engine internals, and multi-Region resilience patterns on AWS",
-    "type": "Breakout session",
-    "level": "300 – Advanced",
-    "topics": [
-      "Analytics"
-    ],
-    "areasOfInterest": [],
-    "roles": [
-      "Data Engineer",
-      "Developer / Engineer"
-    ],
-    "venue": "Venetian",
-    "campus": "Venetian Campus",
-    "abstract": "When is Apache Flink the right choice for your streaming workload? This session starts with the use cases where Flink works best. Then it covers the processing semantics and building blocks that make Flink a good fit for them. Next, we look under the hood of the Flink engine: its architecture, its APIs, and complex concepts like watermarks, event-time processing, and checkpointing. We then share patterns for resilient, highly available applications. These include backup and restore strategies, plus active-active and active-passive failover across AWS Regions. You’ll leave with concrete next steps to find Flink use cases, build better applications, and apply best practices.",
-    "times": [
-      {
-        "id": "1795134734476001k0eB",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "startTime": "13:30",
-        "endTime": "14:30",
-        "startTimeFormatted": "01:30 PM",
-        "endTimeFormatted": "02:30 PM",
-        "duration": 60,
-        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Turquoise Theater",
-        "venue": "Venetian"
-      }
-    ]
-  },
-  {
     "id": "1780441470840001GU8p",
     "code": "ANT342",
     "title": "What’s new in AWS Glue Data Catalog ",
@@ -17976,6 +17914,38 @@
         "endTimeFormatted": "11:30 AM",
         "duration": 60,
         "room": "Venetian | Level 2 | Ballroom F | Content Hub | Turquoise Theater",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1796258075903001cowS",
+    "code": "ANT355",
+    "title": "Apache Flink deep dive: Use cases, engine internals, and multi-Region resilience patterns on AWS",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [
+      "Analytics"
+    ],
+    "areasOfInterest": [],
+    "roles": [
+      "Data Engineer",
+      "Developer / Engineer"
+    ],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "When is Apache Flink the right choice for your streaming workload? This session starts with the use cases where Flink works best. Then it covers the processing semantics and building blocks that make Flink a good fit for them. Next, we look under the hood of the Flink engine: its architecture, its APIs, and complex concepts like watermarks, event-time processing, and checkpointing. We then share patterns for resilient, highly available applications. These include backup and restore strategies, plus active-active and active-passive failover across AWS Regions. You’ll leave with concrete next steps to find Flink use cases, build better applications, and apply best practices.",
+    "times": [
+      {
+        "id": "1796260001557001vcl8",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "10:00",
+        "endTime": "11:00",
+        "startTimeFormatted": "10:00 AM",
+        "endTimeFormatted": "11:00 AM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Purple Theater",
         "venue": "Venetian"
       }
     ]
@@ -28195,6 +28165,83 @@
     ]
   },
   {
+    "id": "1795568600644001N8CD",
+    "code": "BIZ337",
+    "title": "How we're accelerating development in AWS Quick with agent swarms",
+    "type": "Lightning talk",
+    "level": "300 – Advanced",
+    "topics": [
+      "Artificial Intelligence",
+      "Business Agents",
+      "Developer Tools"
+    ],
+    "areasOfInterest": [
+      "Agentic AI",
+      "Amazon Builds on AWS",
+      "DevOps"
+    ],
+    "roles": [
+      "DevOps Engineer",
+      "Developer / Engineer",
+      "Solution / Systems Architect"
+    ],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The AWS Quick team is building new capabilities faster with agent swarms of hundreds of agents coordinated toward a shared goal. That includes the AI-native docs, sheets, and slides in AWS Quick. In this lightning talk, you hear how the team sets up a swarm, divides the work across agents, and keeps everyone moving toward the same result with clear targets. You also hear what worked, what didn't, and the lessons the team would carry into its next build. You leave with practical patterns to try on your own teams. Then join the companion breakout to see the products in action. ",
+    "times": [
+      {
+        "id": "1796224678562001HipZ",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "11:00",
+        "endTime": "11:20",
+        "startTimeFormatted": "11:00 AM",
+        "endTimeFormatted": "11:20 AM",
+        "duration": 20,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Lightning Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1795568519457001AwsG",
+    "code": "BIZ338",
+    "title": "See how agent swarms built AI-native sheets and slides in AWS Quick",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [
+      "Artificial Intelligence",
+      "Business Agents"
+    ],
+    "areasOfInterest": [
+      "Agentic AI",
+      "Amazon Builds on AWS",
+      "Generative AI"
+    ],
+    "roles": [
+      "Business Executive",
+      "Developer / Engineer",
+      "IT Executive"
+    ],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "AWS Quick is the AI workspace built only for work, where teams and agents get work done together. In this session, get a first look at Quick Sheets and Quick Slides, coming in early 2027. In the second half, the engineers behind these products walk through how the AWS Quick team built them with agent swarms, groups of coding agents coordinated toward a shared goal. They share how the team divided the work across agents, how they directed and checked what the agents produced, what worked, what didn't, and the lessons they would carry into the next build. You leave with practical patterns for using agent swarms to speed up development on your own teams.",
+    "times": [
+      {
+        "id": "1796224322168001HLK0",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "12:00",
+        "endTime": "13:00",
+        "startTimeFormatted": "12:00 PM",
+        "endTimeFormatted": "01:00 PM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Forum 120 | Content Hub | Blue Theater",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
     "id": "1780442276660001cnQV",
     "code": "BIZ402",
     "title": "Configure Security & Governance Controls for AWS Quick",
@@ -35423,78 +35470,6 @@
     ]
   },
   {
-    "id": "1787870260260001flNU",
-    "code": "COM357",
-    "title": "Hadoop to EMR & Airflow: Lessons from Migrating 90+ Data Pipelines",
-    "type": "Meetup",
-    "level": "300 – Advanced",
-    "topics": [
-      "Analytics",
-      "Migration & Modernization"
-    ],
-    "areasOfInterest": [
-      "Innovation & Transformation"
-    ],
-    "roles": [
-      "Data Engineer",
-      "Developer / Engineer",
-      "Solution / Systems Architect"
-    ],
-    "venue": "Caesars Palace",
-    "campus": "Caesars Campus",
-    "abstract": "Migrating one data pipeline to the cloud is a project; migrating dozens is a program. In this meetup, compare notes with peers who have moved Hadoop and Oozie-era workloads to Amazon EMR and Apache Airflow. Discuss how to sequence pipelines by dependency, prove old and new outputs match, right-size EMR clusters for Spark and ML jobs, and cut over without breaking downstream consumers. Bring your migration stories. Leave with a peer-built checklist and a network of practitioners to call when your next migration stalls.",
-    "times": [
-      {
-        "id": "1794243998329001y54s",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "startTime": "11:00",
-        "endTime": "11:45",
-        "startTimeFormatted": "11:00 AM",
-        "endTimeFormatted": "11:45 AM",
-        "duration": 45,
-        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | AWS Meetups",
-        "venue": "Caesars Palace"
-      }
-    ]
-  },
-  {
-    "id": "1787870261730001f33Q",
-    "code": "COM357-R1",
-    "title": "Hadoop to EMR & Airflow: Lessons from Migrating 90+ Data Pipelines",
-    "type": "Meetup",
-    "level": "300 – Advanced",
-    "topics": [
-      "Analytics",
-      "Migration & Modernization"
-    ],
-    "areasOfInterest": [
-      "Innovation & Transformation"
-    ],
-    "roles": [
-      "Data Engineer",
-      "Developer / Engineer",
-      "Solution / Systems Architect"
-    ],
-    "venue": "Caesars Palace",
-    "campus": "Caesars Campus",
-    "abstract": "Migrating one data pipeline to the cloud is a project; migrating dozens is a program. In this meetup, compare notes with peers who have moved Hadoop and Oozie-era workloads to Amazon EMR and Apache Airflow. Discuss how to sequence pipelines by dependency, prove old and new outputs match, right-size EMR clusters for Spark and ML jobs, and cut over without breaking downstream consumers. Bring your migration stories. Leave with a peer-built checklist and a network of practitioners to call when your next migration stalls.",
-    "times": [
-      {
-        "id": "1794854373529001M7tj",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "11:00",
-        "endTime": "11:45",
-        "startTimeFormatted": "11:00 AM",
-        "endTimeFormatted": "11:45 AM",
-        "duration": 45,
-        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | AWS Meetups",
-        "venue": "Caesars Palace"
-      }
-    ]
-  },
-  {
     "id": "1787870260528001flh7",
     "code": "COM358",
     "title": "Live Streaming: Real-time Captions & Translation with AWS",
@@ -35565,41 +35540,6 @@
         "duration": 45,
         "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | AWS Meetups",
         "venue": "MGM Grand"
-      }
-    ]
-  },
-  {
-    "id": "1787870260669001fT1k",
-    "code": "COM360",
-    "title": "Modernizing Real-Time Market Data with Amazon Kinesis and Apache Flink",
-    "type": "Meetup",
-    "level": "300 – Advanced",
-    "topics": [
-      "Analytics",
-      "Migration & Modernization"
-    ],
-    "areasOfInterest": [
-      "Innovation & Transformation"
-    ],
-    "roles": [
-      "Data Engineer",
-      "Developer / Engineer"
-    ],
-    "venue": "Caesars Palace",
-    "campus": "Caesars Campus",
-    "abstract": "Real-time data feeds are among the hardest streaming workloads: quiet one moment, and a flood of messages the next, consumers expect reliable, low-latency delivery. In this meetup, explore a reference architecture for a high-throughput streaming pipeline using Amazon ECS, Amazon Kinesis, and Amazon Managed Service for Apache Flink. See how a containerized Docker stack lets you build and test locally, then discuss decoupled ingestion, stream replay, and migration strategies with fallback mechanisms. Bring your streaming war stories and leave with a working repository and reusable architectural patterns.\n",
-    "times": [
-      {
-        "id": "1794244000238001yP1A",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "15:00",
-        "endTime": "15:45",
-        "startTimeFormatted": "03:00 PM",
-        "endTimeFormatted": "03:45 PM",
-        "duration": 45,
-        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | AWS Meetups",
-        "venue": "Caesars Palace"
       }
     ]
   },
@@ -35785,45 +35725,6 @@
         "endTime": "12:45",
         "startTimeFormatted": "12:00 PM",
         "endTimeFormatted": "12:45 PM",
-        "duration": 45,
-        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | AWS Meetups",
-        "venue": "Caesars Palace"
-      }
-    ]
-  },
-  {
-    "id": "1791492162789001U8B3",
-    "code": "COM364-R1",
-    "title": "The FinOps Control Room",
-    "type": "Meetup",
-    "level": "300 – Advanced",
-    "topics": [
-      "Architecture",
-      "Artificial Intelligence",
-      "Cloud Operations"
-    ],
-    "areasOfInterest": [
-      "Agentic AI",
-      "Cost Optimization",
-      "Governance, Risk & Compliance"
-    ],
-    "roles": [
-      "Advisor / Consultant",
-      "Developer / Engineer",
-      "IT Executive"
-    ],
-    "venue": "Caesars Palace",
-    "campus": "Caesars Campus",
-    "abstract": "Your next AWS bill might not be driven by servers. It might be driven by tokens.\n\nAI is changing the economics of the cloud. Every model call, token, inference request, and autonomous agent introduces a new cost decision, and traditional cloud optimization alone isn’t enough. The FinOps Control Room brings practitioners together to investigate the economics behind modern AWS workloads, from infrastructure and architecture choices to AI inference, tokenomics, agent costs, and runaway usage.\n\nExpect real-world stories, practical strategies, and candid conversations on making AI and cloud spend visible, measurable, and accountable. Bring your toughest cost mystery. Let’s open the dashboard, follow the money, and figure out what’s really driving the bill.",
-    "times": [
-      {
-        "id": "1794854373744001M9NT",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "13:00",
-        "endTime": "13:45",
-        "startTimeFormatted": "01:00 PM",
-        "endTimeFormatted": "01:45 PM",
         "duration": 45,
         "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | AWS Meetups",
         "venue": "Caesars Palace"
@@ -36130,80 +36031,6 @@
         "duration": 60,
         "room": "Wynn/Encore | Convention Promenade | La Tache 2",
         "venue": "Wynn/Encore"
-      }
-    ]
-  },
-  {
-    "id": "1780442238161001cczO",
-    "code": "COM404-R",
-    "title": "Scaling Multi-Cluster EKS Without Burning Your Infrastructure Budget",
-    "type": "Chalk talk",
-    "level": "400 – Expert",
-    "topics": [
-      "Cloud Operations",
-      "Serverless"
-    ],
-    "areasOfInterest": [
-      "Cost Optimization",
-      "Well-Architected Framework"
-    ],
-    "roles": [
-      "DevOps Engineer",
-      "Developer / Engineer",
-      "IT Professional / Technical Manager"
-    ],
-    "venue": "MGM Grand",
-    "campus": "MGM Grand Campus",
-    "abstract": "Managing hundreds of Amazon EKS clusters breaks standard multi-tenant architectures under the weight of shared control planes, noisy neighbors, and runaway cross-AZ data transfer costs. This interactive chalk talk skips the slides to whiteboard the painful realities of multi-cluster fleet topology at scale. We will dissect the architectural trade-offs between monolithic clusters and localized micro-clusters, mapping out exact blast-radius constraints. Bring your worst infrastructure bottlenecks; we will openly debate cluster life-cycle automation, shared VPC patterns, and cost-allocation frameworks, leaving you with a battle-tested blueprint to optimize fleet operations on Monday morning.",
-    "times": [
-      {
-        "id": "1790025523298001Ce3p",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "startTime": "13:30",
-        "endTime": "14:30",
-        "startTimeFormatted": "01:30 PM",
-        "endTimeFormatted": "02:30 PM",
-        "duration": 60,
-        "room": "MGM Grand | Level 1 | Boulevard 155",
-        "venue": "MGM Grand"
-      }
-    ]
-  },
-  {
-    "id": "1790358237850001iacX",
-    "code": "COM404-R1",
-    "title": "Scaling Multi-Cluster EKS Without Burning Your Infrastructure Budget",
-    "type": "Chalk talk",
-    "level": "400 – Expert",
-    "topics": [
-      "Cloud Operations",
-      "Serverless"
-    ],
-    "areasOfInterest": [
-      "Cost Optimization",
-      "Well-Architected Framework"
-    ],
-    "roles": [
-      "DevOps Engineer",
-      "Developer / Engineer",
-      "IT Professional / Technical Manager"
-    ],
-    "venue": "MGM Grand",
-    "campus": "MGM Grand Campus",
-    "abstract": "Managing hundreds of Amazon EKS clusters breaks standard multi-tenant architectures under the weight of shared control planes, noisy neighbors, and runaway cross-AZ data transfer costs. This interactive chalk talk skips the slides to whiteboard the painful realities of multi-cluster fleet topology at scale. We will dissect the architectural trade-offs between monolithic clusters and localized micro-clusters, mapping out exact blast-radius constraints. Bring your worst infrastructure bottlenecks; we will openly debate cluster life-cycle automation, shared VPC patterns, and cost-allocation frameworks, leaving you with a battle-tested blueprint to optimize fleet operations on Monday morning.",
-    "times": [
-      {
-        "id": "1790360383085001AD7p",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "startTime": "12:00",
-        "endTime": "13:00",
-        "startTimeFormatted": "12:00 PM",
-        "endTimeFormatted": "01:00 PM",
-        "duration": 60,
-        "room": "MGM Grand | Level 3 | Premier 309",
-        "venue": "MGM Grand"
       }
     ]
   },
@@ -43168,7 +42995,7 @@
   {
     "id": "1780441471454001GwIM",
     "code": "COP353",
-    "title": "Take Action on Operational Issues with AWS DevOps Agent",
+    "title": "Prevent, respond, improve: Take action with AWS Ops Agent ",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -43184,7 +43011,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "There's a big difference between an agent that gives you a remediation plan and one that can carry it out. In this session, see how AWS DevOps Agent goes beyond investigation to take action on operational issues across AWS, multicloud, and on-prem environments. Learn how directed actions and defense-in-depth controls govern what the agent can do, with layered opt-in, per-action approval, and built-in guardrails that keep operations safe",
+    "abstract": "Any change to production can break things, whether it’s a fix during an incident or a routine deployment. In this session, we share lessons David Yanacek learned running DynamoDB and Lambda, and show you how to put those lessons into practice with AWS Ops Agent, formerly DevOps Agent. You’ll learn how to gain both operational speed and safety, vs making micro-approvals that can degrade into rubber-stamping when your attention runs out. See how Ops Agent’s new directed mitigation plans runs prechecks, rollbacks, and post-checks for you, and how to extend Ops Agent with your own agents governed by deterministic policies. ",
     "times": [
       {
         "id": "1791224280521001tdRq",
@@ -43203,7 +43030,7 @@
   {
     "id": "1780442256016001cq5I",
     "code": "COP354-R",
-    "title": "Diagnose Complex Workloads with AWS DevOps Agent",
+    "title": "Diagnose Workloads with AWS Ops Agent ",
     "type": "Code talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43219,7 +43046,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Follow an investigation of a complex workload using AWS DevOps Agent. Trace an application-level symptom through multiple layers of your environment across AWS, multicloud, and on-prem environments. See how DevOps Agent analyzes telemetry, correlates signals across layers, identifies likely root causes, and delivers targeted remediation. Learn practical techniques for investigating workloads and reducing the manual effort of diagnosing problems across distributed environments.",
+    "abstract": "Follow a workload investigation through multiple layers and across teams with AWS Ops Agent (formerly AWS DevOps Agent). Trace an application-level symptom through the network and downstream dependencies across AWS, multicloud, and on-premises environments. Walk through how to set up AWS Ops Agent with capability providers, the skill catalog, and bring-your-own MCP tools over private connections for incident mitigation and operational readiness. See AWS Ops Agent automatically investigate, draw on AWS Ops Agent for networking (preview) to pinpoint a network change, and recommend mitigation steps, then apply each step only after you approve it. ",
     "times": [
       {
         "id": "1791224279882001tNi3",
@@ -43238,7 +43065,7 @@
   {
     "id": "1780442256205001cPKk",
     "code": "COP354-R1",
-    "title": "Diagnose Complex Workloads with AWS DevOps Agent",
+    "title": "Diagnose Workloads with AWS Ops Agent ",
     "type": "Code talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43254,7 +43081,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Follow an investigation of a complex workload using AWS DevOps Agent. Trace an application-level symptom through multiple layers of your environment across AWS, multicloud, and on-prem environments. See how DevOps Agent analyzes telemetry, correlates signals across layers, identifies likely root causes, and delivers targeted remediation. Learn practical techniques for investigating workloads and reducing the manual effort of diagnosing problems across distributed environments.",
+    "abstract": "Follow a workload investigation through multiple layers and across teams with AWS Ops Agent (formerly AWS DevOps Agent). Trace an application-level symptom through the network and downstream dependencies across AWS, multicloud, and on-premises environments. Walk through how to set up AWS Ops Agent with capability providers, the skill catalog, and bring-your-own MCP tools over private connections for incident mitigation and operational readiness. See AWS Ops Agent automatically investigate, draw on AWS Ops Agent for networking (preview) to pinpoint a network change, and recommend mitigation steps, then apply each step only after you approve it. ",
     "times": [
       {
         "id": "1794513621129001Gcgy",
@@ -43273,7 +43100,7 @@
   {
     "id": "1780442279589001ckPS",
     "code": "COP355-R",
-    "title": "Resolve Incidents and Validate Releases with AWS DevOps Agent",
+    "title": "Coordinate Incidents and Review Code Changes with AWS Ops Agent ",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -43289,7 +43116,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Follow an issue from detection to resolution. In this builder's session, see how AWS DevOps Agent investigates incidents across AWS, multicloud, and on-premises environments, analyzing telemetry and correlating signals to pinpoint root causes and deliver targeted remediation. Then use the AWS DevOps Agent release management agent to review the code changes for production readiness before they reach your customers. Every review is informed by production intelligence that AWS DevOps Agent continuously builds from your environment.",
+    "abstract": "Catch issues before deployment, and coordinate your teams when incidents happen. In this builder's session, use code change risk analysis in AWS Ops Agent (formerly DevOps Agent) to review code changes for production readiness before they reach your customers. Then set up Agent Space Constellations to coordinate cross-team incident response across AWS, multicloud, and on-premises environments, with each member Agent Space retaining its own tools, permissions, and security boundaries. Both draw on production intelligence that AWS Ops Agent continuously builds from your environment. ",
     "times": [
       {
         "id": "1791224279975001tLKK",
@@ -43308,7 +43135,7 @@
   {
     "id": "1780442279702001cnYT",
     "code": "COP355-R1",
-    "title": "Resolve Incidents and Validate Releases with AWS DevOps Agent",
+    "title": "Coordinate Incidents and Review Code Changes with AWS Ops Agent ",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -43324,7 +43151,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Follow an issue from detection to resolution. In this builder's session, see how AWS DevOps Agent investigates incidents across AWS, multicloud, and on-premises environments, analyzing telemetry and correlating signals to pinpoint root causes and deliver targeted remediation. Then use the AWS DevOps Agent release management agent to review the code changes for production readiness before they reach your customers. Every review is informed by production intelligence that AWS DevOps Agent continuously builds from your environment.",
+    "abstract": "Catch issues before deployment, and coordinate your teams when incidents happen. In this builder's session, use code change risk analysis in AWS Ops Agent (formerly DevOps Agent) to review code changes for production readiness before they reach your customers. Then set up Agent Space Constellations to coordinate cross-team incident response across AWS, multicloud, and on-premises environments, with each member Agent Space retaining its own tools, permissions, and security boundaries. Both draw on production intelligence that AWS Ops Agent continuously builds from your environment. ",
     "times": [
       {
         "id": "1794513621422001Gbnb",
@@ -43343,7 +43170,7 @@
   {
     "id": "1794524062911001bMKj",
     "code": "COP355-R2",
-    "title": "Resolve Incidents and Validate Releases with AWS DevOps Agent",
+    "title": "Coordinate Incidents and Validate Code with AWS DevOps Agent",
     "type": "Builders' session",
     "level": "300 – Advanced",
     "topics": [
@@ -43359,7 +43186,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Follow an issue from detection to resolution. In this builder's session, see how AWS DevOps Agent investigates incidents across AWS, multicloud, and on-premises environments, analyzing telemetry and correlating signals to pinpoint root causes and deliver targeted remediation. Then use the AWS DevOps Agent release management agent to review the code changes for production readiness before they reach your customers. Every review is informed by production intelligence that AWS DevOps Agent continuously builds from your environment.",
+    "abstract": "Follow an incident from detection to resolution. In this builder's session, set up a Constellation of Agent Spaces to coordinate cross-team incident response across AWS, multicloud, and on-premises environments, with each member Agent Space retaining its own tools, permissions, and security boundaries. Then use AWS DevOps Agent release management to review the code changes for production readiness before they reach your customers. Every review is informed by production intelligence that AWS DevOps Agent continuously builds from your environment.",
     "times": [
       {
         "id": "1794527585800001gFBE",
@@ -43633,7 +43460,7 @@
   {
     "id": "1780442260722001cbn8",
     "code": "COP362",
-    "title": "Troubleshoot Workloads End to End with AWS DevOps Agent",
+    "title": "Troubleshoot Workloads End to End with AWS Ops Agent ",
     "type": "Lightning talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43649,7 +43476,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Application issues can originate anywhere across the stack, from compute and container environments to networking, data, and AI services. In this session, see how AWS DevOps Agent investigates issues end to end across AWS, multicloud, and on-prem environments, analyzing telemetry and correlating signals across layers to pinpoint root causes and deliver targeted remediation. Learn how teams troubleshooting complex workloads can resolve issues faster and spend less time moving between tools and data sources.",
+    "abstract": "AI application issues can originate anywhere across the stack, from networks to models and agents. In this session, see how AWS Ops Agent (formerly DevOps Agent) autonomously investigates issues end to end across AWS, multicloud, and on-prem environments. It draws on AWS Ops Agent for networking (preview) and AI Workload Operations skills to pinpoint likely root causes and recommend mitigation steps. Learn how teams troubleshooting AI workloads can get to root cause faster and spend less time moving between tools and data sources. ",
     "times": [
       {
         "id": "1791224279491001tz7A",
@@ -43668,7 +43495,7 @@
   {
     "id": "1780442241582001c88I",
     "code": "COP363-R",
-    "title": "Investigate Incidents Across Teams with AWS DevOps Agent",
+    "title": "Coordinate Cross-Team Incidents with Agent Space Constellations ",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43686,7 +43513,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Production incidents typically involve multiple teams, but tooling and investigations are often siloed. In this chalk talk, explore how AWS DevOps Agent meets teams where incident response already happens. See how engineers can interact with the agent directly from tools like Slack, consolidating investigation activity, findings, and recommended actions alongside team communication. Bring your multi-team incident patterns and discuss approaches to faster, more connected incident response across AWS, multicloud, and on-prem environments.",
+    "abstract": "Production incidents often involve multiple teams. When an outage spans your payments, API gateway, and database teams, coordination happens through manual bridge calls, scattered chat threads, and delayed handoffs. In this chalk talk, learn how you can use Agent Space Constellations in AWS Ops Agent (formerly DevOps Agent) to connect Agent Spaces across your teams and coordinate cross-team incident response, while each team retains its own tools, permissions, and security boundaries. Bring your multi-team incident patterns and design a constellation topology for your applications across AWS, multicloud, and on-prem environments. ",
     "times": [
       {
         "id": "1791224280809001tqv7",
@@ -43705,7 +43532,7 @@
   {
     "id": "1780442243524001cVfw",
     "code": "COP363-R1",
-    "title": "Investigate Incidents Across Teams with AWS DevOps Agent",
+    "title": "Coordinate Cross-Team Incidents with Agent Space Constellations ",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43723,7 +43550,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Production incidents typically involve multiple teams, but tooling and investigations are often siloed. In this chalk talk, explore how AWS DevOps Agent meets teams where incident response already happens. See how engineers can interact with the agent directly from tools like Slack, consolidating investigation activity, findings, and recommended actions alongside team communication. Bring your multi-team incident patterns and discuss approaches to faster, more connected incident response across AWS, multicloud, and on-prem environments.",
+    "abstract": "Production incidents often involve multiple teams. When an outage spans your payments, API gateway, and database teams, coordination happens through manual bridge calls, scattered chat threads, and delayed handoffs. In this chalk talk, learn how you can use Agent Space Constellations in AWS Ops Agent (formerly DevOps Agent) to connect Agent Spaces across your teams and coordinate cross-team incident response, while each team retains its own tools, permissions, and security boundaries. Bring your multi-team incident patterns and design a constellation topology for your applications across AWS, multicloud, and on-prem environments. ",
     "times": [
       {
         "id": "1794513621515001GFBk",
@@ -43742,7 +43569,7 @@
   {
     "id": "1794504005716001aUnn",
     "code": "COP363-R2",
-    "title": "Investigate Incidents Across Teams with AWS DevOps Agent",
+    "title": "Coordinate Cross-Team Incidents with Agent Space Constellations",
     "type": "Chalk talk",
     "level": "300 – Advanced",
     "topics": [
@@ -43760,7 +43587,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Production incidents typically involve multiple teams, but tooling and investigations are often siloed. In this chalk talk, explore how AWS DevOps Agent meets teams where incident response already happens. See how engineers can interact with the agent directly from tools like Slack, consolidating investigation activity, findings, and recommended actions alongside team communication. Bring your multi-team incident patterns and discuss approaches to faster, more connected incident response across AWS, multicloud, and on-prem environments.",
+    "abstract": "Production incidents typically involve multiple teams. When an outage spans your payments, API gateway, and database teams, coordination happens through manual bridge calls, scattered chat threads, and delayed handoffs. In this chalk talk, learn how AWS DevOps Agent Constellations connect Agent Spaces across your teams to coordinate cross-team incident response while each team retains its own tools, permissions, and security boundaries. Bring your multi-team incident patterns and design a constellation topology for your applications across AWS, multicloud, and on-prem environments.",
     "times": [
       {
         "id": "1794513622428001G65H",
@@ -44782,7 +44609,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Oracle AI Database@AWS gives organizations a new way to bring mission-critical Oracle data closer to their applications, analytics, and AI services in AWS. This session shares a clear overview of the multicloud value proposition, including application proximity, operational simplicity, enterprise performance, security, and access to AWS services. Hear how financial institutions can strengthen fraud detection, risk management, and customer experiences; how healthcare organizations can generate trusted clinical and operational insights; and how manufacturers can improve forecasting, supply chain decisions, asset performance, and operational efficiency. Leave with a practical understanding of Oracle AI Database@AWS and concrete examples of how multicloud can support industry-specific AI and business outcomes. This presentation is brought to you by Oracle, an AWS Partner.",
+    "abstract": "Learn how organizations are bringing their Oracle databases closer to applications and services on AWS. In this session, Oracle presenters walk through customer case studies, explaining the business drivers, migration approaches, and outcomes—from faster billing to lower costs and more resilient operations. Explore how Oracle AI Database@AWS brings Oracle Exadata infrastructure into AWS data centers, and leave with practical lessons to help evaluate your own migration and modernization opportunities. This presentation is brought to you by Oracle, an AWS Partner.",
     "times": [
       {
         "id": "1790034533982001pdCr",
@@ -48744,7 +48571,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg but combining operational and analytical data remains complex. This session explores emerging patterns for bridging Amazon Aurora with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include design patterns for analytical workloads, performance optimization and reverse ETL, and deep dives into maintaining transactional consistency when replicating database changes to Amazon S3 Tables, delivery guarantees, and type mapping.",
+    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg, but combining operational and analytical data has traditionally been complex. This session explores emerging patterns for bridging Amazon Aurora PostgreSQL with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include querying Apache Iceberg data directly from Aurora PostgreSQL for analytical workloads, performance optimization, and reverse ETL. Dive deep into maintaining transactional consistency, delivery guarantees, and type mapping when replicating database changes with the new Aurora PostgreSQL integration with Amazon S3 Tables.",
     "times": [
       {
         "id": "1790025545450001CFRN",
@@ -48780,7 +48607,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg but combining operational and analytical data remains complex. This session explores emerging patterns for bridging Amazon Aurora with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include design patterns for analytical workloads, performance optimization and reverse ETL, and deep dives into maintaining transactional consistency when replicating database changes to Amazon S3 Tables, delivery guarantees, and type mapping.",
+    "abstract": "Modern analytics architectures increasingly rely on open table formats like Apache Iceberg, but combining operational and analytical data has traditionally been complex. This session explores emerging patterns for bridging Amazon Aurora PostgreSQL with open table format analytics. Learn architectural patterns for bidirectional data flow between databases and data lakes. Topics include querying Apache Iceberg data directly from Aurora PostgreSQL for analytical workloads, performance optimization, and reverse ETL. Dive deep into maintaining transactional consistency, delivery guarantees, and type mapping when replicating database changes with the new Aurora PostgreSQL integration with Amazon S3 Tables.",
     "times": [
       {
         "id": "1795134738526001kUYQ",
@@ -48873,7 +48700,7 @@
   {
     "id": "1780441471969001GwDJ",
     "code": "DAT452",
-    "title": "[NEW LAUNCH] Coming soon!",
+    "title": "Shard, scale & consistency with database cluster groups for Aurora",
     "type": "Breakout session",
     "level": "400 – Expert",
     "topics": [
@@ -48889,7 +48716,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Check back soon for more details about this session.",
+    "abstract": "Managing tens or hundreds of Amazon Aurora clusters as a coordinated unit is the problem database cluster groups is built to solve. This session goes deep on the architecture behind database cluster groups, a new capability for Aurora for coordinating scale-out, backup and restore, data movement, and rolling upgrades across multiple clusters as a single operation. Explore the architecture behind group-level operational consistency, how to onboard existing sharded workloads without migration, and integration with Aurora and third-party tooling. Learn how database cluster groups address manual data rebalancing and sharding topology management while preserving cluster-level control.",
     "times": [
       {
         "id": "1790963623627001QcJZ",
@@ -48908,7 +48735,7 @@
   {
     "id": "1780441471915001GDKZ",
     "code": "DAT453",
-    "title": "[NEW LAUNCH] Coming soon!",
+    "title": "Flexibility redefined with Aurora PostgreSQL using data groups",
     "type": "Breakout session",
     "level": "400 – Expert",
     "topics": [
@@ -48924,7 +48751,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Check back soon for more details about this session.",
+    "abstract": "Managing data across database clusters has traditionally meant choosing between dedicated clusters for control or shared clusters for cost efficiency. Now, with Aurora PostgreSQL, you have the flexibility to do both. Group your logical databases and move each group independently across clusters in seconds. Rebalance as workload needs change. Restore one or more groups without touching the rest. Assign each group its own encryption key when you need to. In this session, learn how data groups give you fine-grained control over how your data is organized, so you can adapt your architecture with confidence as your business grows.",
     "times": [
       {
         "id": "1790963623833001QL6Z",
@@ -48943,7 +48770,7 @@
   {
     "id": "1795047345482001HjQT",
     "code": "DAT453-SC2",
-    "title": "[NEW LAUNCH] Coming soon!",
+    "title": "Flexibility redefined with Aurora PostgreSQL using data groups",
     "type": "Breakout session",
     "level": "400 – Expert",
     "topics": [
@@ -48959,7 +48786,7 @@
     ],
     "venue": "Wynn/Encore",
     "campus": "Wynn Campus",
-    "abstract": "Check back soon for more details about this session.",
+    "abstract": "Managing data across database clusters has traditionally meant choosing between dedicated clusters for control or shared clusters for cost efficiency. Now, with Aurora PostgreSQL, you have the flexibility to do both. Group your logical databases and move each group independently across clusters in seconds. Rebalance as workload needs change. Restore one or more groups without touching the rest. Assign each group its own encryption key when you need to. In this session, learn how data groups give you fine-grained control over how your data is organized, so you can adapt your architecture with confidence as your business grows.",
     "times": [
       {
         "id": "1795134734009001kfPC",
@@ -55938,7 +55765,7 @@
   {
     "id": "1780442272548001c81L",
     "code": "IND109-S",
-    "title": "Reimagining Patient Engagement with AI and Cloud (sponsored by Incedo Inc.)",
+    "title": "Reimagining Wealth Management: Transforming Client and Advisor Engagement with AI (sponsored by Incedo Inc.)",
     "type": "Lightning talk",
     "level": "100 – Foundational",
     "topics": [
@@ -55958,7 +55785,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Life sciences organizations are exploring how AI and cloud can transform engagement across the patient journey. This executive discussion will examine how connected data, generative AI and intelligent automation can enable more personalized, timely and responsive patient experiences.\n\nThe conversation will explore opportunities to reduce friction, improve engagement, drive adherence, and deliver more connected omnichannel experiences aligned with business priorities. It will also address the challenges of data fragmentation, governance, trust and adoption. Attendees will gain practical executive perspectives on moving beyond AI experimentation to scalable, responsible solutions that deliver meaningful value for patients and life sciences organizations. This presentation is brought to you by Incedo Inc., an AWS Partner.",
+    "abstract": "Wealth management is entering a new era where AI can fundamentally transform how firms engage with clients and empower financial advisors. As investor expectations evolve, firms have an opportunity to leverage connected data, generative AI, and intelligent automation to deliver more personalized, proactive, and context-aware experiences across the wealth management lifecycle.\n\nThis executive discussion will explore how AI can bridge the gap between client expectations and advisor capabilities—from hyper-personalized investor engagement and AI-powered insights to intelligent advisor copilots and streamlined relationship management. It will examine how wealth management firms can move beyond isolated AI use cases toward connected, scalable AI-driven experiences that strengthen client relationships, enhance advisor productivity, and unlock new avenues for growth.",
     "times": [
       {
         "id": "1790033123236001qbQ6",
@@ -66371,6 +66198,303 @@
     ]
   },
   {
+    "id": "1794596352788001kSp1",
+    "code": "KEY003-OF10",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794859687472001M2y3",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Turquoise Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1794596352892001k145",
+    "code": "KEY003-OF11",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863384848001ccfK",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Green Theater",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1794596352996001k6MM",
+    "code": "KEY003-OF12",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794859687576001M1ms",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Turquoise Theater",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1794596351936001klMX",
+    "code": "KEY003-OF2",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794859687677001M6ee",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Forum 120 | Content Hub | Turquoise Theater",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1794596352046001keAK",
+    "code": "KEY003-OF3",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794859687780001Mrtw",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Turquoise Theater",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1794596352150001kFO7",
+    "code": "KEY003-OF4",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863384943001cUs3",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Green Theater",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1794596352255001kSZo",
+    "code": "KEY003-OF5",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863385048001cVrI",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Pink Theater",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1794596352360001kWd1",
+    "code": "KEY003-OF6",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863385145001cIN3",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Green Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1794596352465001keA5",
+    "code": "KEY003-OF7",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863385243001cXRj",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Forum 120 | Content Hub | Green Theater",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1794596352571001ktD2",
+    "code": "KEY003-OF8",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863385341001cAw1",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Green Theater",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1794596352676001kjrR",
+    "code": "KEY003-OF9",
+    "title": "Data & AI Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "The future is already here...it's just not evenly distributed in production. Most teams have agents that shine in a demo and stall before they do real work. The ones who get to production changed three things: how agents reach their data, how they measure what agents are worth, and the limits they set. Join Swami Sivasubramanian and Andy Warfield to learn how to make these same shifts in your organization.",
+    "times": [
+      {
+        "id": "1794863385435001cZQY",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "08:30",
+        "endTime": "09:30",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "09:30 AM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Turquoise Theater",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
     "id": "1791492157430001U8jn",
     "code": "KEY004",
     "title": "Partner Keynote",
@@ -66398,6 +66522,141 @@
     ]
   },
   {
+    "id": "1794596353101001k0ou",
+    "code": "KEY004-OF2",
+    "title": "Partner Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "AWS Partners, this one's for you. You're powering today's biggest transformations, and AWS is building alongside you to make co-selling and going to market simpler. This is your biggest moment of re:Invent, where you'll leave knowing where to invest and how to win in the agentic era. Join Dr. Ruba Borno and guests including AWS CEO Matt Garman for a game plan built on agent-run migrations with your data plugged in, your expertise embedded in customer tools, and more profitable business models, plus a Marketplace and Partner Central demo on reaching more buyers faster. Don't miss it.",
+    "times": [
+      {
+        "id": "1794859687895001MhVG",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "startTimeFormatted": "03:00 PM",
+        "endTimeFormatted": "04:00 PM",
+        "duration": 60,
+        "room": "Caesars Forum | Level 1 | Forum 120 | Content Hub | Turquoise Theater",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1794596353208001kclA",
+    "code": "KEY004-OF3",
+    "title": "Partner Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "AWS Partners, this one's for you. You're powering today's biggest transformations, and AWS is building alongside you to make co-selling and going to market simpler. This is your biggest moment of re:Invent, where you'll leave knowing where to invest and how to win in the agentic era. Join Dr. Ruba Borno and guests including AWS CEO Matt Garman for a game plan built on agent-run migrations with your data plugged in, your expertise embedded in customer tools, and more profitable business models, plus a Marketplace and Partner Central demo on reaching more buyers faster. Don't miss it.",
+    "times": [
+      {
+        "id": "1794863385540001chon",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "startTimeFormatted": "03:00 PM",
+        "endTimeFormatted": "04:00 PM",
+        "duration": 60,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Pink Theater",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1794596353312001k9sR",
+    "code": "KEY004-OF4",
+    "title": "Partner Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "AWS Partners, this one's for you. You're powering today's biggest transformations, and AWS is building alongside you to make co-selling and going to market simpler. This is your biggest moment of re:Invent, where you'll leave knowing where to invest and how to win in the agentic era. Join Dr. Ruba Borno and guests including AWS CEO Matt Garman for a game plan built on agent-run migrations with your data plugged in, your expertise embedded in customer tools, and more profitable business models, plus a Marketplace and Partner Central demo on reaching more buyers faster. Don't miss it.",
+    "times": [
+      {
+        "id": "1794863385642001c9qM",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "startTimeFormatted": "03:00 PM",
+        "endTimeFormatted": "04:00 PM",
+        "duration": 60,
+        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Green Theater",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1794596353418001kWtg",
+    "code": "KEY004-OF5",
+    "title": "Partner Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "AWS Partners, this one's for you. You're powering today's biggest transformations, and AWS is building alongside you to make co-selling and going to market simpler. This is your biggest moment of re:Invent, where you'll leave knowing where to invest and how to win in the agentic era. Join Dr. Ruba Borno and guests including AWS CEO Matt Garman for a game plan built on agent-run migrations with your data plugged in, your expertise embedded in customer tools, and more profitable business models, plus a Marketplace and Partner Central demo on reaching more buyers faster. Don't miss it.",
+    "times": [
+      {
+        "id": "1794859687999001MM90",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "startTimeFormatted": "03:00 PM",
+        "endTimeFormatted": "04:00 PM",
+        "duration": 60,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Turquoise Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1794596353525001kzyF",
+    "code": "KEY004-OF6",
+    "title": "Partner Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "AWS Partners, this one's for you. You're powering today's biggest transformations, and AWS is building alongside you to make co-selling and going to market simpler. This is your biggest moment of re:Invent, where you'll leave knowing where to invest and how to win in the agentic era. Join Dr. Ruba Borno and guests including AWS CEO Matt Garman for a game plan built on agent-run migrations with your data plugged in, your expertise embedded in customer tools, and more profitable business models, plus a Marketplace and Partner Central demo on reaching more buyers faster. Don't miss it.",
+    "times": [
+      {
+        "id": "1794863385740001ccOE",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "startTimeFormatted": "03:00 PM",
+        "endTimeFormatted": "04:00 PM",
+        "duration": 60,
+        "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Green Theater",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
     "id": "1791492157537001UxSg",
     "code": "KEY005",
     "title": "Technical Innovations Keynote",
@@ -66420,6 +66679,141 @@
         "endTimeFormatted": "10:00 AM",
         "duration": 90,
         "room": "Venetian | Level 2 | Ballroom E | Keynote",
+        "venue": "Venetian"
+      }
+    ]
+  },
+  {
+    "id": "1794596354484001ksug",
+    "code": "KEY005-OF10",
+    "title": "Technical Innovations Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "MGM Grand",
+    "campus": "MGM Grand Campus",
+    "abstract": "Agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest workloads builders brought to AWS have pushed us to rethink everything from Graviton and Trainium to the shape of the data center network, to the way storage scales, and how we prove systems behave as intended. Join AWS's top engineers and scientists for an under-the-hood look at the technology that came out of that pressure, the kind of story you won't hear anywhere else. See how AWS infrastructure adapts as your work changes, freeing you to stop engineering around constraints and build anything you can imagine.",
+    "times": [
+      {
+        "id": "1794863385843001cnGX",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:30",
+        "endTime": "10:00",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "10:00 AM",
+        "duration": 90,
+        "room": "MGM Grand | Level 3 | Chairman's 363 | Content Hub | Green Theater",
+        "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1794596353630001kL9H",
+    "code": "KEY005-OF2",
+    "title": "Technical Innovations Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Forum",
+    "campus": "Caesars Campus",
+    "abstract": "Agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest workloads builders brought to AWS have pushed us to rethink everything from Graviton and Trainium to the shape of the data center network, to the way storage scales, and how we prove systems behave as intended. Join AWS's top engineers and scientists for an under-the-hood look at the technology that came out of that pressure, the kind of story you won't hear anywhere else. See how AWS infrastructure adapts as your work changes, freeing you to stop engineering around constraints and build anything you can imagine.",
+    "times": [
+      {
+        "id": "1794859688205001Mnah",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:30",
+        "endTime": "10:00",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "10:00 AM",
+        "duration": 90,
+        "room": "Caesars Forum | Level 1 | Forum 120 | Content Hub | Turquoise Theater",
+        "venue": "Caesars Forum"
+      }
+    ]
+  },
+  {
+    "id": "1794596353740001kzWj",
+    "code": "KEY005-OF3",
+    "title": "Technical Innovations Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "Agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest workloads builders brought to AWS have pushed us to rethink everything from Graviton and Trainium to the shape of the data center network, to the way storage scales, and how we prove systems behave as intended. Join AWS's top engineers and scientists for an under-the-hood look at the technology that came out of that pressure, the kind of story you won't hear anywhere else. See how AWS infrastructure adapts as your work changes, freeing you to stop engineering around constraints and build anything you can imagine.",
+    "times": [
+      {
+        "id": "1794859688307001Mlqh",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:30",
+        "endTime": "10:00",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "10:00 AM",
+        "duration": 90,
+        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Turquoise Theater",
+        "venue": "Caesars Palace"
+      }
+    ]
+  },
+  {
+    "id": "1794596353950001klie",
+    "code": "KEY005-OF5",
+    "title": "Technical Innovations Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "Agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest workloads builders brought to AWS have pushed us to rethink everything from Graviton and Trainium to the shape of the data center network, to the way storage scales, and how we prove systems behave as intended. Join AWS's top engineers and scientists for an under-the-hood look at the technology that came out of that pressure, the kind of story you won't hear anywhere else. See how AWS infrastructure adapts as your work changes, freeing you to stop engineering around constraints and build anything you can imagine.",
+    "times": [
+      {
+        "id": "1794863386206001cp6q",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:30",
+        "endTime": "10:00",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "10:00 AM",
+        "duration": 90,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Green Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
+    "id": "1794596354272001kRmw",
+    "code": "KEY005-OF8",
+    "title": "Technical Innovations Keynote",
+    "type": "Keynote",
+    "level": "",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Venetian",
+    "campus": "Venetian Campus",
+    "abstract": "Agents don't follow a script. They change plans mid-task, reach for tools they didn't know they'd need, and create demand you can't predict. For two decades, the hardest workloads builders brought to AWS have pushed us to rethink everything from Graviton and Trainium to the shape of the data center network, to the way storage scales, and how we prove systems behave as intended. Join AWS's top engineers and scientists for an under-the-hood look at the technology that came out of that pressure, the kind of story you won't hear anywhere else. See how AWS infrastructure adapts as your work changes, freeing you to stop engineering around constraints and build anything you can imagine.",
+    "times": [
+      {
+        "id": "1794863386497001cJU5",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "startTime": "08:30",
+        "endTime": "10:00",
+        "startTimeFormatted": "08:30 AM",
+        "endTimeFormatted": "10:00 AM",
+        "duration": 90,
+        "room": "Venetian | Level 2 | Ballroom F | Content Hub | Turquoise Theater",
         "venue": "Venetian"
       }
     ]
@@ -73390,7 +73784,7 @@
   {
     "id": "1789084254899001S3jK",
     "code": "MUP335",
-    "title": "Ship web apps that just work",
+    "title": "The new AWS Amplify: from first deploy to production backend",
     "type": "Meetup",
     "level": "300 – Advanced",
     "topics": [
@@ -73405,7 +73799,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Your agent can ship a web application in seconds. What happens after that is the hard part. In this session, learn how you and your agents get everything you need in one place, integrated and ready in seconds. We walk through how to go from code to production without configuring infrastructure, how the Agent Toolkit keeps deployments reliable, and how to scale without starting over.",
+    "abstract": "AWS Amplify now gives your AI coding agent a complete deployment and backend workflow: deploy a frontend from your repo, add a PostgreSQL database and auth with one prompt, and scale from solo developer to enterprise team with everything you need in one place. Bring your questions about the new Amplify experience and where it fits alongside what you already run.",
     "times": [
       {
         "id": "1794261500057001TZb7",
@@ -73547,7 +73941,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "This meetup provides a unique opportunity to connect with the Amazon Aurora team behind this year's re:Invent launches and dig into the details of what just shipped. Attendees can ask questions, share their use cases, and exchange ideas with other builders using Aurora across various industries",
+    "abstract": "This meetup provides a unique opportunity to connect with the Amazon Aurora team behind this year’s re:Invent launches and dig into the details of what just shipped. Discover how database cluster groups and data groups simplify managing Aurora at scale, get a closer look at Aurora PostgreSQL integration with Amazon S3 Tables, and learn how to build and test faster with database branching. Attendees can ask questions, share their use cases, and exchange ideas with other builders using Aurora across various industries.",
     "times": [
       {
         "id": "1794263553500001ucXO",
@@ -76012,7 +76406,7 @@
   {
     "id": "1780441472451001GXrN",
     "code": "NET339",
-    "title": "AI innovations across network monitoring and operations",
+    "title": "Agentic network operations with AWS Ops Agent for networking",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -76031,7 +76425,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "Join us to explore how AI is transforming network monitoring and observability. This session dives into new capabilities for traffic analysis, network health monitoring, and faster issue resolution that shows how intelligent, automated tooling helps you move from reactive troubleshooting to proactive insight. Whether you want to cut time-to-resolution or get a clearer, real-time pulse on your network's health, come see what's new and what's on the horizon.",
+    "abstract": "Network teams manage hundreds of thousands of resources across thousands of accounts with no single view of monitoring coverage, and when issues occur, findings arrive in separate consoles with no correlation, so root-cause analysis takes hours. AWS Ops Agent for networking gives enterprise network teams an AWS networking expert that works alongside them, in the operations experience they already use. In this session, learn how it unifies network observability into a single agentic experience: topology and reachability visibility, security posture assessment, and analysis. See it quickly detect a Network Firewall inspection bypass and investigate a Transit Gateway event. Walk away ready to put AWS Ops Agent for networking to work for you.",
     "times": [
       {
         "id": "1790963624525001Qw39",
@@ -76050,7 +76444,7 @@
   {
     "id": "1795047351387001H7Lq",
     "code": "NET339-SC2",
-    "title": "AI innovations across network monitoring and operations",
+    "title": "Agentic network operations with AWS Ops Agent for networking ",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -76069,7 +76463,7 @@
     ],
     "venue": "Caesars Forum",
     "campus": "Caesars Campus",
-    "abstract": "Join us to explore how AI is transforming network monitoring and observability. This session dives into new capabilities for traffic analysis, network health monitoring, and faster issue resolution that shows how intelligent, automated tooling helps you move from reactive troubleshooting to proactive insight. Whether you want to cut time-to-resolution or get a clearer, real-time pulse on your network's health, come see what's new and what's on the horizon.",
+    "abstract": "Network teams manage hundreds of thousands of resources across thousands of accounts with no single view of monitoring coverage, and when issues occur, findings arrive in separate consoles with no correlation, so root-cause analysis takes hours. AWS Ops Agent for networking gives enterprise network teams an AWS networking expert that works alongside them, in the operations experience they already use. In this session, learn how it unifies network observability into a single agentic experience: topology and reachability visibility, security posture assessment, and analysis. See it quickly detect a Network Firewall inspection bypass and investigate a Transit Gateway event. Walk away ready to put AWS Ops Agent for networking to work for you.",
     "times": [
       {
         "id": "1795134739551001kMpm",
@@ -76088,7 +76482,7 @@
   {
     "id": "1795047351499001H1AA",
     "code": "NET339-SC3",
-    "title": "AI innovations across network monitoring and operations",
+    "title": "Agentic network operations with AWS Ops Agent for networking",
     "type": "Breakout session",
     "level": "300 – Advanced",
     "topics": [
@@ -76107,7 +76501,7 @@
     ],
     "venue": "Venetian",
     "campus": "Venetian Campus",
-    "abstract": "Join us to explore how AI is transforming network monitoring and observability. This session dives into new capabilities for traffic analysis, network health monitoring, and faster issue resolution that shows how intelligent, automated tooling helps you move from reactive troubleshooting to proactive insight. Whether you want to cut time-to-resolution or get a clearer, real-time pulse on your network's health, come see what's new and what's on the horizon.",
+    "abstract": "Network teams manage hundreds of thousands of resources across thousands of accounts with no single view of monitoring coverage, and when issues occur, findings arrive in separate consoles with no correlation, so root-cause analysis takes hours. AWS Ops Agent for networking gives enterprise network teams an AWS networking expert that works alongside them, in the operations experience they already use. In this session, learn how it unifies network observability into a single agentic experience: topology and reachability visibility, security posture assessment, and analysis. See it quickly detect a Network Firewall inspection bypass and investigate a Transit Gateway event. Walk away ready to put AWS Ops Agent for networking to work for you.",
     "times": [
       {
         "id": "1795134739428001kf5T",
@@ -86665,6 +87059,33 @@
         "duration": 60,
         "room": "MGM Grand | Level 1 | Grand 115",
         "venue": "MGM Grand"
+      }
+    ]
+  },
+  {
+    "id": "1795047353998001H4ZM",
+    "code": "SEC396-SC2",
+    "title": "Autonomous detection, investigation, and response at machine speed",
+    "type": "Breakout session",
+    "level": "300 – Advanced",
+    "topics": [],
+    "areasOfInterest": [],
+    "roles": [],
+    "venue": "Caesars Palace",
+    "campus": "Caesars Campus",
+    "abstract": "Threat actors now run AI agents that work around the clock, while investigation and response still wait on people. Step inside AWS Continuum for threats, a new capability that brings autonomous detection, investigation, and response to your AWS environment. See how context and correlation turn noisy activity into findings you can act on in seconds. Watch agentic investigation produce a report with the evidence behind it, and see how response stays within the guardrails you set.",
+    "times": [
+      {
+        "id": "1795134731870001kgMU",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "startTimeFormatted": "10:30 AM",
+        "endTimeFormatted": "11:30 AM",
+        "duration": 60,
+        "room": "Caesars Palace | Promenade South | Octavius 4 | Content Hub | Green Theater",
+        "venue": "Caesars Palace"
       }
     ]
   },
