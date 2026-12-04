@@ -82858,6 +82858,39 @@
     ]
   },
   {
+    "id": "1780442261464001cL9t",
+    "code": "SEC299",
+    "title": "New capabilities for agent identity and reaching beyond AWS",
+    "type": "Lightning talk",
+    "level": "200 – Intermediate",
+    "topics": [
+      "Security & Identity"
+    ],
+    "areasOfInterest": [],
+    "roles": [
+      "Cloud Security Specialist",
+      "Developer / Engineer",
+      "Solution / Systems Architect"
+    ],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "AI agents and the workloads behind them need an identity of their own, one that works both inside AWS and when they call services outside it. In this lightning talk, get an overview of two new capabilities in preview that give agents their own verified identity at scale, let IAM policies and AWS CloudTrail identify which specific agent took an action, and let agents reach external services without storing long-lived secrets or building OAuth into each application.",
+    "times": [
+      {
+        "id": "1795976444435001vkVS",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "09:30",
+        "endTime": "09:50",
+        "startTimeFormatted": "09:30 AM",
+        "endTimeFormatted": "09:50 AM",
+        "duration": 20,
+        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Lightning Theater",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
     "id": "1780441502105001GNF9",
     "code": "SEC301-R",
     "title": "Close the gap between alert and resolution without growing your security team",
@@ -84223,39 +84256,6 @@
         "endTimeFormatted": "11:00 AM",
         "duration": 60,
         "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Code Talk",
-        "venue": "Wynn/Encore"
-      }
-    ]
-  },
-  {
-    "id": "1780442261464001cL9t",
-    "code": "SEC3304",
-    "title": "New capabilities for agent identity and reaching beyond AWS",
-    "type": "Lightning talk",
-    "level": "300 – Advanced",
-    "topics": [
-      "Security & Identity"
-    ],
-    "areasOfInterest": [],
-    "roles": [
-      "Cloud Security Specialist",
-      "Developer / Engineer",
-      "Solution / Systems Architect"
-    ],
-    "venue": "Wynn/Encore",
-    "campus": "Wynn Campus",
-    "abstract": "AI agents and the workloads behind them need an identity of their own, one that works both inside AWS and when they call services outside it. In this lightning talk, get an overview of two new capabilities in preview that give agents their own verified identity at scale, let IAM policies and AWS CloudTrail identify which specific agent took an action, and let agents reach external services without storing long-lived secrets or building OAuth into each application.",
-    "times": [
-      {
-        "id": "1795976444435001vkVS",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "startTime": "09:30",
-        "endTime": "09:50",
-        "startTimeFormatted": "09:30 AM",
-        "endTimeFormatted": "09:50 AM",
-        "duration": 20,
-        "room": "Wynn/Encore | Upper Convention Promenade | Cristal 2 | Content Hub | Lightning Theater",
         "venue": "Wynn/Encore"
       }
     ]
