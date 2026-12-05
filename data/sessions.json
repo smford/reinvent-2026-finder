@@ -91373,6 +91373,39 @@
     ]
   },
   {
+    "id": "1796371297771001jMHy",
+    "code": "STG343-R1",
+    "title": "Beyond the GPU: Optimizing AI performance with storage architecture",
+    "type": "Breakout session",
+    "level": "400 – Expert",
+    "topics": [
+      "Compute",
+      "Storage"
+    ],
+    "areasOfInterest": [
+      "Agentic AI",
+      "Machine Learning"
+    ],
+    "roles": [],
+    "venue": "Wynn/Encore",
+    "campus": "Wynn Campus",
+    "abstract": "When AI workloads need scale or speed, the instinct is to add more compute, but GPU speed only pays off when the data keeps pace. From training to inference, storage architecture shapes performance at every stage: optimizing checkpoints for uninterrupted training, reducing model load times, extending context windows beyond GPU memory, and accelerating retrieval for RAG and inference workloads. Learn how Amazon FSx for Lustre, FSx for OpenZFS, and Amazon S3 Express One Zone give you those levers.",
+    "times": [
+      {
+        "id": "1796371814844001oPIL",
+        "date": "2026-12-04",
+        "day": "Friday",
+        "startTime": "10:00",
+        "endTime": "11:00",
+        "startTimeFormatted": "10:00 AM",
+        "endTimeFormatted": "11:00 AM",
+        "duration": 60,
+        "room": "Wynn/Encore | Level 1 | Encore Ballroom 5",
+        "venue": "Wynn/Encore"
+      }
+    ]
+  },
+  {
     "id": "1780441491023001GZsS",
     "code": "STG344",
     "title": "AWS Backup: Centralized data protection for your cloud environment",
@@ -95695,87 +95728,6 @@
         "duration": 120,
         "room": "Wynn/Encore | Convention Promenade | Lafite 7",
         "venue": "Wynn/Encore"
-      }
-    ]
-  },
-  {
-    "id": "1796026227658001TxBh",
-    "code": "SVC001-D5-R",
-    "title": "Breakfast",
-    "type": "Event service",
-    "level": "No Level",
-    "topics": [],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "Caesars Forum",
-    "campus": "Caesars Campus",
-    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
-    "times": [
-      {
-        "id": "1796026298292001pbIG",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "startTime": "07:00",
-        "endTime": "09:00",
-        "startTimeFormatted": "07:00 AM",
-        "endTimeFormatted": "09:00 AM",
-        "duration": 120,
-        "room": "Caesars Forum | Level 1 | Lower Plaza Tent",
-        "venue": "Caesars Forum"
-      }
-    ]
-  },
-  {
-    "id": "1796026227792001T303",
-    "code": "SVC001-D5-R1",
-    "title": "Breakfast",
-    "type": "Event service",
-    "level": "No Level",
-    "topics": [],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "Caesars Palace",
-    "campus": "Caesars Campus",
-    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
-    "times": [
-      {
-        "id": "1796026298366001pLM9",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "startTime": "07:00",
-        "endTime": "09:00",
-        "startTimeFormatted": "07:00 AM",
-        "endTimeFormatted": "09:00 AM",
-        "duration": 120,
-        "room": "Caesars Palace | Pool Level | Julius 12",
-        "venue": "Caesars Palace"
-      }
-    ]
-  },
-  {
-    "id": "1796026227937001TsRy",
-    "code": "SVC001-D5-R2",
-    "title": "Breakfast",
-    "type": "Event service",
-    "level": "No Level",
-    "topics": [],
-    "areasOfInterest": [],
-    "roles": [],
-    "venue": "MGM Grand",
-    "campus": "MGM Grand Campus",
-    "abstract": "Breakfast for attendees is served at the following locations: Caesars Forum | Level 1 | Lower Plaza Tent; Caesars Palace | Pool Level | Julius 12; MGM | Level 1 | Marquee Ballroom; Venetian | Level 1 | Hall G; Wynn | Convention Promenade | Lafite 7",
-    "times": [
-      {
-        "id": "1796026298438001p6Hm",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "startTime": "07:00",
-        "endTime": "09:00",
-        "startTimeFormatted": "07:00 AM",
-        "endTimeFormatted": "09:00 AM",
-        "duration": 120,
-        "room": "MGM Grand | Level 1 | Marquee Ballroom",
-        "venue": "MGM Grand"
       }
     ]
   },
