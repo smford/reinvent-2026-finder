@@ -1,6 +1,6 @@
 {
   "event": "AWS re:Invent 2026",
-  "lastUpdated": "2026-12-06T14:50:55Z",
+  "lastUpdated": "2026-12-06T23:43:20Z",
   "totalSessions": 2971,
   "scheduledTimeSlots": 2971,
   "campuses": {
@@ -26,8 +26,8 @@
     "200 \u2013 Intermediate": 448,
     "100 \u2013 Foundational": 157,
     "400 \u2013 Expert": 434,
-    "500 \u2013 Distinguished": 48,
-    "No Level": 195
+    "No Level": 195,
+    "500 \u2013 Distinguished": 48
   },
   "sessionTypes": {
     "Chalk talk": 712,
@@ -39,12 +39,12 @@
     "Workshop": 314,
     "Featured experience": 115,
     "Code talk": 133,
-    "Lab": 49,
     "Bootcamp": 26,
     "Mainstage": 52,
-    "Exam prep": 10,
+    "Lab": 49,
     "Expo": 24,
     "Event service": 84,
+    "Exam prep": 10,
     "Keynote": 26
   },
   "days": {
@@ -52,8 +52,8 @@
     "Monday": 757,
     "Thursday": 738,
     "Tuesday": 581,
-    "Sunday": 12,
-    "Friday": 92
+    "Friday": 92,
+    "Sunday": 12
   },
   "topics": [
     "Analytics",
