@@ -1,6 +1,6 @@
 {
   "event": "AWS re:Invent 2026",
-  "lastUpdated": "2026-12-09T03:00:10Z",
+  "lastUpdated": "2026-12-09T19:37:04Z",
   "totalSessions": 2971,
   "scheduledTimeSlots": 2971,
   "campuses": {
@@ -37,9 +37,9 @@
     "Gamified learning": 35,
     "Builders' session": 265,
     "Workshop": 314,
-    "Mainstage": 52,
-    "Featured experience": 115,
     "Code talk": 133,
+    "Featured experience": 115,
+    "Mainstage": 52,
     "Lab": 49,
     "Bootcamp": 26,
     "Exam prep": 10,
