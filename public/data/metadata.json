@@ -1,21 +1,21 @@
 {
   "event": "AWS re:Invent 2026",
-  "lastUpdated": "2026-12-08T17:24:19Z",
+  "lastUpdated": "2026-12-09T03:00:10Z",
   "totalSessions": 2971,
   "scheduledTimeSlots": 2971,
   "campuses": {
     "Wynn Campus": 697,
     "MGM Grand Campus": 793,
-    "Venetian Campus": 438,
     "Caesars Campus": 1033,
+    "Venetian Campus": 438,
     "Allegiant Stadium Campus": 3,
     "Various Locations Campus": 7
   },
   "venues": {
     "Wynn/Encore": 697,
     "MGM Grand": 793,
-    "Venetian": 438,
     "Caesars Palace": 464,
+    "Venetian": 438,
     "Caesars Forum": 569,
     "Allegiant Stadium": 3,
     "Various Locations": 7
@@ -26,8 +26,8 @@
     "200 \u2013 Intermediate": 448,
     "100 \u2013 Foundational": 157,
     "400 \u2013 Expert": 434,
-    "No Level": 195,
-    "500 \u2013 Distinguished": 48
+    "500 \u2013 Distinguished": 48,
+    "No Level": 195
   },
   "sessionTypes": {
     "Chalk talk": 712,
@@ -37,14 +37,14 @@
     "Gamified learning": 35,
     "Builders' session": 265,
     "Workshop": 314,
-    "Code talk": 133,
     "Mainstage": 52,
-    "Bootcamp": 26,
     "Featured experience": 115,
+    "Code talk": 133,
     "Lab": 49,
-    "Event service": 84,
-    "Expo": 24,
+    "Bootcamp": 26,
     "Exam prep": 10,
+    "Expo": 24,
+    "Event service": 84,
     "Keynote": 26
   },
   "days": {
