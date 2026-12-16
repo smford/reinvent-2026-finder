@@ -39024,7 +39024,7 @@
     ],
     "venue": "MGM Grand",
     "campus": "MGM Grand Campus",
-    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil two launches that reimagine ECR as a full container distribution platform: ECR Public now supports premium content and ECR access points. Together they turn ECR into one place to discover, trust, buy, and privately pull container software — from verified public catalogs to governed, private consumption inside your own accounts. Join the ECR product team to see how publishers can reach customers at scale, how buyers can find and trust software with confidence, and how organizations can pull containers privately. We'll walk through the architecture, demo both launches, and cover the adoption patterns that make ECR the center of your container software supply chain. ",
+    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil a new innovation, ECR Public premium that lets software publishers sell paid container images through AWS Marketplace and distribute them on Amazon ECR Public Gallery. Join the ECR product team to see how publishers can reach customers at scale, and how buyers can find and trust software with confidence. We’ll walk through the architecture, demos, and cover the adoption patterns that make ECR the center of your container software supply chain.",
     "times": [
       {
         "id": "1790963621993001QbHT",
@@ -39056,7 +39056,7 @@
     ],
     "venue": "Caesars Palace",
     "campus": "Caesars Campus",
-    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil two launches that reimagine ECR as a full container distribution platform: ECR Public now supports premium content and ECR access points. Together they turn ECR into one place to discover, trust, buy, and privately pull container software — from verified public catalogs to governed, private consumption inside your own accounts. Join the ECR product team to see how publishers can reach customers at scale, how buyers can find and trust software with confidence, and how organizations can pull containers privately. We'll walk through the architecture, demo both launches, and cover the adoption patterns that make ECR the center of your container software supply chain. ",
+    "abstract": "For over 10 years Amazon ECR has been the trusted home for your container images, but in 2026 it becomes much more than a registry. In this session, we unveil a new innovation, ECR Public premium that lets software publishers sell paid container images through AWS Marketplace and distribute them on Amazon ECR Public Gallery. Join the ECR product team to see how publishers can reach customers at scale, and how buyers can find and trust software with confidence. We’ll walk through the architecture, demos, and cover the adoption patterns that make ECR the center of your container software supply chain.",
     "times": [
       {
         "id": "1795134727425001kTsS",
