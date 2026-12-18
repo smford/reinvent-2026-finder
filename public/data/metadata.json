@@ -1,6 +1,6 @@
 {
   "event": "AWS re:Invent 2026",
-  "lastUpdated": "2026-12-18T11:44:23Z",
+  "lastUpdated": "2026-12-18T21:24:40Z",
   "totalSessions": 2971,
   "scheduledTimeSlots": 2971,
   "campuses": {
@@ -26,8 +26,8 @@
     "200 \u2013 Intermediate": 448,
     "100 \u2013 Foundational": 157,
     "400 \u2013 Expert": 434,
-    "No Level": 195,
-    "500 \u2013 Distinguished": 48
+    "500 \u2013 Distinguished": 48,
+    "No Level": 195
   },
   "sessionTypes": {
     "Chalk talk": 712,
@@ -37,13 +37,13 @@
     "Gamified learning": 35,
     "Builders' session": 265,
     "Workshop": 314,
-    "Bootcamp": 26,
     "Code talk": 133,
     "Mainstage": 52,
+    "Bootcamp": 26,
     "Featured experience": 115,
     "Lab": 49,
-    "Expo": 24,
     "Exam prep": 10,
+    "Expo": 24,
     "Event service": 84,
     "Keynote": 26
   },
