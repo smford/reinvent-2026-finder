@@ -1,6 +1,6 @@
 {
   "event": "AWS re:Invent 2026",
-  "lastUpdated": "2026-12-30T13:20:39Z",
+  "lastUpdated": "2026-12-30T23:03:39Z",
   "totalSessions": 2971,
   "scheduledTimeSlots": 2971,
   "campuses": {
@@ -39,8 +39,8 @@
     "Workshop": 314,
     "Code talk": 133,
     "Mainstage": 52,
-    "Bootcamp": 26,
     "Featured experience": 115,
+    "Bootcamp": 26,
     "Lab": 49,
     "Exam prep": 10,
     "Expo": 24,
